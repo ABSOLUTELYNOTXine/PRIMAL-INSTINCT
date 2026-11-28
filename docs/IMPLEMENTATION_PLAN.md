@@ -3,8 +3,8 @@
 ## Phase 1 — foundation
 - [x] Establish Forge 1.20.1 / Java 17 project and GitHub-hosted Windows build workflow.
 - [x] Add configurable 50-block threat scanning and initial surface filtering (terrain-height heuristic).
-- [x] Classify hostility separately from AABB scale, supporting horizontal footprints up to 20×20.
-- [x] Add spatial clustering and initial encounter lifecycle state.
+- [x] Classify hostility separately from AABB scale, supporting all dimensions up to 20 blocks and retaining detection above that.
+- [x] Add spatial AABB-to-AABB clustering and initial encounter lifecycle state.
 - [x] Add temporary gaze-awareness cache and darkness/visibility caps.
 - [x] Add editable JSON-backed thought database with 400 curated seed lines.
 - [x] Add animated HUD thought renderer.
@@ -20,7 +20,7 @@
 
 ## Phase 3 — test matrix
 - surface hostile, underground hostile, hostile on a cliff, tame wolf, allied mob, giant passive herbivore;
-- ordinary hostile and hostile footprints from 4×4 through 20×20;
+- ordinary hostile and hostile AABBs from 4×4 through 20×20;
 - one threat, a clustered group of three, and three distant unrelated threats;
 - direct view in daylight, dim light, pitch darkness, Night Vision and Blindness;
 - opaque wall, tree trunk, dense foliage and weather;

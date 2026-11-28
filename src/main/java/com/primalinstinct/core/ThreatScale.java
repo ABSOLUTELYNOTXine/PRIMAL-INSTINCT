@@ -27,12 +27,12 @@ public enum ThreatScale {
         return rank >= MASSIVE.rank;
     }
 
-    public static ThreatScale fromFootprint(double width, double depth) {
-        double footprint = Math.max(width, depth);
-        if (footprint >= 12.0D) return TITANIC;
-        if (footprint >= 8.0D) return COLOSSAL;
-        if (footprint >= 4.0D) return MASSIVE;
-        if (footprint >= 2.5D) return LARGE;
+    public static ThreatScale fromBounds(double width, double depth, double height) {
+        double largestDimension = Math.max(Math.max(width, depth), height);
+        if (largestDimension >= 12.0D) return TITANIC;
+        if (largestDimension >= 8.0D) return COLOSSAL;
+        if (largestDimension >= 4.0D) return MASSIVE;
+        if (largestDimension >= 2.5D) return LARGE;
         return ORDINARY;
     }
 

@@ -1,11 +1,14 @@
 package com.primalinstinct.core;
 
+import net.minecraft.world.phys.AABB;
+
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.List;
 
 public final class ThreatGrouper {
     private static final double GROUP_DISTANCE = 14.0D;
+    private static final double GROUP_DISTANCE_SQR = GROUP_DISTANCE * GROUP_DISTANCE;
 
     private ThreatGrouper() {
     }
@@ -34,7 +37,8 @@ public final class ThreatGrouper {
                         continue;
                     }
                     ThreatCandidate candidate = candidates.get(other);
-                    if (current.entity().distanceTo(candidate.entity()) <= GROUP_DISTANCE) {
+                    if (boundsDistanceSqr(current.entity().getBoundingBox(), candidate.entity().getBoundingBox())
+                            <= GROUP_DISTANCE_SQR) {
                         visited[other] = true;
                         pending.addLast(other);
                     }
@@ -45,5 +49,22 @@ public final class ThreatGrouper {
         }
 
         return List.copyOf(groups);
+    }
+
+    private static double boundsDistanceSqr(AABB first, AABB second) {
+        double dx = axisGap(first.minX, first.maxX, second.minX, second.maxX);
+        double dy = axisGap(first.minY, first.maxY, second.minY, second.maxY);
+        double dz = axisGap(first.minZ, first.maxZ, second.minZ, second.maxZ);
+        return dx * dx + dy * dy + dz * dz;
+    }
+
+    private static double axisGap(double firstMin, double firstMax, double secondMin, double secondMax) {
+        if (firstMax < secondMin) {
+            return secondMin - firstMax;
+        }
+        if (secondMax < firstMin) {
+            return firstMin - secondMax;
+        }
+        return 0.0D;
     }
 }

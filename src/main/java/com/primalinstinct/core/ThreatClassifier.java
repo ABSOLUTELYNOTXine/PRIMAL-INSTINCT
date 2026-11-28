@@ -44,7 +44,7 @@ public final class ThreatClassifier {
                 width,
                 depth,
                 height,
-                ThreatScale.fromFootprint(width, depth),
+                ThreatScale.fromBounds(width, depth, height),
                 targetingPlayer,
                 movement.horizontalDistance()
         );
