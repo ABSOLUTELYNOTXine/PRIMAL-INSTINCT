@@ -9,7 +9,7 @@
 - [x] Add editable JSON-backed thought database with 400 curated seed lines.
 - [x] Add animated HUD thought renderer.
 - [x] Keep audio out of the first prototype.
-- [ ] Restore and verify Forge mod metadata/resources.
+- [x] Restore Forge mod metadata and resource pack metadata.
 - [ ] Build the current branch on GitHub Actions.
 - [ ] Run the client and complete the first in-game smoke test.
 
@@ -32,4 +32,4 @@
 ## Current known limitations
 - The repository was empty when implementation began. This project structure and code are a new baseline, not a port of an existing mod.
 - Minecraft/Forge version was not specified in the original design brief; Forge 1.20.1 / Java 17 is the initial compatibility assumption.
-- No in-game test has been performed yet.
+- The current code still needs a successful latest-branch build and actual client testing.

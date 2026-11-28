@@ -24,9 +24,9 @@ Updated: 2026-11-28
 
 ## Verification
 
-- Confirmed successful Gradle build: commit `08834cff3891080a8c336630f480e5c368f7b7ce` (workflow run 18). This predates the final AABB sizing/grouping, modded entity overrides, config JSON merge, and current visual-ray changes.
-- Later latest-branch workflows failed before a runner was assigned: GitHub reported `runner_id: 0`, empty runner name and no job steps. These attempts produced no Java compiler output.
-- The current tree was missing `src/main/resources/META-INF/mods.toml` and `pack.mcmeta`; they are being restored before the first prototype build.
+- Confirmed successful Gradle build: commit `08834cff3891080a8c336630f480e5c368f7b7ce` (workflow run 18). This predates the final AABB sizing/grouping, modded entity overrides, config JSON merge, restored mod metadata and current view-ray changes.
+- Latest branch code has not yet completed a build. The latest GitHub Actions retry for commit `6f97f4406920253a4fbd08c0296f3779955e0af7` failed before runner assignment: GitHub reported `runner_id: 0`, an empty runner name and no job steps. No Java compiler output was produced.
+- `src/main/resources/META-INF/mods.toml` and `src/main/resources/pack.mcmeta` are now present in the branch.
 - No in-game test has been performed yet. Follow `docs/FIRST_PROTOTYPE_TESTS.md`.
 
 ## Remaining work

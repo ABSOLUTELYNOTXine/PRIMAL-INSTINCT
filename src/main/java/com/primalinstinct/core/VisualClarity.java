@@ -77,8 +77,14 @@ public final class VisualClarity {
     private static Focus findFocus(Player player, Level level, AABB bounds) {
         Vec3 eye = player.getEyePosition();
         Vec3 look = player.getLookAngle();
-        double rayLength = Math.max(16.0D, player.getBbWidth() + 64.0D);
-        Vec3 rayEnd = eye.add(look.scale(rayLength));
+        Vec3 center = bounds.getCenter();
+        double halfDiagonal = Math.sqrt(
+                bounds.getXsize() * bounds.getXsize()
+                        + bounds.getYsize() * bounds.getYsize()
+                        + bounds.getZsize() * bounds.getZsize()
+        ) * 0.5D;
+        double rayLength = eye.distanceTo(center) + halfDiagonal + 1.0D;
+        Vec3 rayEnd = eye.add(look.scale(Math.max(16.0D, rayLength)));
 
         Optional<Vec3> rayIntersection = bounds.clip(eye, rayEnd);
         if (rayIntersection.isPresent()) {
@@ -93,7 +99,7 @@ public final class VisualClarity {
         );
         Vec3 direction = nearest.subtract(eye);
         if (direction.lengthSqr() < 1.0E-7D) {
-            nearest = bounds.getCenter();
+            nearest = center;
             direction = nearest.subtract(eye);
         }
         double viewDot = direction.lengthSqr() < 1.0E-7D ? 1.0D : look.dot(direction.normalize());
