@@ -7,8 +7,12 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
 
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 
 public final class ThoughtContext {
@@ -24,6 +28,9 @@ public final class ThoughtContext {
         tags.add(group.isSwarm() ? "swarm" : "single");
         if (group.size() >= 5) {
             tags.add("crowded");
+        }
+        if (group.isSwarm() && isSurrounded(player, group.members())) {
+            tags.add("surrounded");
         }
         if (largest.scale().isMassiveOrLarger()) {
             tags.add("massive");
@@ -50,10 +57,23 @@ public final class ThoughtContext {
 
         if (nearest.targetingPlayer()) {
             tags.add("hunting");
+            if (!nearest.isRushing()) {
+                tags.add("stalking");
+            }
         }
         if (nearest.isRushing()) {
             tags.add("rushing");
         }
+
+        Vec3 towardPlayer = player.position().subtract(nearest.entity().position());
+        Vec3 movement = nearest.entity().getDeltaMovement();
+        if (movement.horizontalDistance() > 0.04D && towardPlayer.horizontalDistance() > 0.001D) {
+            double movementAlignment = movement.normalize().dot(towardPlayer.normalize());
+            if (movementAlignment > 0.25D) {
+                tags.add("approaching");
+            }
+        }
+
         if (nearest.entity().getY() > player.getY() + 3.0D) {
             tags.add("above");
         }
@@ -81,8 +101,12 @@ public final class ThoughtContext {
             tags.add("storm");
             tags.add("thunder");
         }
-        if (level.getBiome(playerPos).is(BiomeTags.IS_FOREST)) {
+
+        var biome = level.getBiome(playerPos);
+        if (biome.is(BiomeTags.IS_FOREST)) {
             tags.add("forest");
+        } else if (biome.is(BiomeTags.IS_PLAINS)) {
+            tags.add("open");
         }
 
         int light = level.getMaxLocalRawBrightness(nearest.entity().blockPosition());
@@ -117,5 +141,36 @@ public final class ThoughtContext {
         }
 
         return Set.copyOf(tags);
+    }
+
+    private static boolean isSurrounded(Player player, List<ThreatCandidate> members) {
+        if (members.size() < 3) {
+            return false;
+        }
+
+        List<Double> angles = new ArrayList<>();
+        for (ThreatCandidate member : members) {
+            double dx = member.entity().getX() - player.getX();
+            double dz = member.entity().getZ() - player.getZ();
+            if (dx * dx + dz * dz > 0.001D) {
+                angles.add(Math.atan2(dz, dx));
+            }
+        }
+        if (angles.size() < 3) {
+            return false;
+        }
+
+        Collections.sort(angles);
+        double largestGap = 0.0D;
+        for (int index = 0; index < angles.size(); index++) {
+            double current = angles.get(index);
+            double next = index == angles.size() - 1
+                    ? angles.get(0) + Math.PI * 2.0D
+                    : angles.get(index + 1);
+            largestGap = Math.max(largestGap, next - current);
+        }
+
+        double angularCoverage = Math.PI * 2.0D - largestGap;
+        return angularCoverage >= Math.toRadians(210.0D);
     }
 }
