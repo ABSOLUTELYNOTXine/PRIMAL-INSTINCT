@@ -16,6 +16,9 @@ public final class InstinctAudio {
             return;
         }
 
+        if (pressureSound == null && pressure < 0.015D) {
+            return;
+        }
         if (pressureSound == null) {
             pressureSound = new InstinctPressureSound(player);
             Minecraft.getInstance().getSoundManager().play(pressureSound);
