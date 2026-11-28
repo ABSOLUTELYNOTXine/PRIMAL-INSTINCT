@@ -1,6 +1,6 @@
 # Implementation plan
 
-## Phase 1 — foundation
+## Phase 1 — first playable prototype
 - [x] Establish Forge 1.20.1 / Java 17 project and GitHub-hosted Windows build workflow.
 - [x] Add configurable 50-block threat scanning and initial surface filtering (terrain-height heuristic).
 - [x] Classify hostility separately from AABB scale, supporting all dimensions up to 20 blocks and retaining detection above that.
@@ -8,15 +8,16 @@
 - [x] Add temporary gaze-awareness cache and darkness/visibility caps.
 - [x] Add editable JSON-backed thought database with 400 curated seed lines.
 - [x] Add animated HUD thought renderer.
-- [x] Add non-directional dynamic audio-pressure placeholder instance (original sound assets still pending).
-- [ ] Build and inspect CI output.
+- [x] Keep audio out of the first prototype.
+- [ ] Restore and verify Forge mod metadata/resources.
+- [ ] Build the current branch on GitHub Actions.
+- [ ] Run the client and complete the first in-game smoke test.
 
 ## Phase 2 — content and fidelity
-- [x] Initial 400 distinct lines with coverage for darkness, day/night, weather, terrain/biomes, groups, scale tiers, approach behavior, player condition and rare combinations.
 - Expand the thought database toward 500–600 lines after in-game repetition testing.
-- Add more nuanced fog/foliage visibility and special biome/terrain context only where it can be detected reliably.
-- Replace the temporary vanilla heartbeat source with original audio assets.
-- Tune fade, easing, cadence and sound curves in-game.
+- Add more nuanced foliage visibility and special terrain context only where it can be detected reliably.
+- Tune recognition speed, darkness thresholds, HUD placement, fade, easing and critical vibration from in-game feedback.
+- Audio remains deferred until explicitly requested.
 
 ## Phase 3 — test matrix
 - surface hostile, underground hostile, hostile on a cliff, tame wolf, allied mob, giant passive herbivore;
@@ -25,9 +26,10 @@
 - direct view in daylight, dim light, pitch darkness, Night Vision and Blindness;
 - opaque wall, tree trunk, dense foliage and weather;
 - threat approaches, rushes, stops, dies, leaves range, becomes recognized, then a new threat arrives;
-- no duplicate text spam, no sound direction cue, no client-class crash on dedicated server.
+- player death, respawn, dimension change and world leave/rejoin;
+- no duplicate thought spam and no client-only class loading on a dedicated server.
 
 ## Current known limitations
 - The repository was empty when implementation began. This project structure and code are a new baseline, not a port of an existing mod.
-- Minecraft/Forge version was not specified in the design brief; Forge 1.20.1 / Java 17 is the initial compatibility assumption.
-- No original sound assets were present; the initial audio implementation uses a vanilla placeholder.
+- Minecraft/Forge version was not specified in the original design brief; Forge 1.20.1 / Java 17 is the initial compatibility assumption.
+- No in-game test has been performed yet.

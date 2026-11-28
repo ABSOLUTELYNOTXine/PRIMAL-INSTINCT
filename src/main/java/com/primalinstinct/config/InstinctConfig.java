@@ -15,7 +15,6 @@ public final class InstinctConfig {
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> ADDITIONAL_THREAT_ENTITY_TYPES;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> IGNORED_ENTITY_TYPES;
     public static final ForgeConfigSpec.BooleanValue THOUGHTS_ENABLED;
-    public static final ForgeConfigSpec.BooleanValue AUDIO_ENABLED;
     public static final ForgeConfigSpec.BooleanValue THOUGHT_VIBRATION;
 
     public static final ForgeConfigSpec SPEC;
@@ -45,7 +44,6 @@ public final class InstinctConfig {
 
         BUILDER.push("presentation");
         THOUGHTS_ENABLED = BUILDER.define("thoughtsEnabled", true);
-        AUDIO_ENABLED = BUILDER.define("audioEnabled", true);
         THOUGHT_VIBRATION = BUILDER.define("criticalThoughtVibration", true);
         BUILDER.pop();
 

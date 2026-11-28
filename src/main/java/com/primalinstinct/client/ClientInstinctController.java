@@ -15,7 +15,6 @@ import com.primalinstinct.thought.ThoughtDefinition;
 import com.primalinstinct.thought.ThoughtSelector;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.util.Mth;
 import net.minecraft.world.level.Level;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
@@ -88,34 +87,6 @@ public final class ClientInstinctController {
 
         AWARENESS.tick(player, candidates, ENCOUNTERS);
         ENCOUNTERS.reconcileRecognition(candidates);
-        updateAudio(player);
-    }
-
-    private static void updateAudio(LocalPlayer player) {
-        double radius = ThreatScanner.effectiveRadius(player);
-        double strongestPressure = 0.0D;
-        double strongestSize = 0.0D;
-
-        for (ThreatCandidate candidate : candidates) {
-            if (ENCOUNTERS.isRecognized(candidate.id())) {
-                continue;
-            }
-
-            double distanceFactor = Mth.clamp(1.0D - candidate.distance() / radius, 0.0D, 1.0D);
-            double distancePressure = Math.pow(distanceFactor, 1.45D);
-            double pressure = 0.035D + distancePressure * 0.68D
-                    + candidate.scale().pressureWeight() * 0.20D
-                    + (candidate.targetingPlayer() ? 0.09D : 0.0D)
-                    + (candidate.isRushing() ? 0.08D : 0.0D);
-            pressure = Mth.clamp(pressure, 0.0D, 0.9D);
-
-            if (pressure > strongestPressure) {
-                strongestPressure = pressure;
-                strongestSize = candidate.scale().pressureWeight();
-            }
-        }
-
-        InstinctAudio.update(player, strongestPressure, strongestSize);
     }
 
     public static int getTickCounter() {
@@ -128,7 +99,6 @@ public final class ClientInstinctController {
         ENCOUNTERS.reset();
         THOUGHT_SELECTOR.clearHistory();
         ThoughtHud.clear();
-        InstinctAudio.stop();
         lastScanTick = Integer.MIN_VALUE;
         lastLevel = null;
         lastPlayer = null;

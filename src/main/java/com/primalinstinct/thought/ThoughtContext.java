@@ -3,6 +3,7 @@ package com.primalinstinct.thought;
 import com.primalinstinct.core.ThreatCandidate;
 import com.primalinstinct.core.ThreatGroup;
 import com.primalinstinct.core.ThreatScale;
+import com.primalinstinct.core.VisualClarity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.entity.player.Player;
@@ -122,12 +123,16 @@ public final class ThoughtContext {
             tags.add("desert");
         }
 
-        int light = level.getMaxLocalRawBrightness(nearest.entity().blockPosition());
+        VisualClarity.Result visual = VisualClarity.evaluate(player, nearest);
+        int light = visual.blockLight();
         if (player.hasEffect(net.minecraft.world.effect.MobEffects.NIGHT_VISION)) {
             light = 15;
         }
         if (player.hasEffect(net.minecraft.world.effect.MobEffects.BLINDNESS)) {
             tags.add("blind");
+            tags.add("uncertain");
+        } else if (!visual.lineOfSight()) {
+            tags.add("occluded");
             tags.add("uncertain");
         } else if (light <= 1) {
             tags.add("dark");

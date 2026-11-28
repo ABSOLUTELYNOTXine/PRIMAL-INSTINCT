@@ -59,8 +59,7 @@ public final class ThoughtHud {
         int screenHeight = event.getWindow().getGuiScaledHeight();
         int y = (int) (screenHeight * 0.70D);
         int totalWidth = minecraft.font.width(text);
-        int x = (screenWidth - totalWidth) / 2;
-        int cursor = x;
+        double cursorX = (screenWidth - totalWidth) / 2.0D;
 
         for (int index = 0; index < text.length(); index++) {
             char character = text.charAt(index);
@@ -80,20 +79,28 @@ public final class ThoughtHud {
                 );
                 opacity *= 1.0D - disperse;
                 verticalOffset -= disperse * (10.0D + index * 0.35D);
-                cursor += (int) (Math.sin(elapsed * 0.13D + index * 0.7D) * disperse * 2.0D);
+                cursorX += Math.sin(elapsed * 0.13D + index * 0.7D) * disperse * 2.0D;
             }
 
-            if (critical && InstinctConfig.THOUGHT_VIBRATION.get() && elapsed > APPEAR_TICKS && elapsed < APPEAR_TICKS + HOLD_TICKS) {
-                cursor += (int) (Math.sin(elapsed * 1.9D + index * 0.6D) * 0.65D);
-                verticalOffset += Math.sin(elapsed * 2.1D + index) * 0.35D;
+            if (critical && InstinctConfig.THOUGHT_VIBRATION.get()
+                    && elapsed > APPEAR_TICKS && elapsed < APPEAR_TICKS + HOLD_TICKS) {
+                cursorX += Math.sin(elapsed * 1.9D + index * 0.6D) * 1.15D;
+                verticalOffset += Math.sin(elapsed * 2.1D + index) * 0.75D;
             }
 
             int alpha = Mth.clamp((int) (opacity * 235.0D), 0, 235);
             if (alpha > 0 && localTime >= 0.0D) {
                 int color = (alpha << 24) | (critical ? 0xFFF0DF : 0xE8E8E2);
-                graphics.drawString(minecraft.font, String.valueOf(character), cursor, y + (int) verticalOffset, color, true);
+                graphics.drawString(
+                        minecraft.font,
+                        String.valueOf(character),
+                        (int) Math.round(cursorX),
+                        y + (int) Math.round(verticalOffset),
+                        color,
+                        true
+                );
             }
-            cursor += charWidth;
+            cursorX += charWidth;
         }
     }
 

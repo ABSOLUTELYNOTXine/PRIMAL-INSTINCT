@@ -16,10 +16,11 @@
 7. Update the docs when an implemented behavior or design decision changes.
 
 ## Core gameplay constraints
-- The player receives vague thoughts and an audio pressure cue, never exact coordinates, exact enemy counts, health bars, outlines, or through-wall highlights.
+- The first prototype uses HUD thoughts only. Audio is intentionally out of scope until requested.
+- The player must never receive exact coordinates, exact enemy counts, health bars, outlines, or through-wall highlights.
 - Base scan radius: 50 blocks. Radius is a broad candidate search, not a promise that every candidate produces a warning.
 - Threat classification must distinguish hostility from physical size. A huge passive herbivore is not hostile merely because its bounding box is enormous.
-- Large threats are classified from their actual bounding box, supporting horizontal footprints up to 20×20 blocks.
+- Large threats are classified from their actual bounding box, supporting dimensions up to 20 blocks.
 - Underground mobs should not trigger the surface instinct. Do not use `canSeeSky` as the only surface test.
 - Geometric line of sight is not the same as visual recognition. Lighting, blindness, distance, apparent size, and obstruction must affect visual clarity.
 - The awareness cache is temporary gaze/progress tracking only. It may be cleared when no tracking is needed. Encounter state and already-recognized entity state are separate.
@@ -27,7 +28,7 @@
 - Thought data belongs in an editable JSON file under the game's config directory, seeded from the bundled defaults.
 
 ## Architecture expectations
-Keep scanning/classification, encounter state, awareness, thought selection/data, HUD rendering, and audio as separate responsibilities. Client-only presentation and gaze tracking must not leak into dedicated-server code. Scan loaded entities only; never force chunk loads.
+Keep scanning/classification, encounter state, awareness, thought selection/data, and HUD rendering as separate responsibilities. Client-only presentation and gaze tracking must not leak into dedicated-server code. Scan loaded entities only; never force chunk loads.
 
 ## Build and verification
 - Build target: Forge 1.20.1 / Java 17.

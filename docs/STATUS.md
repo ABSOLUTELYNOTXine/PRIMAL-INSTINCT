@@ -6,37 +6,35 @@ Updated: 2026-11-28
 
 - Branch: `dev/initial-implementation`
 - Target: Minecraft 1.20.1 / Forge 47.4.28 / Java 17
-- The target version is the initial project assumption, not a value taken from an existing source tree (the repository was empty at project start).
+- This is a new project scaffold, not a port of an existing codebase.
 
-## Implemented in the current branch
+## First prototype scope
 
-- Forge mod scaffold, client config and GitHub Actions build workflow on the GitHub-hosted `windows-2022` runner.
-- Configurable threat scan with a 50-block base radius, crouch bonus and sprint reduction.
-- Surface filtering using the terrain heightmap and the full entity AABB.
-- Threat classification separated from size; vanilla hostile marker, active aggression, player targeting, and explicit modded entity type overrides.
-- Explicit ignored entity type IDs for safe modded giants and other exceptions.
-- AABB scale classification using the largest width/depth/height dimension, including the 20-block titanic tier and larger entities.
-- Spatial grouping by distance between bounding boxes; massive-threat priority and encounter escalation when a threat appears or grows into a massive tier.
+- Client-side scanning of loaded entities within a configurable 50-block base radius.
+- Terrain-height surface filter using the full entity AABB.
+- Threat classification separated from physical size, with modded include/exclude entity type lists.
+- AABB scale tiers based on the largest dimension, including 20-block and larger entities.
+- Spatial grouping based on distance between bounding boxes, plus giant-threat priority.
 - Temporary gaze-awareness cache separated from encounter recognition state.
-- Visual clarity based on line of sight, local brightness, blindness, Night Vision, Darkness, distance and apparent AABB size.
-- JSON thought selector with required/preferred/forbidden tags, fallback selection and recent-history protection.
-- 400 distinct bundled English thoughts. New default IDs merge into the user's config JSON while existing text edits are preserved.
-- Animated client HUD thought renderer.
-- Non-directional dynamic heartbeat placeholder with smooth volume/pitch adjustment and fade-out.
+- Visual clarity based on view-ray intersection with the entity AABB, block obstruction, local brightness, blindness, Night Vision, Darkness, distance and apparent size.
+- Context tags for distance, aggression, approach, weather, biome, vertical position, behind, darkness, silhouettes and occlusion.
+- 400 distinct bundled English thoughts, editable in config and merged by ID without overwriting existing text edits.
+- Animated HUD thought renderer.
+- No audio code or audio playback in the first prototype.
 
 ## Verification
 
-- Confirmed successful full Gradle build: commit `08834cff3891080a8c336630f480e5c368f7b7ce` (workflow run 18). That successful build predates the final AABB sizing/grouping, modded entity overrides, config JSON merge, and full-AABB surface-filter refinements.
-- The latest code at the time of this status update is not yet verified by a completed build. Latest workflow attempts failed before runner assignment: GitHub reported `runner_id: 0`, an empty runner name, and no job steps. This is a runner allocation failure, not compiler output.
-- No in-game test has been performed yet. The test matrix in `IMPLEMENTATION_PLAN.md` remains outstanding.
+- Confirmed successful Gradle build: commit `08834cff3891080a8c336630f480e5c368f7b7ce` (workflow run 18). This predates the final AABB sizing/grouping, modded entity overrides, config JSON merge, and current visual-ray changes.
+- Later latest-branch workflows failed before a runner was assigned: GitHub reported `runner_id: 0`, empty runner name and no job steps. These attempts produced no Java compiler output.
+- The current tree was missing `src/main/resources/META-INF/mods.toml` and `pack.mcmeta`; they are being restored before the first prototype build.
+- No in-game test has been performed yet. Follow `docs/FIRST_PROTOTYPE_TESTS.md`.
 
 ## Remaining work
 
-1. Get a successful CI build for the latest commit and fix any compiler errors it exposes.
-2. Test surface filtering, 20×20 and taller AABBs, modded hostile inclusion/exclusion, recognition in darkness, group selection and encounter reset in a real client.
-3. Tune radius, recognition gain/fade, HUD animation and pressure volume from in-game feedback.
-4. Replace the vanilla Warden heartbeat placeholder and add a separate low-frequency pressure layer when original audio assets are available.
-5. Add fog-specific tags only when a reliable fog signal is available; do not treat ordinary rain or night as fog.
-6. Expand beyond 400 thoughts after repetition testing shows which situations need more unique lines.
+1. Obtain a successful build for the latest code and fix any compiler errors it exposes.
+2. Run the client and verify mod loading and the HUD trigger.
+3. Test surface filtering, 20×20 and taller AABBs, modded threat include/exclude, recognition in darkness, groups and encounter reset.
+4. Tune radius, recognition gain/fade and HUD animation using in-game feedback.
+5. Expand the thought set beyond 400 only after repetition testing identifies missing contexts.
 
 Do not describe the mod as release-ready until the latest code compiles and the in-game test matrix has been exercised.
