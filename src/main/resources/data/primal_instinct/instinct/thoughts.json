@@ -3005,5 +3005,2013 @@
     "prefers": [],
     "forbids": [],
     "weight": 2
+  },
+  {
+    "id": "context-below-01",
+    "text": "Something is moving below me.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-02",
+    "text": "There is a presence down the slope.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-03",
+    "text": "I can feel something lower in the terrain.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-04",
+    "text": "Whatever is nearby is beneath my position.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-05",
+    "text": "I should not forget to watch the lower ground.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-06",
+    "text": "Something is moving somewhere below.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-07",
+    "text": "The ground falls away toward something dangerous.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-below-08",
+    "text": "I do not like what is waiting beneath this ledge.",
+    "kind": "opening",
+    "requires": [
+      "below"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-01",
+    "text": "They are spread around me.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-02",
+    "text": "I have too many directions to watch.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-03",
+    "text": "There is no obvious safe side.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-04",
+    "text": "I am being pressed from several directions.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-05",
+    "text": "I should find a way out before they close in.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-06",
+    "text": "Every direction feels occupied.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-07",
+    "text": "I cannot keep all of them in sight.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-surrounded-08",
+    "text": "I need space. They are taking it away.",
+    "kind": "opening",
+    "requires": [
+      "surrounded"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-01",
+    "text": "Something is slowly getting closer.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-02",
+    "text": "I can feel the distance changing.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-03",
+    "text": "It is coming nearer, step by step.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-04",
+    "text": "Something is moving toward me.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-05",
+    "text": "The presence is no longer staying still.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-06",
+    "text": "It is closing the gap.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-07",
+    "text": "I think it is heading this way.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-08",
+    "text": "That movement is coming closer.",
+    "kind": "opening",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-01",
+    "text": "It is keeping just far enough away.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-02",
+    "text": "Something is following without rushing.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-03",
+    "text": "I think it is waiting for me to slip.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-04",
+    "text": "It keeps appearing at the edge of my attention.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-05",
+    "text": "Something is matching my path.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-06",
+    "text": "It has not stopped following.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-07",
+    "text": "I cannot shake the feeling that it is tracking me.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-stalking-08",
+    "text": "It is staying quiet while it follows.",
+    "kind": "opening",
+    "requires": [
+      "stalking"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-01",
+    "text": "I cannot trust my eyes right now.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-02",
+    "text": "I know something is near, but I cannot see it.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-03",
+    "text": "My sight is useless. I need to listen.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-04",
+    "text": "Something is close, and I cannot make it out.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-05",
+    "text": "I should not move blindly toward that presence.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-06",
+    "text": "I cannot tell what is in front of me.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-07",
+    "text": "There is something nearby beyond my sight.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-blind-08",
+    "text": "I need to find a safer place before I can see again.",
+    "kind": "opening",
+    "requires": [
+      "blind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-01",
+    "text": "There is nowhere to hide out here.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-02",
+    "text": "Something is exposed against the open ground.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-03",
+    "text": "I have too little cover.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-04",
+    "text": "The open space makes me feel watched.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-05",
+    "text": "Something is crossing the open ground.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-06",
+    "text": "I should not stand still out here.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-07",
+    "text": "The distance is clear, but the danger is not.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-open-08",
+    "text": "There is nothing between me and whatever is out there.",
+    "kind": "opening",
+    "requires": [
+      "open"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-01",
+    "text": "Something is moving across the snow.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-02",
+    "text": "The white ground is hiding a shape.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-03",
+    "text": "I do not like the movement against the snow.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-04",
+    "text": "Something is out there in the cold.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-05",
+    "text": "The snow is too quiet.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-06",
+    "text": "I can sense movement beyond the pale ground.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-07",
+    "text": "Something is crossing the frozen landscape.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-snowy-08",
+    "text": "The cold has not driven everything away.",
+    "kind": "opening",
+    "requires": [
+      "snowy"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-01",
+    "text": "The swamp is moving around me.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-02",
+    "text": "Something is hidden in the wet undergrowth.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-03",
+    "text": "I cannot tell what moved through the reeds.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-04",
+    "text": "The water is not the only thing stirring.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-05",
+    "text": "Something is waiting in the marsh.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-06",
+    "text": "I hear no clear path through this place.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-07",
+    "text": "The swamp feels occupied.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-swamp-08",
+    "text": "Something is moving where the ground turns to water.",
+    "kind": "opening",
+    "requires": [
+      "swamp"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-01",
+    "text": "Something is moving beyond the heat and dust.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-02",
+    "text": "The open sand offers little cover.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-03",
+    "text": "I can feel a presence crossing the waste.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-04",
+    "text": "The desert is not as empty as it looks.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-05",
+    "text": "Something is out there beyond the dunes.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-06",
+    "text": "I should not mistake the silence for safety.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-07",
+    "text": "The ground carries movement from far away.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-desert-08",
+    "text": "Something is near in this empty place.",
+    "kind": "opening",
+    "requires": [
+      "desert"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-01",
+    "text": "Even in daylight, something feels wrong.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-02",
+    "text": "The sun has not made this place safe.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-03",
+    "text": "Something is moving in plain sight, somewhere.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-04",
+    "text": "I should not let the daylight make me careless.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-05",
+    "text": "There is a presence out here despite the light.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-06",
+    "text": "The open day has not cleared my unease.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-07",
+    "text": "Something is nearby, even if I should be able to see it.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-day-08",
+    "text": "I do not feel alone under this sky.",
+    "kind": "opening",
+    "requires": [
+      "day"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-01",
+    "text": "It feels like just one thing out there.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-02",
+    "text": "One presence is enough to make me uneasy.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-03",
+    "text": "Something is keeping to itself nearby.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-04",
+    "text": "I think there is only one set of movements.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-05",
+    "text": "One thing is watching from somewhere close.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-06",
+    "text": "The quiet seems to belong to a single presence.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-07",
+    "text": "I should not underestimate a lone hunter.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-isolated-08",
+    "text": "Something is alone out there. So am I.",
+    "kind": "opening",
+    "requires": [
+      "isolated"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-01",
+    "text": "That outline does not look right.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-02",
+    "text": "I can only see its shape.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-03",
+    "text": "The silhouette shifted.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-04",
+    "text": "Something is outlined against the dark.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-05",
+    "text": "I cannot make out the details.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-06",
+    "text": "That shape is too large to ignore.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-07",
+    "text": "I saw a form where there should be nothing.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-silhouette-08",
+    "text": "The outline disappeared before I could place it.",
+    "kind": "opening",
+    "requires": [
+      "silhouette"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-01",
+    "text": "I can see something moving nearby.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-02",
+    "text": "That shape is becoming easier to distinguish.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-03",
+    "text": "I can make out a figure in the distance.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-04",
+    "text": "Something is clearly moving over there.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-05",
+    "text": "I can see enough to know I am not alone.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-06",
+    "text": "There is a creature in view.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-07",
+    "text": "I should not look away from that movement.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-clear_view-08",
+    "text": "I can finally make out what is there.",
+    "kind": "opening",
+    "requires": [
+      "clear_view"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-01",
+    "text": "The rain and darkness leave too much unseen.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-02",
+    "text": "Something moves beyond the rain-soaked trees.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-03",
+    "text": "Night has swallowed the sound of its approach.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-04",
+    "text": "I cannot tell where the rain ends and movement begins.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-05",
+    "text": "Something is out there in the wet darkness.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-06",
+    "text": "The storm has made the night feel closer.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-07",
+    "text": "Rain keeps breaking up the shapes around me.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-rain-night-08",
+    "text": "I should not trust what little I can see tonight.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-01",
+    "text": "Thunder is loud, but that presence is closer.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-02",
+    "text": "Something is near enough to hear through the storm.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-03",
+    "text": "The next rumble may hide its approach.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-04",
+    "text": "I cannot let the thunder distract me.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-05",
+    "text": "Something is close in this storm.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-06",
+    "text": "The storm is loud. The danger is louder in my head.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-07",
+    "text": "I need to move before the next thunderclap.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-storm-close-08",
+    "text": "Whatever is near has not been driven away by the storm.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-01",
+    "text": "A colossal shape is hidden in the dark.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-02",
+    "text": "I cannot see the whole thing. I do not want to.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-03",
+    "text": "Something enormous is swallowing the light.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-04",
+    "text": "The darkness cannot hide its size.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-05",
+    "text": "I can only make out a massive outline.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-06",
+    "text": "That shadow is far too large to be ordinary.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-07",
+    "text": "Something huge is standing beyond what I can see.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-colossal-dark-08",
+    "text": "I wish I knew how far away that enormous shape was.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "dark"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-01",
+    "text": "Something huge is among them.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-02",
+    "text": "One of them feels much larger than the rest.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-03",
+    "text": "The group is hiding something enormous.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-04",
+    "text": "There is a giant presence inside that movement.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-05",
+    "text": "Too many shapes, and one is much too big.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-06",
+    "text": "I cannot tell where the largest one is.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-07",
+    "text": "Something massive is moving with the others.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-massive-swarm-08",
+    "text": "The group feels wrong. Something huge is there.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-01",
+    "text": "I cannot take a hit right now.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-02",
+    "text": "I need to get away before it reaches me.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-03",
+    "text": "I am too weak to face what is this close.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-04",
+    "text": "I have no room for another mistake.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-05",
+    "text": "I need cover. Now.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-06",
+    "text": "This is the worst possible moment.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-07",
+    "text": "I should retreat before it gets closer.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-vulnerable-critical-08",
+    "text": "I cannot afford to stand my ground.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "critical"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-01",
+    "text": "Something is right behind me.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-02",
+    "text": "I can feel it at my back.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-03",
+    "text": "It is too close for me to ignore.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-04",
+    "text": "I need to turn around.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-05",
+    "text": "Something is almost on my heels.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-06",
+    "text": "I should not let it get any closer.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-07",
+    "text": "There is no distance left behind me.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-behind-close-08",
+    "text": "I need to move before I look back.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-01",
+    "text": "Something is watching from above in the dark.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-02",
+    "text": "The branches are hiding something overhead.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-03",
+    "text": "I heard movement above me.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-04",
+    "text": "There is a shape higher up.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-05",
+    "text": "Something is moving along the heights.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-06",
+    "text": "I should look toward the treetops.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-07",
+    "text": "The darkness above is not empty.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-above-night-08",
+    "text": "Something is keeping to the high ground.",
+    "kind": "opening",
+    "requires": [
+      "above",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-01",
+    "text": "Something is coming closer through the night.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-02",
+    "text": "I can feel it moving toward me in the dark.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-03",
+    "text": "That presence is closing in after sundown.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-04",
+    "text": "Something is approaching where I cannot see it.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-05",
+    "text": "The night is hiding its movement.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-06",
+    "text": "I can sense it getting nearer.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-07",
+    "text": "Something is crossing the darkness toward me.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-approaching-night-08",
+    "text": "I should not wait for it to reach the light.",
+    "kind": "opening",
+    "requires": [
+      "approaching",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-01",
+    "text": "Something impossibly large is very close.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-02",
+    "text": "I am standing far too near that enormous thing.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-03",
+    "text": "The presence is overwhelming at this distance.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-04",
+    "text": "I should get away from something that large.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-05",
+    "text": "It is too big to be this close.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-06",
+    "text": "I can feel its scale all around me.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-07",
+    "text": "There is no mistaking how enormous it is now.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "context-titanic-close-08",
+    "text": "I need distance from that thing.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
   }
 ]
