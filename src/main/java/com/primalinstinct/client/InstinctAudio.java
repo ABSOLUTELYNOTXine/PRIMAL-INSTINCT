@@ -28,7 +28,7 @@ public final class InstinctAudio {
 
     public static void stop() {
         if (pressureSound != null) {
-            pressureSound.stop();
+            pressureSound.shutdown();
             pressureSound = null;
         }
     }
