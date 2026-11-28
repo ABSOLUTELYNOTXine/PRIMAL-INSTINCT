@@ -17,13 +17,14 @@
 - Never show coordinates, exact enemy counts, health bars, outlines, through-wall highlights or directional enemy radar.
 - Base scan radius: 50 blocks. Candidate detection does not guarantee a warning.
 - Hostility and physical size are independent; passive giants are not threats by size alone.
-- Any hostile AABB dimension >20 blocks receives an absurd-scale tier.
+- Effective size combines horizontal footprint `sqrt(width × depth)` with capped vertical contribution `min(height × 0.65, horizontal × 2.5)`. Tiers: Large 1.5+, Massive 3+, Colossal 6+, Titanic 11+, Absurd >20. A 1.25 × 1.25 × 3 entity is Large and separately tagged `tall`.
 - Deep underground entities are normally excluded. The only default underground exception is Alex's Caves Luxtructosaurus (`alexscaves:luxtructosaurus`).
 - Luxtructosaurus is separately allowlisted for rare reaction testing. Its registered 6×8.5 AABB is not >20.
 - Visual recognition depends on lighting, view direction, distance, apparent size, blindness, Night Vision and obstruction.
 - Awareness cache is temporary gaze/progress tracking; encounter state is separate.
 - Ordinary opening thoughts have a 90-second global cooldown. Target acquisition and sustained AABB-based approach can interrupt it with repeat protection.
 - Known AABBs are tracked each client tick. Player motion toward a stationary mob must not count as entity approach.
+- `/p force` is a client-only preview command. Categories include `normal`, `urgent`, `rare`, `boss`, `absurd` and size contexts; `/p force text <message>` previews custom wording without changing encounter state.
 - Thought JSON is editable. New IDs merge; default migrations update only unchanged old lines and preserve user edits.
 
 ## Architecture

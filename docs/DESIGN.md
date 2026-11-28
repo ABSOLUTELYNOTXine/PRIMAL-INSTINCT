@@ -14,7 +14,7 @@ Primal Instinct simulates a player's instinctive awareness of dangerous creature
 ## Threat classification and scale
 Hostility and size are independent. Hostile marker interfaces, active aggression, targeting the player, or explicit registry-ID overrides can establish hostility. Tame creatures, allies and ignored IDs are excluded. Size alone never establishes hostility.
 
-AABB scale uses the largest dimension: ordinary <2.5, large 2.5–4, massive 4–8, colossal 8–12, titanic 12–20, absurd >20 blocks. Absurd scale changes presentation only after hostility is established.
+Effective AABB scale uses `sqrt(width × depth)` for horizontal footprint and `min(height × 0.65, horizontal footprint × 2.5)` for capped vertical contribution. Effective size is the larger value. Tiers: ordinary below 1.5, Large 1.5–3, Massive 3–6, Colossal 6–11, Titanic 11–20, Absurd above 20. A 1.25 × 1.25 × 3 creature is Large; a 3 × 3 footprint starts at Massive; an 11 × 11 footprint starts at Titanic. A separate `tall` tag captures narrow, unusually tall bodies. Absurd scale changes presentation only after hostility is established.
 
 ## Actual movement and urgent events
 Approach is not inferred from the shrinking distance between player and entity. A tracker stores the previous AABB and the player's position at that sample, then measures the entity hitbox's world-space translation toward that previous player position. Multiple aligned samples are required.
@@ -36,8 +36,11 @@ One entity is `single`, two nearby threats are `pair`, three or more in a spatia
 
 One opening thought is allowed per unresolved encounter, subject to 90-second global cooldown. Target acquisition and verified approach can interrupt it. Simultaneous urgency events are merged. Rare reactions occur once per encounter for absurd-scale or configured special entities.
 
+## Client preview command
+`/p force` previews a random normal thought. Categories include `urgent`, `escalation`, `rare`, `boss`, `absurd`, `tall`, `large`, `massive`, `colossal`, `titanic` and `all`. `/p force text <message>` previews custom HUD text without changing threat or encounter state.
+
 ## Thoughts and rare reactions
-Thought JSON uses `requires`, `prefers`, `forbids`, `weight`, `kind` and `revision`. The bundled bank now contains 477 unique lines. Default corrections migrate only when the saved text still equals the old default; customized lines are preserved.
+Thought JSON uses `requires`, `prefers`, `forbids`, `weight`, `kind` and `revision`. The bundled bank now contains 482 unique lines. Default corrections migrate only when the saved text still equals the old default; customized lines are preserved.
 
 Thoughts must remain short, uncertain and first-person. Do not claim an entity is moving, approaching, following or keeping pace unless code measures it.
 

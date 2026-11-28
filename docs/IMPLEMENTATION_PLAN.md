@@ -21,6 +21,8 @@
 - [x] Direct/peripheral/outside-view and occluded thought contexts.
 - [x] Local block-ray openness rather than biome-based open detection.
 - [x] Safe default text migration preserving user edits.
+- [x] Add `/p force` client preview command with category and custom-text modes.
+- [x] Rebalance AABB size to horizontal footprint plus capped vertical contribution; add the `tall` context.
 - [ ] Build this updated branch.
 - [ ] Test live client behavior, especially Luxtructosaurus and movement.
 
@@ -29,7 +31,7 @@
 - [ ] Test clarity in daylight, torchlight, dark, Night Vision and Blindness.
 - [ ] Test open-space detection in forest, plain, cave mouth, ruins and canopy.
 - [ ] Test repetition and rare reaction frequency over longer sessions.
-- [ ] Expand beyond 477 thoughts only when tests reveal missing cases.
+- [ ] Expand beyond 482 thoughts only when tests reveal missing cases.
 
 ## Note
 Alex's Caves registers Luxtructosaurus at 6×8.5 blocks. It is not a >20 test; it is a named cave-boss and rare-reaction exception.

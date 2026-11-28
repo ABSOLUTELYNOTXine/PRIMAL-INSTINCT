@@ -29,6 +29,9 @@ public final class ThoughtContext{
         if(group.size()>=5)tags.add("crowded");
         if(group.isSwarm()&&isSurrounded(player,group.members()))tags.add("surrounded");
         ThreatScale scale=largest.scale();
+        if(largest.height()>=3.0D
+                && largest.height()>Math.max(largest.horizontalWidth(),largest.horizontalDepth())*1.5D)
+            tags.add("tall");
         if(scale.isMassiveOrLarger())tags.add("massive");
         if(scale==ThreatScale.LARGE)tags.add("large");
         if(scale==ThreatScale.COLOSSAL)tags.add("colossal");

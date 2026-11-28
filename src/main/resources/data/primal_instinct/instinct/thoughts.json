@@ -7076,5 +7076,78 @@
     "forbids": [],
     "weight": 1,
     "revision": 1
+  },
+  {
+    "id": "tall-01",
+    "text": "That thing reaches higher than I expected.",
+    "kind": "opening",
+    "requires": [
+      "tall"
+    ],
+    "prefers": [
+      "in_view",
+      "clear_view"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "tall-02",
+    "text": "I would have to look up to get a better view.",
+    "kind": "opening",
+    "requires": [
+      "tall"
+    ],
+    "prefers": [
+      "peripheral"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "tall-03",
+    "text": "That is a lot of height for something so narrow.",
+    "kind": "opening",
+    "requires": [
+      "tall"
+    ],
+    "prefers": [
+      "large"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "tall-04",
+    "text": "I cannot quite tell where its outline ends.",
+    "kind": "opening",
+    "requires": [
+      "tall"
+    ],
+    "prefers": [
+      "dim",
+      "silhouette"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "tall-05",
+    "text": "I did not notice how high it stood until now.",
+    "kind": "opening",
+    "requires": [
+      "tall",
+      "in_view"
+    ],
+    "prefers": [
+      "clear_view"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
   }
 ]

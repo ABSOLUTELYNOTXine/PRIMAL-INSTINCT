@@ -23,6 +23,8 @@ import net.minecraftforge.fml.common.Mod;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
+import java.util.Locale;
+import java.util.function.Predicate;
 @Mod.EventBusSubscriber(modid=PrimalInstinct.MOD_ID,bus=Mod.EventBusSubscriber.Bus.FORGE,value=Dist.CLIENT)
 public final class ClientInstinctController{
     private static final AwarenessTracker AWARENESS=new AwarenessTracker();
@@ -65,6 +67,49 @@ public final class ClientInstinctController{
         AWARENESS.tick(player,candidates,ENCOUNTERS);
         ENCOUNTERS.reconcileRecognition(candidates);
     }
+    public static boolean forceThought(String requestedCategory) {
+        if (Minecraft.getInstance().player == null) return false;
+        if (!databaseLoaded) {
+            DATABASE.load();
+            databaseLoaded = true;
+        }
+
+        String category = requestedCategory.toLowerCase(Locale.ROOT);
+        Predicate<ThoughtDefinition> filter = switch (category) {
+            case "normal" -> t -> "opening".equals(t.kind);
+            case "urgent" -> t -> "urgent".equals(t.kind);
+            case "escalation" -> t -> "escalation".equals(t.kind);
+            case "rare" -> t -> "rare_reaction".equals(t.kind);
+            case "boss" -> t -> "rare_reaction".equals(t.kind) && t.id.startsWith("rare-boss-");
+            case "absurd" -> t -> "rare_reaction".equals(t.kind) && t.id.startsWith("rare-absurd-");
+            case "tall" -> t -> t.requires != null && t.requires.contains("tall");
+            case "large" -> t -> t.requires != null && t.requires.contains("large");
+            case "massive" -> t -> t.requires != null && t.requires.contains("massive");
+            case "colossal" -> t -> t.requires != null && t.requires.contains("colossal");
+            case "titanic" -> t -> t.requires != null && t.requires.contains("titanic");
+            case "all" -> t -> true;
+            default -> null;
+        };
+        if (filter == null) return false;
+
+        ThoughtDefinition thought = SELECTOR.chooseAny(DATABASE, filter);
+        if (thought == null) return false;
+        if ("rare_reaction".equals(thought.kind)) {
+            ThoughtHud.showRare(thought.text, tickCounter);
+        } else {
+            ThoughtHud.show(thought.text,
+                    "urgent".equals(thought.kind) || "escalation".equals(thought.kind),
+                    tickCounter);
+        }
+        return true;
+    }
+
+    public static boolean forceText(String forcedText) {
+        if (Minecraft.getInstance().player == null || forcedText == null || forcedText.isBlank()) return false;
+        ThoughtHud.show(forcedText, false, tickCounter);
+        return true;
+    }
+
     public static int getTickCounter(){return tickCounter;}
     private static void reset(){
         candidates=new ArrayList<>();AWARENESS.clear();MOVEMENT.clear();ENCOUNTERS.reset();SELECTOR.clearHistory();

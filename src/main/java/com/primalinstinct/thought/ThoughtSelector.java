@@ -8,6 +8,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ThreadLocalRandom;
+import java.util.function.Predicate;
 
 public final class ThoughtSelector {
     private static final int HISTORY_LIMIT = 10;
@@ -53,6 +54,37 @@ public final class ThoughtSelector {
             }
         }
         return selected;
+    }
+
+    public ThoughtDefinition chooseAny(ThoughtDatabase database, Predicate<ThoughtDefinition> filter) {
+        List<ThoughtDefinition> matching = database.all().stream().filter(filter).toList();
+        if (matching.isEmpty()) return null;
+
+        Set<String> history = new HashSet<>(recentIds);
+        List<ThoughtDefinition> fresh = matching.stream()
+                .filter(thought -> !history.contains(thought.id))
+                .toList();
+        if (!fresh.isEmpty()) matching = fresh;
+
+        int totalWeight = matching.stream().mapToInt(thought -> Math.max(1, thought.weight)).sum();
+        int roll = ThreadLocalRandom.current().nextInt(Math.max(1, totalWeight));
+        ThoughtDefinition selected = matching.get(0);
+        for (ThoughtDefinition candidate : matching) {
+            roll -= Math.max(1, candidate.weight);
+            if (roll < 0) {
+                selected = candidate;
+                break;
+            }
+        }
+        remember(selected);
+        return selected;
+    }
+
+    private void remember(ThoughtDefinition thought) {
+        if (thought.id != null && !thought.id.isBlank()) {
+            recentIds.addLast(thought.id);
+            while (recentIds.size() > HISTORY_LIMIT) recentIds.removeFirst();
+        }
     }
 
     private List<RankedThought> rank(List<ThoughtDefinition> definitions, Set<String> context, String kind) {

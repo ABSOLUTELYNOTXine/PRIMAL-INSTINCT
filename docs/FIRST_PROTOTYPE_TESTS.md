@@ -44,3 +44,19 @@ Audio remains out of scope.
 - Verify all sticker frames play and the effect fades completely.
 - Never show coordinates, exact entity counts, entity IDs or directional indicators.
 - Play for 20 minutes and report repeated or situationally incorrect thoughts.
+
+
+## Force-preview command
+- `/p force` previews a random normal thought.
+- `/p force rare`, `/p force boss`, `/p force absurd` preview rare reactions.
+- `/p force urgent` and `/p force escalation` preview their event categories.
+- `/p force tall`, `/p force large`, `/p force massive`, `/p force colossal`, `/p force titanic` preview size-context lines.
+- `/p force all` can preview any database line.
+- `/p force text <message>` previews custom HUD text. These are client-only previews and do not alter encounter state.
+
+## Revised size tiers
+1. 1.25 × 1.25 × 3: Large plus the tall context, not Massive.
+2. 3 × 3: Massive.
+3. 6 × 6: Colossal.
+4. 11 × 11: Titanic.
+5. Effective size above 20: Absurd rare reaction.
