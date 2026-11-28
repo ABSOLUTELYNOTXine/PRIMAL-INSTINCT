@@ -8,6 +8,7 @@ import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
+import net.minecraftforge.common.Tags;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -76,6 +77,8 @@ public final class ThoughtContext {
 
         if (nearest.entity().getY() > player.getY() + 3.0D) {
             tags.add("above");
+        } else if (nearest.entity().getY() < player.getY() - 3.0D) {
+            tags.add("below");
         }
 
         double dx = nearest.entity().getX() - player.getX();
@@ -105,8 +108,18 @@ public final class ThoughtContext {
         var biome = level.getBiome(playerPos);
         if (biome.is(BiomeTags.IS_FOREST)) {
             tags.add("forest");
-        } else if (biome.is(BiomeTags.IS_PLAINS)) {
+        }
+        if (biome.is(Tags.Biomes.IS_PLAINS)) {
             tags.add("open");
+        }
+        if (biome.is(Tags.Biomes.IS_SNOWY)) {
+            tags.add("snowy");
+        }
+        if (biome.is(Tags.Biomes.IS_SWAMP)) {
+            tags.add("swamp");
+        }
+        if (biome.is(Tags.Biomes.IS_DESERT)) {
+            tags.add("desert");
         }
 
         int light = level.getMaxLocalRawBrightness(nearest.entity().blockPosition());
