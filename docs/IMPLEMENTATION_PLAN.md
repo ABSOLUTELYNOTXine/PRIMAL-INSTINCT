@@ -1,0 +1,32 @@
+# Implementation plan
+
+## Phase 1 — foundation
+- [x] Establish Forge 1.20.1 / Java 17 project and GitHub-hosted Windows build workflow.
+- [ ] Add configurable threat scanning and surface filtering.
+- [ ] Classify hostility separately from AABB scale, supporting 20×20 footprints.
+- [ ] Add spatial clustering and encounter lifecycle state.
+- [ ] Add temporary gaze-awareness cache and visual-clarity limits for darkness.
+- [ ] Add JSON-backed thought database with a substantial curated seed.
+- [ ] Add animated HUD thought renderer.
+- [ ] Add non-directional dynamic audio-pressure instance.
+- [ ] Build and inspect CI output.
+
+## Phase 2 — content and fidelity
+- Expand the thought database to 400–600 distinct lines with coverage for dark/dim/night, weather, terrain, groups, scale tiers, approach behavior, player condition and rare combinations.
+- Add more nuanced fog/foliage visibility and special biome/terrain context only where it can be detected reliably.
+- Replace the temporary vanilla heartbeat source with original audio assets.
+- Tune fade, easing, cadence and sound curves in-game.
+
+## Phase 3 — test matrix
+- surface hostile, underground hostile, hostile on a cliff, tame wolf, allied mob, giant passive herbivore;
+- ordinary hostile and hostile footprints from 4×4 through 20×20;
+- one threat, a clustered group of three, and three distant unrelated threats;
+- direct view in daylight, dim light, pitch darkness, Night Vision and Blindness;
+- opaque wall, tree trunk, dense foliage and weather;
+- threat approaches, rushes, stops, dies, leaves range, becomes recognized, then a new threat arrives;
+- no duplicate text spam, no sound direction cue, no client-class crash on dedicated server.
+
+## Current known limitations
+- The repository was empty when implementation began. This project structure and code are a new baseline, not a port of an existing mod.
+- Minecraft/Forge version was not specified in the design brief; Forge 1.20.1 / Java 17 is the initial compatibility assumption.
+- No original sound assets were present; the initial audio implementation uses a vanilla placeholder.
