@@ -1,0 +1,3009 @@
+[
+  {
+    "id": "single-01",
+    "text": "Something is close enough to matter.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-02",
+    "text": "I do not like how quiet it got.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-03",
+    "text": "The air feels wrong.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-04",
+    "text": "There is something nearby.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-05",
+    "text": "I should pay attention.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-06",
+    "text": "Something is sharing this space with me.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-07",
+    "text": "That silence does not feel empty.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-08",
+    "text": "I am not alone out here.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-09",
+    "text": "Something is waiting beyond my attention.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-10",
+    "text": "A faint unease settles in.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-11",
+    "text": "There is movement I have not placed.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-12",
+    "text": "The world feels a little too still.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-13",
+    "text": "Something is keeping its distance.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-14",
+    "text": "I should not linger here.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-15",
+    "text": "Something is near, but not clear.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-16",
+    "text": "I felt that before I heard anything.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-17",
+    "text": "My instincts are pulling at me.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-18",
+    "text": "There is a presence nearby.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-19",
+    "text": "Something is out there.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "single-20",
+    "text": "I should look around before moving on.",
+    "kind": "opening",
+    "requires": [
+      "single"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-01",
+    "text": "Something is out there, farther than I can make out.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-02",
+    "text": "A distant presence has entered the edge of my attention.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-03",
+    "text": "There is movement somewhere beyond the quiet.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-04",
+    "text": "I feel watched from a long way off.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-05",
+    "text": "Something is lingering at the edge of the area.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-06",
+    "text": "The quiet has a shape in the distance.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-07",
+    "text": "I should keep the open ground in sight.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-08",
+    "text": "Something is moving where I cannot quite see it.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-09",
+    "text": "There is a reason this place feels less empty.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "far-10",
+    "text": "I have a little time, but not endless time.",
+    "kind": "opening",
+    "requires": [
+      "far"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-01",
+    "text": "Whatever that is, it is not far now.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-02",
+    "text": "I can feel it somewhere ahead.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-03",
+    "text": "Something is moving through the area.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-04",
+    "text": "The space around me feels occupied.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-05",
+    "text": "I may have company.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-06",
+    "text": "Something is keeping pace nearby.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-07",
+    "text": "I should stop and listen.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "medium-08",
+    "text": "I do not think I am alone on this path.",
+    "kind": "opening",
+    "requires": [
+      "medium"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-01",
+    "text": "It is closer than I expected.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-02",
+    "text": "Something is much too near.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-03",
+    "text": "I should be ready to move.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-04",
+    "text": "That presence is getting difficult to ignore.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-05",
+    "text": "I can almost feel it beside me.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-06",
+    "text": "There is not much space between us now.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-07",
+    "text": "I should not turn my back for long.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-08",
+    "text": "Something is just beyond my reach.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-09",
+    "text": "I need to pay attention right now.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "close-10",
+    "text": "The distance is shrinking.",
+    "kind": "opening",
+    "requires": [
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-01",
+    "text": "It is right here.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-02",
+    "text": "Too close. Move.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-03",
+    "text": "I have almost no room to react.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-04",
+    "text": "Something is dangerously close.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-05",
+    "text": "Do not freeze.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-06",
+    "text": "I need to move now.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-07",
+    "text": "There is no time to second-guess this.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "critical-08",
+    "text": "Whatever is nearby is much too close.",
+    "kind": "opening",
+    "requires": [
+      "critical"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-01",
+    "text": "Something is out there...",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-02",
+    "text": "I cannot make it out.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-03",
+    "text": "The darkness is hiding something.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-04",
+    "text": "I saw a shape, but nothing more.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-05",
+    "text": "That shadow moved.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-06",
+    "text": "I cannot tell what is standing there.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-07",
+    "text": "There is a shape beyond the light.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-08",
+    "text": "Something broke the darkness.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-09",
+    "text": "I looked right at it and still cannot see it.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-10",
+    "text": "My eyes are giving me nothing.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-11",
+    "text": "Something is moving just beyond sight.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-12",
+    "text": "I do not trust that silhouette.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-13",
+    "text": "The dark feels occupied.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-14",
+    "text": "It is closer than it looks.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-15",
+    "text": "I cannot separate it from the trees.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-16",
+    "text": "That was not the wind.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-17",
+    "text": "Something shifted in the black.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-18",
+    "text": "There is a presence where the light ends.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-19",
+    "text": "I need more light.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dark-20",
+    "text": "I do not know what I am looking at.",
+    "kind": "opening",
+    "requires": [
+      "dark"
+    ],
+    "prefers": [
+      "night",
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-01",
+    "text": "I can only make out a shape.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-02",
+    "text": "Something blends into the gloom.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-03",
+    "text": "A shape is moving between the shadows.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-04",
+    "text": "It almost looked like a creature.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-05",
+    "text": "I cannot quite place what I saw.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-06",
+    "text": "My eyes need another moment.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-07",
+    "text": "Something is just outside clear view.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-08",
+    "text": "The outline does not look natural.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-09",
+    "text": "I caught movement, not a face.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "dim-10",
+    "text": "The light is not helping.",
+    "kind": "opening",
+    "requires": [
+      "dim"
+    ],
+    "prefers": [
+      "silhouette",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-01",
+    "text": "Night makes everything feel closer.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-02",
+    "text": "Something is awake out there.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-03",
+    "text": "The dark has not gone quiet.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-04",
+    "text": "I should be careful after sundown.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-05",
+    "text": "Something is moving under the night.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-06",
+    "text": "The night feels crowded.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-07",
+    "text": "I can feel eyes somewhere in the dark.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "night-08",
+    "text": "The silence after dark is wrong.",
+    "kind": "opening",
+    "requires": [
+      "night"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-01",
+    "text": "Something is moving between the trees.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-02",
+    "text": "The forest is not empty.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-03",
+    "text": "I cannot see past the trunks.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-04",
+    "text": "The trees are hiding movement.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-05",
+    "text": "Something is following through the undergrowth.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-06",
+    "text": "There is too much cover here.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-07",
+    "text": "I do not like how dense this place feels.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "forest-08",
+    "text": "The branches are hiding more than the wind.",
+    "kind": "opening",
+    "requires": [
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rain-01",
+    "text": "The rain is hiding more than sound.",
+    "kind": "opening",
+    "requires": [
+      "rain"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rain-02",
+    "text": "Something is moving through the downpour.",
+    "kind": "opening",
+    "requires": [
+      "rain"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rain-03",
+    "text": "I cannot tell how close it is in this weather.",
+    "kind": "opening",
+    "requires": [
+      "rain"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rain-04",
+    "text": "The rain has swallowed the smaller sounds.",
+    "kind": "opening",
+    "requires": [
+      "rain"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rain-05",
+    "text": "Something is out there beyond the falling water.",
+    "kind": "opening",
+    "requires": [
+      "rain"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "storm-01",
+    "text": "Thunder swallowed a sound.",
+    "kind": "opening",
+    "requires": [
+      "storm"
+    ],
+    "prefers": [
+      "rain",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "storm-02",
+    "text": "I heard something between the thunder.",
+    "kind": "opening",
+    "requires": [
+      "storm"
+    ],
+    "prefers": [
+      "rain",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "storm-03",
+    "text": "The storm makes every distance uncertain.",
+    "kind": "opening",
+    "requires": [
+      "storm"
+    ],
+    "prefers": [
+      "rain",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "storm-04",
+    "text": "Something moved when the sky broke open.",
+    "kind": "opening",
+    "requires": [
+      "storm"
+    ],
+    "prefers": [
+      "rain",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "storm-05",
+    "text": "I do not think the thunder was the only thing I heard.",
+    "kind": "opening",
+    "requires": [
+      "storm"
+    ],
+    "prefers": [
+      "rain",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-01",
+    "text": "There are too many of them...",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-02",
+    "text": "I am not alone out here.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-03",
+    "text": "Something is closing in from more than one side.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-04",
+    "text": "Too many movements at once.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-05",
+    "text": "The area feels occupied.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-06",
+    "text": "They are moving together.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-07",
+    "text": "There is a whole group nearby.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-08",
+    "text": "I cannot keep track of all that movement.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-09",
+    "text": "Too many eyes...",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-10",
+    "text": "I should not let them surround me.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-11",
+    "text": "More than one set of footsteps.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-12",
+    "text": "The ground around me is not quiet.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-13",
+    "text": "They are closer together than I like.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-14",
+    "text": "This is not a single hunter.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "swarm-15",
+    "text": "Something is gathering nearby.",
+    "kind": "opening",
+    "requires": [
+      "swarm"
+    ],
+    "prefers": [
+      "hunting",
+      "close",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "crowded-01",
+    "text": "There is movement in every direction.",
+    "kind": "opening",
+    "requires": [
+      "crowded"
+    ],
+    "prefers": [
+      "swarm",
+      "surrounded"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "crowded-02",
+    "text": "I cannot find a quiet side of this place.",
+    "kind": "opening",
+    "requires": [
+      "crowded"
+    ],
+    "prefers": [
+      "swarm",
+      "surrounded"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "crowded-03",
+    "text": "Too many shapes are moving at once.",
+    "kind": "opening",
+    "requires": [
+      "crowded"
+    ],
+    "prefers": [
+      "swarm",
+      "surrounded"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "crowded-04",
+    "text": "I should not let the group close around me.",
+    "kind": "opening",
+    "requires": [
+      "crowded"
+    ],
+    "prefers": [
+      "swarm",
+      "surrounded"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "crowded-05",
+    "text": "This place is crawling with something.",
+    "kind": "opening",
+    "requires": [
+      "crowded"
+    ],
+    "prefers": [
+      "swarm",
+      "surrounded"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-01",
+    "text": "Something enormous is nearby.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-02",
+    "text": "The ground feels too quiet for something that large.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-03",
+    "text": "That presence is far too big.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-04",
+    "text": "Something huge is moving nearby.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-05",
+    "text": "I do not want to meet whatever that is.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-06",
+    "text": "The shape of the world feels wrong.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-07",
+    "text": "Something massive is sharing this space.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-08",
+    "text": "I can sense a weight in the distance.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-09",
+    "text": "That cannot be an ordinary creature.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-10",
+    "text": "Something towering is out there.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-11",
+    "text": "The silence around it feels unnatural.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-12",
+    "text": "I should not get close to that.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "massive-13",
+    "text": "There is too much of it to mistake.",
+    "kind": "opening",
+    "requires": [
+      "massive"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "colossal-01",
+    "text": "That thing is larger than anything nearby should be.",
+    "kind": "opening",
+    "requires": [
+      "colossal"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "colossal-02",
+    "text": "Something colossal is moving beyond my sight.",
+    "kind": "opening",
+    "requires": [
+      "colossal"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "colossal-03",
+    "text": "I can feel the scale of it without seeing it.",
+    "kind": "opening",
+    "requires": [
+      "colossal"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "colossal-04",
+    "text": "The space around me suddenly feels very small.",
+    "kind": "opening",
+    "requires": [
+      "colossal"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "colossal-05",
+    "text": "I do not think I understand what is out there.",
+    "kind": "opening",
+    "requires": [
+      "colossal"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "titanic-01",
+    "text": "Something titanic is out there.",
+    "kind": "opening",
+    "requires": [
+      "titanic"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "titanic-02",
+    "text": "That presence is almost too large to comprehend.",
+    "kind": "opening",
+    "requires": [
+      "titanic"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "titanic-03",
+    "text": "I should not be anywhere near that thing.",
+    "kind": "opening",
+    "requires": [
+      "titanic"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "titanic-04",
+    "text": "The world feels smaller with it nearby.",
+    "kind": "opening",
+    "requires": [
+      "titanic"
+    ],
+    "prefers": [
+      "dark",
+      "night",
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-01",
+    "text": "It has noticed me.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-02",
+    "text": "That movement is deliberate.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-03",
+    "text": "It is following my path.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-04",
+    "text": "It is not wandering aimlessly.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-05",
+    "text": "I am being watched by something that wants me close.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-06",
+    "text": "It has picked me out.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-07",
+    "text": "I do not think it is going to leave me alone.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "hunting-08",
+    "text": "Something is tracking my movements.",
+    "kind": "opening",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close",
+      "behind",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-01",
+    "text": "It is coming straight at me.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-02",
+    "text": "Something is closing the distance fast.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-03",
+    "text": "I need to move before it reaches me.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-04",
+    "text": "It is moving much too quickly.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-05",
+    "text": "That sound is getting closer in a hurry.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-06",
+    "text": "Do not wait for it to get closer.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "rushing-07",
+    "text": "It is gaining on me.",
+    "kind": "opening",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "above-01",
+    "text": "Something is higher up.",
+    "kind": "opening",
+    "requires": [
+      "above"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "above-02",
+    "text": "I do not like what is above me.",
+    "kind": "opening",
+    "requires": [
+      "above"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "above-03",
+    "text": "There is movement overhead.",
+    "kind": "opening",
+    "requires": [
+      "above"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "above-04",
+    "text": "Something is watching from above.",
+    "kind": "opening",
+    "requires": [
+      "above"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "above-05",
+    "text": "I should look up.",
+    "kind": "opening",
+    "requires": [
+      "above"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "behind-01",
+    "text": "There is something behind me.",
+    "kind": "opening",
+    "requires": [
+      "behind"
+    ],
+    "prefers": [
+      "hunting",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "behind-02",
+    "text": "I should check what is behind me.",
+    "kind": "opening",
+    "requires": [
+      "behind"
+    ],
+    "prefers": [
+      "hunting",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "behind-03",
+    "text": "Something is following from out of sight.",
+    "kind": "opening",
+    "requires": [
+      "behind"
+    ],
+    "prefers": [
+      "hunting",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "behind-04",
+    "text": "I do not like having my back exposed.",
+    "kind": "opening",
+    "requires": [
+      "behind"
+    ],
+    "prefers": [
+      "hunting",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "behind-05",
+    "text": "I can feel something at my back.",
+    "kind": "opening",
+    "requires": [
+      "behind"
+    ],
+    "prefers": [
+      "hunting",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "behind-06",
+    "text": "I should not keep walking without looking around.",
+    "kind": "opening",
+    "requires": [
+      "behind"
+    ],
+    "prefers": [
+      "hunting",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "vulnerable-01",
+    "text": "I cannot afford another mistake.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "vulnerable-02",
+    "text": "I am in no shape for this.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "vulnerable-03",
+    "text": "I need to find somewhere safe.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "vulnerable-04",
+    "text": "I should not take chances right now.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "vulnerable-05",
+    "text": "I am too exposed.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "vulnerable-06",
+    "text": "This is a bad time to be found.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable"
+    ],
+    "prefers": [
+      "close",
+      "critical",
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sneaking-01",
+    "text": "Quiet does not mean safe.",
+    "kind": "opening",
+    "requires": [
+      "sneaking"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sneaking-02",
+    "text": "Something is nearby even now.",
+    "kind": "opening",
+    "requires": [
+      "sneaking"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sneaking-03",
+    "text": "The silence is not mine alone.",
+    "kind": "opening",
+    "requires": [
+      "sneaking"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sneaking-04",
+    "text": "I should not mistake stillness for safety.",
+    "kind": "opening",
+    "requires": [
+      "sneaking"
+    ],
+    "prefers": [
+      "dark",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sprinting-01",
+    "text": "Running has not shaken it.",
+    "kind": "opening",
+    "requires": [
+      "sprinting"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sprinting-02",
+    "text": "Something is keeping up with me.",
+    "kind": "opening",
+    "requires": [
+      "sprinting"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sprinting-03",
+    "text": "I can feel movement matching mine.",
+    "kind": "opening",
+    "requires": [
+      "sprinting"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "sprinting-04",
+    "text": "I cannot outrun what I cannot see.",
+    "kind": "opening",
+    "requires": [
+      "sprinting"
+    ],
+    "prefers": [
+      "hunting",
+      "rushing",
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-01",
+    "text": "Something much larger just entered the area.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-02",
+    "text": "That was not the same presence.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-03",
+    "text": "The danger has changed.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-04",
+    "text": "It is closer than it was.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-05",
+    "text": "They are coming faster now.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-06",
+    "text": "There is something else with them.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-07",
+    "text": "This is getting worse.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-08",
+    "text": "I need to move now.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-09",
+    "text": "I thought I understood what was nearby. I was wrong.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "escalation-10",
+    "text": "Whatever is coming, it is not alone.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1
+  },
+  {
+    "id": "combination-01",
+    "text": "There are too many shapes in the dark.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-02",
+    "text": "I cannot tell how many are moving out there.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-03",
+    "text": "Something enormous is hiding beyond the light.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "massive"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-04",
+    "text": "Night is doing a poor job of hiding something that large.",
+    "kind": "opening",
+    "requires": [
+      "night",
+      "massive"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-05",
+    "text": "I cannot see it, but it knows where I am.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "hunting"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-06",
+    "text": "Something is rushing through the darkness.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "rushing"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-07",
+    "text": "I cannot see what is behind me.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "behind"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-08",
+    "text": "I can barely see it, but it is watching me.",
+    "kind": "opening",
+    "requires": [
+      "dim",
+      "hunting"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-09",
+    "text": "The trees are full of movement.",
+    "kind": "opening",
+    "requires": [
+      "forest",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-10",
+    "text": "Something is following me between the trees.",
+    "kind": "opening",
+    "requires": [
+      "forest",
+      "hunting"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-11",
+    "text": "The storm is hiding too many movements.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-12",
+    "text": "Something is using the rain to get closer.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "hunting"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-13",
+    "text": "I cannot handle a group right now.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "swarm"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-14",
+    "text": "I am in no condition to face something that large.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "massive"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-15",
+    "text": "It is following me from behind.",
+    "kind": "opening",
+    "requires": [
+      "behind",
+      "hunting"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-16",
+    "text": "It is almost on top of me.",
+    "kind": "opening",
+    "requires": [
+      "critical",
+      "rushing"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-17",
+    "text": "Something enormous is awake tonight.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "night"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-18",
+    "text": "Something huge is moving between the trees.",
+    "kind": "opening",
+    "requires": [
+      "colossal",
+      "forest"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-19",
+    "text": "They are closing in together.",
+    "kind": "opening",
+    "requires": [
+      "swarm",
+      "rushing"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  },
+  {
+    "id": "combination-20",
+    "text": "Something far too large is much too close.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "close"
+    ],
+    "prefers": [],
+    "forbids": [],
+    "weight": 2
+  }
+]
