@@ -16,6 +16,9 @@ public final class InstinctAudio {
             return;
         }
 
+        if (pressureSound != null && pressureSound.isStopped()) {
+            pressureSound = null;
+        }
         if (pressureSound == null && pressure < 0.015D) {
             return;
         }
