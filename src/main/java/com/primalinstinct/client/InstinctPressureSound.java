@@ -1,7 +1,6 @@
 package com.primalinstinct.client;
 
 import net.minecraft.client.resources.sounds.AbstractTickableSoundInstance;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
@@ -27,10 +26,14 @@ public final class InstinctPressureSound extends AbstractTickableSoundInstance {
         this.targetPitch = Mth.clamp(1.02F - sizeWeight * 0.34F + pressure * 0.08F, 0.52F, 1.2F);
     }
 
+    public void shutdown() {
+        super.stop();
+    }
+
     @Override
     public void tick() {
         if (player.isRemoved() || !player.isAlive()) {
-            stop();
+            shutdown();
             return;
         }
 
