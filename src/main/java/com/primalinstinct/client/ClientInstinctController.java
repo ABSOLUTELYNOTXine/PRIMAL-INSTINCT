@@ -35,6 +35,7 @@ public final class ClientInstinctController {
 
     private static List<ThreatCandidate> candidates = new ArrayList<>();
     private static Level lastLevel;
+    private static LocalPlayer lastPlayer;
     private static int tickCounter;
     private static int lastScanTick = Integer.MIN_VALUE;
     private static boolean databaseLoaded;
@@ -57,9 +58,10 @@ public final class ClientInstinctController {
             return;
         }
 
-        if (lastLevel != level) {
+        if (lastLevel != level || lastPlayer != player) {
             reset();
             lastLevel = level;
+            lastPlayer = player;
         }
 
         tickCounter++;
@@ -129,6 +131,7 @@ public final class ClientInstinctController {
         InstinctAudio.stop();
         lastScanTick = Integer.MIN_VALUE;
         lastLevel = null;
+        lastPlayer = null;
         databaseLoaded = false;
         tickCounter = 0;
     }
