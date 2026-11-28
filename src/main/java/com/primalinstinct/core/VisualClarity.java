@@ -22,27 +22,43 @@ public final class VisualClarity {
         Level level = player.level();
         int light = level.getMaxLocalRawBrightness(candidate.entity().blockPosition());
         boolean nightVision = player.hasEffect(MobEffects.NIGHT_VISION);
+        boolean darkness = player.hasEffect(MobEffects.DARKNESS);
         if (nightVision) {
             light = 15;
         }
 
         double lightFactor = Math.pow(Math.max(0.0D, light / 15.0D), 0.72D);
-        if (player.hasEffect(MobEffects.DARKNESS)) {
+        if (darkness && !nightVision) {
             lightFactor *= 0.45D;
         }
+        if (level.isRainingAt(candidate.entity().blockPosition())) {
+            lightFactor *= 0.93D;
+        }
+        if (level.isThundering()) {
+            lightFactor *= 0.94D;
+        }
+
+        double apparentExtent = Math.max(
+                Math.max(candidate.horizontalWidth(), candidate.horizontalDepth()),
+                candidate.height() * 0.55D
+        );
+        double apparentRatio = apparentExtent / Math.max(2.0D, candidate.distance());
 
         double maxProgress;
         if (light <= 1 && !nightVision) {
-            maxProgress = 0.42D;
+            // Darkness can reveal a large silhouette, but should not grant full recognition.
+            maxProgress = 0.42D + clamp(apparentRatio * 0.28D, 0.0D, 0.43D);
         } else if (light <= 4 && !nightVision) {
-            maxProgress = 0.72D;
+            maxProgress = 0.72D + clamp(apparentRatio * 0.12D, 0.0D, 0.18D);
         } else {
             maxProgress = 1.0D;
         }
+        if (darkness && !nightVision) {
+            maxProgress = Math.min(maxProgress, 0.78D);
+        }
 
         double distanceFactor = clamp(1.0D - Math.max(0.0D, candidate.distance() - 8.0D) / 85.0D, 0.35D, 1.0D);
-        double angularSize = Math.max(candidate.horizontalWidth(), candidate.horizontalDepth());
-        double sizeFactor = clamp(0.58D + angularSize / Math.max(12.0D, candidate.distance() * 1.4D), 0.58D, 1.0D);
+        double sizeFactor = clamp(0.58D + apparentExtent / Math.max(12.0D, candidate.distance() * 1.4D), 0.58D, 1.0D);
         if (candidate.scale().isMassiveOrLarger()) {
             sizeFactor = Math.max(sizeFactor, 0.88D);
         }
