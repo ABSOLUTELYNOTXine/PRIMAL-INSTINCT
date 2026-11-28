@@ -1,5 +1,7 @@
 package com.primalinstinct.core;
 
+import com.primalinstinct.config.InstinctConfig;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.TamableAnimal;
@@ -17,6 +19,11 @@ public final class ThreatClassifier {
             return null;
         }
 
+        String entityTypeId = BuiltInRegistries.ENTITY_TYPE.getKey(entity.getType()).toString();
+        if (InstinctConfig.IGNORED_ENTITY_TYPES.get().contains(entityTypeId)) {
+            return null;
+        }
+
         if (entity instanceof TamableAnimal tamable && tamable.isTame()) {
             return null;
         }
@@ -26,7 +33,9 @@ public final class ThreatClassifier {
         }
 
         boolean targetingPlayer = entity instanceof Mob mob && mob.getTarget() == player;
-        boolean hostile = entity instanceof Enemy || targetingPlayer;
+        boolean activelyAggressive = entity instanceof Mob mob && mob.isAggressive();
+        boolean explicitlyIncluded = InstinctConfig.ADDITIONAL_THREAT_ENTITY_TYPES.get().contains(entityTypeId);
+        boolean hostile = entity instanceof Enemy || targetingPlayer || activelyAggressive || explicitlyIncluded;
         if (!hostile) {
             return null;
         }
