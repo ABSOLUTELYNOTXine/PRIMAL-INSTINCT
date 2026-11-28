@@ -61,8 +61,8 @@ public final class ThreatScanner {
                 position.getZ()
         );
 
-        // Leaves do not raise this heightmap, so a normal creature under a tree
-        // remains eligible. Deep cave entities sit well below the terrain surface.
-        return position.getY() >= surfaceY - 2;
+        // Use the full bounds: a tall surface creature can have its feet below the terrain height
+        // while a large part of its body is still at or above the surface.
+        return entity.getBoundingBox().maxY >= surfaceY - 2;
     }
 }

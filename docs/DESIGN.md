@@ -13,7 +13,7 @@ The experience is composed of two channels: brief first-person internal thoughts
 - Scan on a configurable interval (initial target: 30 ticks).
 - Sneaking may gently extend the range; sprinting may reduce it.
 - The broad radius only finds candidates. It does not mean all candidates must cause a warning.
-- Only surface-level threats count. Use terrain height and entity position, not canSeeSky alone. Leaves, trees and small overhangs must not accidentally hide ordinary surface creatures from the scanner. Deep cave entities should be ignored.
+- Only surface-level threats count. Use terrain height and full entity bounds, not canSeeSky or feet position alone. Leaves, trees and small overhangs must not accidentally hide ordinary surface creatures from the scanner. Deep cave entities should be ignored.
 - Keep the initial implementation efficient: one broad spatial query per scan, then cheap filtering and cached candidates between scans.
 
 ## Threat classification and physical scale
@@ -63,7 +63,7 @@ Use one opening thought per active unresolved encounter. Do not repeat ordinary 
 
 Thoughts are data, not hard-coded branches. The editable JSON database should use tags for:
 - distance and approach;
-- night, darkness, dim light, rain, thunder and fog;
+- night, darkness, dim light, rain, thunder and fog (fog-specific tagging remains future work until a reliable signal is available);
 - forest, open terrain and other surroundings;
 - above/below/behind/nearby positioning;
 - single threats, clustered groups and surrounded states;
@@ -74,7 +74,7 @@ Thoughts are data, not hard-coded branches. The editable JSON database should us
 
 A thought can require several tags and prefer others. It can also forbid incompatible tags. Selection must have a fallback when no exact combination exists, plus recent-history protection so a small subset does not repeat constantly.
 
-Initial content target: at least 400 genuinely distinct thoughts over the full content pass. The first seed contains 400 curated lines with relevant multi-tag combinations. It is expected to grow toward 500–600 after in-game repetition testing.
+The bundled seed contains 400 curated lines and is expected to grow toward 500–600 after in-game repetition testing. On startup, missing default IDs are merged into the user's config JSON while existing text edits are preserved.
 
 ## Audio
 
