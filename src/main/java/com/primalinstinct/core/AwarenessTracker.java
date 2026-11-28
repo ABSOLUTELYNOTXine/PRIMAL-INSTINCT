@@ -43,7 +43,7 @@ public final class AwarenessTracker {
 
             if (visual.lineOfSight() && visual.viewDot() > 0.72D) {
                 double alignment = Mth.clamp((visual.viewDot() - 0.72D) / 0.28D, 0.0D, 1.0D);
-                float gain = (float) ((0.004D + visual.clarity() * 0.032D) * (0.22D + alignment * 0.78D));
+                float gain = (float) ((0.015D + visual.clarity() * 0.145D) * (0.22D + alignment * 0.78D));
                 current = (float) Math.min(visual.maxProgress(), current + gain);
 
                 if (visual.maxProgress() >= 0.995D && current >= 0.995D) {
@@ -62,7 +62,7 @@ public final class AwarenessTracker {
             }
         }
 
-        // The cache stores gaze progress only. EncounterManager retains recognized IDs.
+        // This cache stores gaze progress only. EncounterManager retains recognized IDs.
         if (!encounters.hasUnrecognizedThreats(candidates)) {
             progress.clear();
         }
