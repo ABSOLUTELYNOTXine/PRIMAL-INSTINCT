@@ -10,6 +10,7 @@ public final class InstinctPressureSound extends AbstractTickableSoundInstance {
     private final Player player;
     private float targetVolume;
     private float targetPitch = 0.82F;
+    private boolean stopped;
 
     public InstinctPressureSound(Player player) {
         super(net.minecraft.sounds.SoundEvents.WARDEN_HEARTBEAT, SoundSource.AMBIENT, RandomSource.create());
@@ -27,7 +28,12 @@ public final class InstinctPressureSound extends AbstractTickableSoundInstance {
     }
 
     public void shutdown() {
+        stopped = true;
         super.stop();
+    }
+
+    public boolean isStopped() {
+        return stopped;
     }
 
     @Override
@@ -39,5 +45,9 @@ public final class InstinctPressureSound extends AbstractTickableSoundInstance {
 
         this.volume = Mth.lerp(0.075F, this.volume, targetVolume);
         this.pitch = Mth.lerp(0.04F, this.pitch, targetPitch);
+
+        if (targetVolume <= 0.005F && this.volume <= 0.01F) {
+            shutdown();
+        }
     }
 }
