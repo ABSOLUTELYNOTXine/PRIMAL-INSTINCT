@@ -1,7 +1,17 @@
-# Thought content plan
+# Thought content
 
-The bundled seed contains **400 distinct curated English thoughts**. Each line has an ID, text, a kind (opening or escalation), required tags, optional preference tags, exclusions, and a weight. The live file is copied to `config/primal_instinct/thoughts.json` on first run and can be edited without rebuilding the mod.
+The bundled database contains **477 unique English thoughts**. Entries have ID, text, kind, required/preferred/forbidden tags, weight and revision.
 
-Coverage includes single threats, distance bands, close danger, darkness, dim light, night and day, forest/open/snowy/swamp/desert biomes, rain and thunder, swarms and surrounded states, large/colossal/titanic scale tiers, hunting, stalking, approaching, rushing, above/below/behind positioning, player vulnerability, blindness, sneaking, sprinting, silhouettes, clear visibility, and multi-tag combinations.
+## Context families
+- structure: single, pair, swarm, crowded, surrounded;
+- distance and scale: far, medium, close, critical, large, massive, colossal, titanic, absurd_scale;
+- behavior: hunting, stalking, approaching, rushing;
+- position and view: above, below, behind, in_view, peripheral, outside_view, occluded;
+- clarity: dark, dim, silhouette, clear_view, blind, uncertain;
+- environment: day, night, rain, storm, thunder, forest, open, snowy, swamp, desert;
+- player state: vulnerable, sprinting, sneaking;
+- rare cases: rare_boss and rare_reaction.
 
-The library is intended to be expanded toward 500–600 after actual in-game repetition testing. Content should be added as distinct natural thoughts, not duplicated sentence templates with only one adjective changed. Fog-specific wording is deliberately withheld until reliable fog detection exists; the system must not label ordinary rain as fog.
+`requires` must all match; `prefers` improves ranking; `forbids` rejects incompatible scenes. Recent IDs are protected from immediate repetition.
+
+Do not add fog, sound-detection or exact positional claims until code can support them. Do not phrase a creature as moving, approaching, following or keeping pace unless the corresponding context is measured.

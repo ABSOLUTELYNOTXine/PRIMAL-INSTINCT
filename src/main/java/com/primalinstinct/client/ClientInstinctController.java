@@ -1,5 +1,4 @@
 package com.primalinstinct.client;
-
 import com.primalinstinct.PrimalInstinct;
 import com.primalinstinct.config.InstinctConfig;
 import com.primalinstinct.core.AwarenessTracker;
@@ -8,6 +7,7 @@ import com.primalinstinct.core.EncounterSignal;
 import com.primalinstinct.core.ThreatCandidate;
 import com.primalinstinct.core.ThreatGroup;
 import com.primalinstinct.core.ThreatGrouper;
+import com.primalinstinct.core.ThreatMovementTracker;
 import com.primalinstinct.core.ThreatScanner;
 import com.primalinstinct.thought.ThoughtContext;
 import com.primalinstinct.thought.ThoughtDatabase;
@@ -20,89 +20,54 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
-
-@Mod.EventBusSubscriber(modid = PrimalInstinct.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE, value = Dist.CLIENT)
-public final class ClientInstinctController {
-    private static final AwarenessTracker AWARENESS = new AwarenessTracker();
-    private static final EncounterManager ENCOUNTERS = new EncounterManager();
-    private static final ThoughtDatabase THOUGHT_DATABASE = new ThoughtDatabase();
-    private static final ThoughtSelector THOUGHT_SELECTOR = new ThoughtSelector();
-
-    private static List<ThreatCandidate> candidates = new ArrayList<>();
+@Mod.EventBusSubscriber(modid=PrimalInstinct.MOD_ID,bus=Mod.EventBusSubscriber.Bus.FORGE,value=Dist.CLIENT)
+public final class ClientInstinctController{
+    private static final AwarenessTracker AWARENESS=new AwarenessTracker();
+    private static final ThreatMovementTracker MOVEMENT=new ThreatMovementTracker();
+    private static final EncounterManager ENCOUNTERS=new EncounterManager();
+    private static final ThoughtDatabase DATABASE=new ThoughtDatabase();
+    private static final ThoughtSelector SELECTOR=new ThoughtSelector();
+    private static List<ThreatCandidate> candidates=new ArrayList<>();
     private static Level lastLevel;
     private static LocalPlayer lastPlayer;
-    private static int tickCounter;
-    private static int lastScanTick = Integer.MIN_VALUE;
+    private static int tickCounter,lastScanTick=Integer.MIN_VALUE;
     private static boolean databaseLoaded;
-
-    private ClientInstinctController() {
-    }
-
-    @SubscribeEvent
-    public static void onClientTick(TickEvent.ClientTickEvent event) {
-        if (event.phase != TickEvent.Phase.END) {
-            return;
-        }
-
-        Minecraft minecraft = Minecraft.getInstance();
-        LocalPlayer player = minecraft.player;
-        Level level = minecraft.level;
-
-        if (player == null || level == null) {
-            reset();
-            return;
-        }
-
-        if (lastLevel != level || lastPlayer != player) {
-            reset();
-            lastLevel = level;
-            lastPlayer = player;
-        }
-
+    private ClientInstinctController(){}
+    @SubscribeEvent public static void onClientTick(TickEvent.ClientTickEvent event){
+        if(event.phase!=TickEvent.Phase.END)return;
+        Minecraft mc=Minecraft.getInstance();LocalPlayer player=mc.player;Level level=mc.level;
+        if(player==null||level==null){reset();return;}
+        if(lastLevel!=level||lastPlayer!=player){reset();lastLevel=level;lastPlayer=player;}
         tickCounter++;
-        if (!databaseLoaded) {
-            THOUGHT_DATABASE.load();
-            databaseLoaded = true;
-        }
-
-        int interval = InstinctConfig.SCAN_INTERVAL.get();
-        if (lastScanTick == Integer.MIN_VALUE || tickCounter - lastScanTick >= interval) {
-            lastScanTick = tickCounter;
-            candidates = ThreatScanner.scan(level, player);
-            List<ThreatGroup> groups = ThreatGrouper.group(candidates);
-            EncounterSignal signal = ENCOUNTERS.update(candidates, groups);
-            if (signal != null && InstinctConfig.THOUGHTS_ENABLED.get()) {
-                Set<String> context = ThoughtContext.build(level, player, signal.group());
-                String kind = signal.kind() == EncounterSignal.Kind.ESCALATION ? "escalation" : "opening";
-                ThoughtDefinition thought = THOUGHT_SELECTOR.choose(THOUGHT_DATABASE, context, kind);
-                if (thought != null) {
-                    ThoughtHud.show(thought.text, signal.kind() == EncounterSignal.Kind.ESCALATION, tickCounter);
+        if(!databaseLoaded){DATABASE.load();databaseLoaded=true;}
+        int interval=InstinctConfig.SCAN_INTERVAL.get();
+        boolean due=lastScanTick==Integer.MIN_VALUE||tickCounter-lastScanTick>=interval;
+        if(due){lastScanTick=tickCounter;candidates=ThreatScanner.scan(level,player);}
+        MOVEMENT.tick(player,candidates);
+        if(due){
+            List<ThreatGroup> groups=ThreatGrouper.group(candidates);
+            EncounterSignal signal=ENCOUNTERS.update(candidates,groups,MOVEMENT,tickCounter);
+            if(signal!=null&&InstinctConfig.THOUGHTS_ENABLED.get()){
+                Set<String> context=ThoughtContext.build(level,player,signal.group(),MOVEMENT);
+                String kind=switch(signal.kind()){
+                    case ESCALATION->"escalation";case URGENT->"urgent";case RARE_REACTION->"rare_reaction";default->"opening";
+                };
+                ThoughtDefinition thought=SELECTOR.choose(DATABASE,context,kind);
+                if(thought!=null){
+                    if(signal.kind()==EncounterSignal.Kind.RARE_REACTION)ThoughtHud.showRare(thought.text,tickCounter);
+                    else ThoughtHud.show(thought.text,signal.kind()==EncounterSignal.Kind.ESCALATION||signal.kind()==EncounterSignal.Kind.URGENT,tickCounter);
                 }
             }
         }
-
-        AWARENESS.tick(player, candidates, ENCOUNTERS);
+        AWARENESS.tick(player,candidates,ENCOUNTERS);
         ENCOUNTERS.reconcileRecognition(candidates);
     }
-
-    public static int getTickCounter() {
-        return tickCounter;
-    }
-
-    private static void reset() {
-        candidates = new ArrayList<>();
-        AWARENESS.clear();
-        ENCOUNTERS.reset();
-        THOUGHT_SELECTOR.clearHistory();
-        ThoughtHud.clear();
-        lastScanTick = Integer.MIN_VALUE;
-        lastLevel = null;
-        lastPlayer = null;
-        databaseLoaded = false;
-        tickCounter = 0;
+    public static int getTickCounter(){return tickCounter;}
+    private static void reset(){
+        candidates=new ArrayList<>();AWARENESS.clear();MOVEMENT.clear();ENCOUNTERS.reset();SELECTOR.clearHistory();
+        ThoughtHud.clear();lastScanTick=Integer.MIN_VALUE;lastLevel=null;lastPlayer=null;databaseLoaded=false;tickCounter=0;
     }
 }

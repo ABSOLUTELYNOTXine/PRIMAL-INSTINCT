@@ -1,51 +1,46 @@
-# First prototype — in-game smoke test
+# In-game test matrix
 
-This checklist is for the first client build. Audio is not part of this prototype.
+Audio remains out of scope.
 
-## Launch and basic trigger
+## Ordinary warning and cooldown
+1. Spawn a hostile within 50 blocks. One opening thought should appear.
+2. Keep it nearby; the thought must not repeat at each scan.
+3. Trigger a second ordinary encounter within 90 seconds; no normal opening should appear.
+4. Trigger a new encounter after the cooldown; a thought should be possible.
 
-1. Build with Java 17 using `gradle build`.
-2. Launch the development client using `gradle runClient`.
-3. Create or enter a surface world and wait for the world to finish loading.
-4. Spawn a hostile mob within 50 blocks. A single short internal thought should appear in the HUD.
-5. Keep the same mob nearby. Ordinary thoughts must not repeat every scan interval.
-6. Move far enough away for the encounter to end, then approach a new hostile mob. A new thought should be possible.
+## Urgent events
+1. Let a hostile acquire the player as target. An urgent thought should bypass ordinary cooldown.
+2. Test a hostile that moves toward the player without first targeting them.
+3. Walk toward a stationary mob. No approach thought should appear.
+4. Stand still and let the mob approach. A warning should appear after consistent AABB samples.
+5. Let several hostiles target the player together; they should be merged into one alert.
+6. Let the threat stop, wait for re-arm, then reacquire.
 
-## Visual awareness
+## Luxtructosaurus
+1. Install a compatible Alex's Caves version.
+2. Summon `alexscaves:luxtructosaurus` or awaken it with an Ominous Catalyst on an active Volcanic Core at a Primordial Caves volcano.
+3. Keep it within 50 blocks.
+4. Confirm it is detected despite the normal underground filter.
+5. Confirm one rare thought and sticker appear once per encounter.
+6. Confirm ordinary deep-cave mobs remain ignored.
+7. Its registered dimensions are 6×8.5, so the named exception (not >20 scale) triggers the reaction.
 
-1. Put a hostile mob in a well-lit open area.
-2. Look directly at its bounding box. Awareness should progress and eventually mark it recognized.
-3. Turn away before recognition. Progress should cool down rather than immediately resetting.
-4. Repeat in very low light. The player may sense a silhouette, but must not fully recognize it while the light cap is active.
-5. Add a nearby light source. Recognition should then be possible.
-6. Repeat with Night Vision and Blindness.
+## Absurd-size entity
+1. Test a hostile whose actual AABB has any dimension >20.
+2. Confirm absurd-scale rare reaction.
+3. Test a passive giant of the same size; size alone must not trigger it.
 
-## Obstruction and terrain
+## Movement
+1. Walk toward a stationary mob; do not generate approach.
+2. Stand still and let a mob approach; it should generate approach after multiple aligned samples.
+3. Test side-to-side wandering, knockback, wall collisions, jumping and turning.
+4. Ensure the approach tag clears after the entity stops.
 
-1. Put an opaque wall between the player and a hostile mob. Looking toward the mob through the wall must not increase awareness.
-2. Put a hostile mob under a tree canopy. It should remain a surface candidate; leaves must not be treated as a cave roof.
-3. Put a hostile mob deep underground. It should not trigger the surface instinct.
-4. Put a hostile mob on a cliff or elevated surface. It should remain eligible.
-
-## Size and compatibility
-
-1. Test ordinary hostiles and modded hostiles with AABBs around 4×4, 8×8, 12×12 and 20×20.
-2. For a modded entity that is not recognized through standard hostility, add its entity ID to `additionalThreatEntityTypes` in `config/primal_instinct-client.toml`.
-3. Add a passive giant entity ID to `ignoredEntityTypes`. It must not trigger warnings.
-4. Verify a large passive herbivore is not treated as hostile merely because its AABB is huge.
-
-## Groups and resets
-
-1. Place three hostile mobs within a 14-block cluster. They should be treated as one group.
-2. Place three hostiles far apart. They should not automatically be described as one swarm.
-3. Verify the largest hostile group takes priority over ordinary singles.
-4. Test death, respawn, dimension change and rejoining a world. Old encounter state must not leak into the new session.
-
-## What to report
-
-For every failure, include:
-- the exact test setup and approximate distance;
-- time of day and local lighting;
-- entity ID and approximate AABB dimensions;
-- whether a block or terrain feature was between player and entity;
-- latest `latest.log` and crash report, if present.
+## Visual context and HUD
+- Test direct, peripheral, outside-view and opaque occlusion.
+- Test day, night, torchlight, dark, Night Vision and Blindness.
+- Test forest vs actual open space, snow, swamp, desert, rain and thunder.
+- Verify text hold is two seconds longer than the first build.
+- Verify all sticker frames play and the effect fades completely.
+- Never show coordinates, exact entity counts, entity IDs or directional indicators.
+- Play for 20 minutes and report repeated or situationally incorrect thoughts.

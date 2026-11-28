@@ -7,7 +7,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -18,7 +21,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -29,7 +35,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -40,7 +49,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -51,7 +63,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -62,7 +77,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -73,7 +91,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -84,7 +105,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -95,7 +119,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -106,19 +133,26 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
     "id": "single-11",
-    "text": "There is movement I have not placed.",
+    "text": "I sense something I cannot place.",
     "kind": "opening",
     "requires": [
       "single"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "single-12",
@@ -128,7 +162,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -139,7 +176,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -150,7 +190,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -161,7 +204,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -172,7 +218,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -183,7 +232,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -194,7 +246,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -205,7 +260,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -216,7 +274,10 @@
       "single"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "pair",
+      "swarm"
+    ],
     "weight": 1
   },
   {
@@ -230,7 +291,11 @@
       "night",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -244,12 +309,16 @@
       "night",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
     "id": "far-03",
-    "text": "There is movement somewhere beyond the quiet.",
+    "text": "Something is out there beyond the quiet.",
     "kind": "opening",
     "requires": [
       "far"
@@ -258,12 +327,17 @@
       "night",
       "forest"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "far-04",
-    "text": "I feel watched from a long way off.",
+    "text": "Something feels present at the edge of my awareness.",
     "kind": "opening",
     "requires": [
       "far"
@@ -272,12 +346,17 @@
       "night",
       "forest"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "far-05",
-    "text": "Something is lingering at the edge of the area.",
+    "text": "Something is too far away for me to make out.",
     "kind": "opening",
     "requires": [
       "far"
@@ -286,8 +365,13 @@
       "night",
       "forest"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "far-06",
@@ -300,12 +384,16 @@
       "night",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
     "id": "far-07",
-    "text": "I should keep the open ground in sight.",
+    "text": "I should keep my surroundings in mind.",
     "kind": "opening",
     "requires": [
       "far"
@@ -314,12 +402,17 @@
       "night",
       "forest"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "far-08",
-    "text": "Something is moving where I cannot quite see it.",
+    "text": "Something is out there where I cannot quite see it.",
     "kind": "opening",
     "requires": [
       "far"
@@ -328,8 +421,13 @@
       "night",
       "forest"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "far-09",
@@ -342,7 +440,11 @@
       "night",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -356,7 +458,11 @@
       "night",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "medium",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -367,30 +473,44 @@
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
     "id": "medium-02",
-    "text": "I can feel it somewhere ahead.",
+    "text": "Something is closer than I would like.",
     "kind": "opening",
     "requires": [
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "medium-03",
-    "text": "Something is moving through the area.",
+    "text": "The area does not feel empty.",
     "kind": "opening",
     "requires": [
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "medium-04",
@@ -400,7 +520,11 @@
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -411,19 +535,28 @@
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
     "id": "medium-06",
-    "text": "Something is keeping pace nearby.",
+    "text": "I cannot tell what is keeping me company.",
     "kind": "opening",
     "requires": [
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "medium-07",
@@ -433,7 +566,11 @@
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -444,7 +581,11 @@
       "medium"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "close",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -455,7 +596,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -466,7 +611,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -477,7 +626,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -488,7 +641,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -499,7 +656,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -510,7 +671,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -521,7 +686,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -532,7 +701,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -543,19 +716,28 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
     "id": "close-10",
-    "text": "The distance is shrinking.",
+    "text": "It is too near for comfort.",
     "kind": "opening",
     "requires": [
       "close"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "critical-01",
@@ -568,7 +750,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -582,7 +767,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -596,7 +784,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -610,7 +801,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -624,7 +818,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -638,7 +835,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -652,7 +852,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -666,7 +869,10 @@
       "hunting",
       "rushing"
     ],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -681,7 +887,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -696,7 +904,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -711,7 +921,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -726,7 +938,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -741,7 +955,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -756,7 +972,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -771,7 +989,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -786,7 +1006,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -801,7 +1023,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -816,7 +1040,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -831,7 +1057,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -846,7 +1074,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -861,7 +1091,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -876,7 +1108,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -891,7 +1125,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -906,7 +1142,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -921,7 +1159,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -936,7 +1176,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -951,7 +1193,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -966,7 +1210,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -980,7 +1226,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -994,7 +1242,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1008,7 +1258,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1022,7 +1274,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1036,7 +1290,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1050,7 +1306,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1064,7 +1322,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1078,7 +1338,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1092,7 +1354,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1106,7 +1370,9 @@
       "silhouette",
       "uncertain"
     ],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -1120,7 +1386,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1134,7 +1402,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1148,7 +1418,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1162,7 +1434,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1176,7 +1450,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1190,7 +1466,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1204,7 +1482,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1218,7 +1498,9 @@
       "dark",
       "forest"
     ],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -1478,7 +1760,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1493,12 +1778,15 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
     "id": "swarm-03",
-    "text": "Something is closing in from more than one side.",
+    "text": "They are close enough that I cannot ignore the group.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1508,8 +1796,12 @@
       "close",
       "night"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "single",
+      "pair"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "swarm-04",
@@ -1523,7 +1815,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1538,12 +1833,15 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
     "id": "swarm-06",
-    "text": "They are moving together.",
+    "text": "There are too many of them to keep track of.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1553,8 +1851,12 @@
       "close",
       "night"
     ],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "single",
+      "pair"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "swarm-07",
@@ -1568,7 +1870,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1583,7 +1888,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1598,7 +1906,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1613,7 +1924,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1628,7 +1942,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1643,7 +1960,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1658,7 +1978,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1673,7 +1996,10 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -1688,12 +2014,15 @@
       "close",
       "night"
     ],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
     "id": "crowded-01",
-    "text": "There is movement in every direction.",
+    "text": "There are too many of them gathered here.",
     "kind": "opening",
     "requires": [
       "crowded"
@@ -1703,7 +2032,8 @@
       "surrounded"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "crowded-02",
@@ -1808,7 +2138,7 @@
   },
   {
     "id": "massive-04",
-    "text": "Something huge is moving nearby.",
+    "text": "Something huge is nearby.",
     "kind": "opening",
     "requires": [
       "massive"
@@ -1819,7 +2149,8 @@
       "far"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "massive-05",
@@ -2108,7 +2439,7 @@
   },
   {
     "id": "hunting-02",
-    "text": "That movement is deliberate.",
+    "text": "It has its attention on me.",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2119,11 +2450,12 @@
       "night"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "hunting-03",
-    "text": "It is following my path.",
+    "text": "It knows where I am.",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2134,7 +2466,8 @@
       "night"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "hunting-04",
@@ -2153,7 +2486,7 @@
   },
   {
     "id": "hunting-05",
-    "text": "I am being watched by something that wants me close.",
+    "text": "Its attention is fixed on me.",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2164,7 +2497,8 @@
       "night"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "hunting-06",
@@ -2213,7 +2547,7 @@
   },
   {
     "id": "rushing-01",
-    "text": "It is coming straight at me.",
+    "text": "It has noticed me, and it is moving fast.",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2224,7 +2558,8 @@
       "hunting"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "rushing-02",
@@ -2273,7 +2608,7 @@
   },
   {
     "id": "rushing-05",
-    "text": "That sound is getting closer in a hurry.",
+    "text": "It is closing in much too quickly.",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2284,7 +2619,8 @@
       "hunting"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "rushing-06",
@@ -2346,7 +2682,7 @@
   },
   {
     "id": "above-03",
-    "text": "There is movement overhead.",
+    "text": "There is something overhead.",
     "kind": "opening",
     "requires": [
       "above"
@@ -2356,11 +2692,12 @@
       "forest"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "above-04",
-    "text": "Something is watching from above.",
+    "text": "Something is positioned above me.",
     "kind": "opening",
     "requires": [
       "above"
@@ -2370,7 +2707,8 @@
       "forest"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "above-05",
@@ -2621,7 +2959,9 @@
     "text": "Running has not shaken it.",
     "kind": "opening",
     "requires": [
-      "sprinting"
+      "sprinting",
+      "hunting",
+      "rushing"
     ],
     "prefers": [
       "hunting",
@@ -2629,11 +2969,12 @@
       "close"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "sprinting-02",
-    "text": "Something is keeping up with me.",
+    "text": "Running makes it harder to keep track of what is around me.",
     "kind": "opening",
     "requires": [
       "sprinting"
@@ -2644,11 +2985,12 @@
       "close"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "sprinting-03",
-    "text": "I can feel movement matching mine.",
+    "text": "I need to keep moving without losing track of it.",
     "kind": "opening",
     "requires": [
       "sprinting"
@@ -2659,11 +3001,12 @@
       "close"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "sprinting-04",
-    "text": "I cannot outrun what I cannot see.",
+    "text": "I should slow down enough to stay aware.",
     "kind": "opening",
     "requires": [
       "sprinting"
@@ -2674,7 +3017,8 @@
       "close"
     ],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "escalation-01",
@@ -2775,7 +3119,11 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "single",
+      "pair"
+    ],
     "weight": 2
   },
   {
@@ -2787,7 +3135,11 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "single",
+      "pair"
+    ],
     "weight": 2
   },
   {
@@ -2799,7 +3151,9 @@
       "massive"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 2
   },
   {
@@ -2811,7 +3165,9 @@
       "massive"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 2
   },
   {
@@ -2823,7 +3179,9 @@
       "hunting"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 2
   },
   {
@@ -2835,7 +3193,9 @@
       "rushing"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 2
   },
   {
@@ -2847,7 +3207,9 @@
       "behind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 2
   },
   {
@@ -2859,7 +3221,9 @@
       "hunting"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 2
   },
   {
@@ -2871,12 +3235,15 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 2
   },
   {
     "id": "combination-10",
-    "text": "Something is following me between the trees.",
+    "text": "Something has noticed me between the trees.",
     "kind": "opening",
     "requires": [
       "forest",
@@ -2884,7 +3251,8 @@
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 2
+    "weight": 2,
+    "revision": 2
   },
   {
     "id": "combination-11",
@@ -2895,12 +3263,15 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 2
   },
   {
     "id": "combination-12",
-    "text": "Something is using the rain to get closer.",
+    "text": "I cannot tell where it is through the rain.",
     "kind": "opening",
     "requires": [
       "rain",
@@ -2908,7 +3279,8 @@
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 2
+    "weight": 2,
+    "revision": 2
   },
   {
     "id": "combination-13",
@@ -2919,7 +3291,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 2
   },
   {
@@ -2955,7 +3330,10 @@
       "rushing"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 2
   },
   {
@@ -2967,7 +3345,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 2
   },
   {
@@ -2991,7 +3371,10 @@
       "rushing"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 2
   },
   {
@@ -3003,7 +3386,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 2
   },
   {
@@ -3085,14 +3472,15 @@
   },
   {
     "id": "context-below-08",
-    "text": "I do not like what is waiting beneath this ledge.",
+    "text": "Something is far below my position.",
     "kind": "opening",
     "requires": [
       "below"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-surrounded-01",
@@ -3366,7 +3754,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3377,7 +3769,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3388,7 +3784,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3399,7 +3799,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3410,7 +3814,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3421,7 +3829,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3432,7 +3844,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3443,7 +3859,11 @@
       "blind"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "occluded"
+    ],
     "weight": 1
   },
   {
@@ -3459,14 +3879,15 @@
   },
   {
     "id": "context-open-02",
-    "text": "Something is exposed against the open ground.",
+    "text": "The open ground leaves me with little cover.",
     "kind": "opening",
     "requires": [
       "open"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-open-03",
@@ -3536,14 +3957,15 @@
   },
   {
     "id": "context-snowy-01",
-    "text": "Something is moving across the snow.",
+    "text": "Something is out there across the snow.",
     "kind": "opening",
     "requires": [
       "snowy"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-snowy-02",
@@ -3646,14 +4068,15 @@
   },
   {
     "id": "context-swamp-03",
-    "text": "I cannot tell what moved through the reeds.",
+    "text": "I cannot tell what is hiding in the reeds.",
     "kind": "opening",
     "requires": [
       "swamp"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-swamp-04",
@@ -3701,25 +4124,27 @@
   },
   {
     "id": "context-swamp-08",
-    "text": "Something is moving where the ground turns to water.",
+    "text": "The ground turns to water. Something is still nearby.",
     "kind": "opening",
     "requires": [
       "swamp"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-desert-01",
-    "text": "Something is moving beyond the heat and dust.",
+    "text": "Something is out there beyond the heat and dust.",
     "kind": "opening",
     "requires": [
       "desert"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-desert-02",
@@ -3734,14 +4159,15 @@
   },
   {
     "id": "context-desert-03",
-    "text": "I can feel a presence crossing the waste.",
+    "text": "The emptiness is not as reassuring as it should be.",
     "kind": "opening",
     "requires": [
       "desert"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-desert-04",
@@ -3778,14 +4204,15 @@
   },
   {
     "id": "context-desert-07",
-    "text": "The ground carries movement from far away.",
+    "text": "The silence carries too far out here.",
     "kind": "opening",
     "requires": [
       "desert"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-desert-08",
@@ -3806,7 +4233,9 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
@@ -3817,19 +4246,24 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
     "id": "context-day-03",
-    "text": "Something is moving in plain sight, somewhere.",
+    "text": "Something is here, even in plain sight.",
     "kind": "opening",
     "requires": [
       "day"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "night"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-day-04",
@@ -3839,7 +4273,9 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
@@ -3850,7 +4286,9 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
@@ -3861,7 +4299,9 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
@@ -3872,7 +4312,9 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
@@ -3883,7 +4325,9 @@
       "day"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "night"
+    ],
     "weight": 1
   },
   {
@@ -3965,14 +4409,15 @@
   },
   {
     "id": "context-isolated-08",
-    "text": "Something is alone out there. So am I.",
+    "text": "It feels like a lone presence, and I do not like that.",
     "kind": "opening",
     "requires": [
       "isolated"
     ],
     "prefers": [],
     "forbids": [],
-    "weight": 1
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-silhouette-01",
@@ -3982,7 +4427,11 @@
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
     "weight": 1
   },
   {
@@ -3993,19 +4442,28 @@
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
     "weight": 1
   },
   {
     "id": "context-silhouette-03",
-    "text": "The silhouette shifted.",
+    "text": "I can only make out its outline.",
     "kind": "opening",
     "requires": [
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-silhouette-04",
@@ -4015,7 +4473,11 @@
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
     "weight": 1
   },
   {
@@ -4026,7 +4488,11 @@
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
     "weight": 1
   },
   {
@@ -4037,7 +4503,11 @@
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
     "weight": 1
   },
   {
@@ -4048,19 +4518,28 @@
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
     "weight": 1
   },
   {
     "id": "context-silhouette-08",
-    "text": "The outline disappeared before I could place it.",
+    "text": "The outline is still hard to place.",
     "kind": "opening",
     "requires": [
       "silhouette"
     ],
     "prefers": [],
-    "forbids": [],
-    "weight": 1
+    "forbids": [
+      "clear_view",
+      "occluded",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 2
   },
   {
     "id": "context-clear_view-01",
@@ -4070,7 +4549,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4081,7 +4566,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4092,7 +4583,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4103,7 +4600,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4114,7 +4617,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4125,7 +4634,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4136,7 +4651,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4147,7 +4668,13 @@
       "clear_view"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "occluded",
+      "blind",
+      "dark",
+      "dim",
+      "outside_view"
+    ],
     "weight": 1
   },
   {
@@ -4159,7 +4686,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4171,7 +4700,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4183,7 +4714,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4195,7 +4728,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4207,7 +4742,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4219,7 +4756,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4231,7 +4770,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4243,7 +4784,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4255,7 +4798,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4267,7 +4814,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4279,7 +4830,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4291,7 +4846,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4303,7 +4862,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4315,7 +4878,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4327,7 +4894,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4339,7 +4910,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4351,7 +4926,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4363,7 +4940,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4375,7 +4954,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4387,7 +4968,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4399,7 +4982,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4411,7 +4996,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4423,7 +5010,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4435,7 +5024,9 @@
       "dark"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "clear_view"
+    ],
     "weight": 1
   },
   {
@@ -4447,7 +5038,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4459,7 +5053,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4471,7 +5068,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4483,7 +5083,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4495,7 +5098,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4507,7 +5113,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4519,7 +5128,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4531,7 +5143,10 @@
       "swarm"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "single",
+      "pair"
+    ],
     "weight": 1
   },
   {
@@ -4543,7 +5158,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4555,7 +5173,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4567,7 +5188,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4579,7 +5203,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4591,7 +5218,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4603,7 +5233,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4615,7 +5248,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4627,7 +5263,10 @@
       "critical"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium"
+    ],
     "weight": 1
   },
   {
@@ -4639,7 +5278,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4651,7 +5294,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4663,7 +5310,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4675,7 +5326,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4687,7 +5342,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4699,7 +5358,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4711,7 +5374,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4723,7 +5390,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4735,7 +5406,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4747,7 +5420,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4759,7 +5434,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4771,7 +5448,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4783,7 +5462,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4795,7 +5476,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4807,7 +5490,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4819,7 +5504,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4831,7 +5518,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4843,7 +5532,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4855,7 +5546,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4867,7 +5560,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4879,7 +5574,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4891,7 +5588,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4903,7 +5602,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4915,7 +5616,9 @@
       "night"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "day"
+    ],
     "weight": 1
   },
   {
@@ -4927,7 +5630,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4939,7 +5646,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4951,7 +5662,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4963,7 +5678,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4975,7 +5694,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4987,7 +5710,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -4999,7 +5726,11 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
   },
   {
@@ -5011,7 +5742,1339 @@
       "close"
     ],
     "prefers": [],
-    "forbids": [],
+    "forbids": [
+      "far",
+      "medium",
+      "critical"
+    ],
     "weight": 1
+  },
+  {
+    "id": "pair-01",
+    "text": "There is more than one presence nearby.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "night",
+      "uncertain"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-02",
+    "text": "Something else is here with it.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "behind",
+      "forest"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-03",
+    "text": "I should not focus on just one direction.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "outside_view"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-04",
+    "text": "One presence would be easier to ignore.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-05",
+    "text": "I keep sensing another shape nearby.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "dim",
+      "silhouette"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-06",
+    "text": "There is company here. I do not want it.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "night"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-07",
+    "text": "I cannot keep my attention on both at once.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "surrounded"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "pair-08",
+    "text": "The quiet is coming from more than one place.",
+    "kind": "opening",
+    "requires": [
+      "pair"
+    ],
+    "prefers": [
+      "forest",
+      "rain"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-01",
+    "text": "Something is close, but I cannot get a clear look.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "close",
+      "forest"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-02",
+    "text": "There is something on the other side of that cover.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "behind"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-03",
+    "text": "I can sense it, but the way is blocked.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "critical"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-04",
+    "text": "Whatever is nearby, I cannot see past the obstruction.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "uncertain"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-05",
+    "text": "That silence feels a little too deliberate.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-06",
+    "text": "Something is hidden from view.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "dark"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-07",
+    "text": "I should not assume that cover makes me safe.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "occluded-08",
+    "text": "I cannot tell what is behind the obstruction.",
+    "kind": "opening",
+    "requires": [
+      "occluded"
+    ],
+    "prefers": [
+      "rain",
+      "storm"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-01",
+    "text": "Something keeps catching the edge of my eye.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "forest",
+      "dim"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-02",
+    "text": "I almost saw something move beside my focus.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "silhouette"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-03",
+    "text": "I should look again. Slowly.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "night"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-04",
+    "text": "There is a shape just outside where I am looking.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "uncertain"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-05",
+    "text": "I cannot quite focus on it.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "dim",
+      "rain"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-06",
+    "text": "Something is there when I am not looking directly.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "dark"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "peripheral-07",
+    "text": "I keep noticing it without seeing it clearly.",
+    "kind": "opening",
+    "requires": [
+      "peripheral"
+    ],
+    "prefers": [
+      "forest",
+      "swamp"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-01",
+    "text": "I do not like what I cannot see.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "behind",
+      "night"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-02",
+    "text": "Something is present beyond my attention.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "far",
+      "uncertain"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-03",
+    "text": "I should check my surroundings.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "sprinting"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-04",
+    "text": "The feeling is coming from somewhere I am not watching.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "behind"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-05",
+    "text": "I cannot keep my eyes on everything.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "swarm",
+      "crowded"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-06",
+    "text": "Something is near, just not where I am looking.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "outside-view-07",
+    "text": "I should turn my attention away from the path ahead.",
+    "kind": "opening",
+    "requires": [
+      "outside_view"
+    ],
+    "prefers": [
+      "forest",
+      "open"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-01",
+    "text": "I can finally make out a shape.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "dim"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-02",
+    "text": "There it is. I can see it now.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "medium"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-03",
+    "text": "That is what my instincts were warning me about.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "uncertain"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-04",
+    "text": "I can see enough. I should keep my distance.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-05",
+    "text": "It is no longer just a shape in the dark.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "night",
+      "silhouette"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-06",
+    "text": "I know what I am looking at now.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "large",
+      "massive"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "in-view-07",
+    "text": "I should not stare for too long.",
+    "kind": "opening",
+    "requires": [
+      "in_view",
+      "clear_view"
+    ],
+    "prefers": [
+      "hunting"
+    ],
+    "forbids": [
+      "peripheral",
+      "outside_view",
+      "occluded",
+      "blind",
+      "dark",
+      "dim"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "large-01",
+    "text": "That is bigger than an ordinary creature.",
+    "kind": "opening",
+    "requires": [
+      "large"
+    ],
+    "prefers": [
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "large-02",
+    "text": "I should give that shape some room.",
+    "kind": "opening",
+    "requires": [
+      "large"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "large-03",
+    "text": "Something with that size should not be this quiet.",
+    "kind": "opening",
+    "requires": [
+      "large"
+    ],
+    "prefers": [
+      "night",
+      "forest"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "large-04",
+    "text": "That silhouette has a little too much weight to it.",
+    "kind": "opening",
+    "requires": [
+      "large"
+    ],
+    "prefers": [
+      "silhouette",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "large-05",
+    "text": "I do not want to find out how strong it is.",
+    "kind": "opening",
+    "requires": [
+      "large"
+    ],
+    "prefers": [
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "large-06",
+    "text": "There is something unusually large nearby.",
+    "kind": "opening",
+    "requires": [
+      "large"
+    ],
+    "prefers": [
+      "open",
+      "day"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-target-01",
+    "text": "It has its attention on me now.",
+    "kind": "urgent",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-target-02",
+    "text": "It has picked me out. I need to pay attention.",
+    "kind": "urgent",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "night",
+      "behind"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-target-03",
+    "text": "Something has taken an interest in me.",
+    "kind": "urgent",
+    "requires": [
+      "hunting"
+    ],
+    "prefers": [
+      "far",
+      "dark"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-approach-01",
+    "text": "Something is moving closer. I should not ignore it.",
+    "kind": "urgent",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [
+      "outside_view"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-approach-02",
+    "text": "It is coming nearer through the dark.",
+    "kind": "urgent",
+    "requires": [
+      "approaching",
+      "dark"
+    ],
+    "prefers": [
+      "night"
+    ],
+    "forbids": [
+      "clear_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-approach-03",
+    "text": "The rain is not hiding that movement.",
+    "kind": "urgent",
+    "requires": [
+      "approaching",
+      "rain"
+    ],
+    "prefers": [
+      "storm"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-approach-04",
+    "text": "I cannot see it clearly, but it is getting closer.",
+    "kind": "urgent",
+    "requires": [
+      "approaching",
+      "outside_view"
+    ],
+    "prefers": [
+      "dim",
+      "occluded"
+    ],
+    "forbids": [
+      "in_view",
+      "peripheral",
+      "clear_view",
+      "silhouette"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-approach-05",
+    "text": "That movement is coming toward me.",
+    "kind": "urgent",
+    "requires": [
+      "approaching"
+    ],
+    "prefers": [
+      "clear_view"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-rushing-01",
+    "text": "It is moving much too fast now.",
+    "kind": "urgent",
+    "requires": [
+      "rushing"
+    ],
+    "prefers": [
+      "hunting",
+      "critical"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "urgent-rushing-02",
+    "text": "I need to move. It is closing in fast.",
+    "kind": "urgent",
+    "requires": [
+      "rushing",
+      "approaching"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-absurd-01",
+    "text": "Nah, man. You're on your own with this one.",
+    "kind": "rare_reaction",
+    "requires": [
+      "absurd_scale"
+    ],
+    "prefers": [
+      "night",
+      "uncertain"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-absurd-02",
+    "text": "Nope. I'm not dealing with that.",
+    "kind": "rare_reaction",
+    "requires": [
+      "absurd_scale"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-absurd-03",
+    "text": "Nah. That's above my pay grade.",
+    "kind": "rare_reaction",
+    "requires": [
+      "absurd_scale"
+    ],
+    "prefers": [
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-absurd-04",
+    "text": "I'm going to pretend I didn't see that.",
+    "kind": "rare_reaction",
+    "requires": [
+      "absurd_scale"
+    ],
+    "prefers": [
+      "dark",
+      "silhouette"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-absurd-05",
+    "text": "Somebody else can handle this one.",
+    "kind": "rare_reaction",
+    "requires": [
+      "absurd_scale"
+    ],
+    "prefers": [
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-boss-01",
+    "text": "Nope. That is a problem for someone much bigger than me.",
+    "kind": "rare_reaction",
+    "requires": [
+      "rare_boss"
+    ],
+    "prefers": [
+      "colossal",
+      "massive"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-boss-02",
+    "text": "I am not equipped for whatever that is.",
+    "kind": "rare_reaction",
+    "requires": [
+      "rare_boss"
+    ],
+    "prefers": [
+      "hunting"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-boss-03",
+    "text": "I think I am going to leave that alone.",
+    "kind": "rare_reaction",
+    "requires": [
+      "rare_boss"
+    ],
+    "prefers": [
+      "dark",
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "rare-boss-04",
+    "text": "Yeah... no. Absolutely not.",
+    "kind": "rare_reaction",
+    "requires": [
+      "rare_boss"
+    ],
+    "prefers": [
+      "close"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-rain-forest-01",
+    "text": "The rain is blurring the shapes between the trees.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dim"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-rain-open-01",
+    "text": "There is nowhere for the rain to hide that feeling.",
+    "kind": "opening",
+    "requires": [
+      "rain",
+      "open"
+    ],
+    "prefers": [
+      "day"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-dark-swamp-01",
+    "text": "The dark makes the water feel deeper than it is.",
+    "kind": "opening",
+    "requires": [
+      "dark",
+      "swamp"
+    ],
+    "prefers": [
+      "night",
+      "uncertain"
+    ],
+    "forbids": [
+      "clear_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-night-snow-01",
+    "text": "The snow is pale, but I still cannot make out what is there.",
+    "kind": "opening",
+    "requires": [
+      "night",
+      "snowy"
+    ],
+    "prefers": [
+      "dim",
+      "silhouette"
+    ],
+    "forbids": [
+      "day"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-day-forest-01",
+    "text": "Even in daylight, the trees keep too much hidden.",
+    "kind": "opening",
+    "requires": [
+      "day",
+      "forest"
+    ],
+    "prefers": [
+      "occluded"
+    ],
+    "forbids": [
+      "night"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-storm-behind-01",
+    "text": "I cannot tell what is behind me over the thunder.",
+    "kind": "opening",
+    "requires": [
+      "storm",
+      "behind"
+    ],
+    "prefers": [
+      "night"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-large-open-01",
+    "text": "There is too little cover for something that large.",
+    "kind": "opening",
+    "requires": [
+      "large",
+      "open"
+    ],
+    "prefers": [
+      "day"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-massive-rain-01",
+    "text": "The rain is falling around something enormous.",
+    "kind": "opening",
+    "requires": [
+      "massive",
+      "rain"
+    ],
+    "prefers": [
+      "far"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-pair-dark-01",
+    "text": "More than one shape is hiding in the dark.",
+    "kind": "opening",
+    "requires": [
+      "pair",
+      "dark"
+    ],
+    "prefers": [
+      "silhouette"
+    ],
+    "forbids": [
+      "single",
+      "swarm",
+      "clear_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-pair-forest-01",
+    "text": "The trees are making it hard to tell where the others are.",
+    "kind": "opening",
+    "requires": [
+      "pair",
+      "forest"
+    ],
+    "prefers": [
+      "dim"
+    ],
+    "forbids": [
+      "single",
+      "swarm"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-swarm-open-01",
+    "text": "There is too much movement across that open space.",
+    "kind": "opening",
+    "requires": [
+      "swarm",
+      "open"
+    ],
+    "prefers": [
+      "day"
+    ],
+    "forbids": [
+      "single",
+      "pair"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-vulnerable-dark-01",
+    "text": "I cannot see clearly, and I am not in a good state to guess.",
+    "kind": "opening",
+    "requires": [
+      "vulnerable",
+      "dark"
+    ],
+    "prefers": [
+      "night"
+    ],
+    "forbids": [
+      "clear_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-occluded-hunting-01",
+    "text": "It knows where I am. I still cannot see it.",
+    "kind": "opening",
+    "requires": [
+      "occluded",
+      "hunting"
+    ],
+    "prefers": [
+      "behind"
+    ],
+    "forbids": [
+      "clear_view",
+      "silhouette",
+      "blind"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-peripheral-rain-01",
+    "text": "Something keeps slipping to the edge of my sight through the rain.",
+    "kind": "opening",
+    "requires": [
+      "peripheral",
+      "rain"
+    ],
+    "prefers": [
+      "night"
+    ],
+    "forbids": [
+      "in_view",
+      "outside_view"
+    ],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "combo-titanic-forest-01",
+    "text": "Something enormous is making the forest feel smaller.",
+    "kind": "opening",
+    "requires": [
+      "titanic",
+      "forest"
+    ],
+    "prefers": [
+      "night",
+      "dark"
+    ],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
   }
 ]

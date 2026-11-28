@@ -1,40 +1,35 @@
 # AI_START_HERE — Primal Instinct
 
 ## Project identity
-- Mod: Primal Instinct
 - Mod ID: `primal_instinct`
-- Initial target: Minecraft 1.20.1, Forge 47.x, Java 17.
-- This target is an explicit working assumption based on the owner's established Forge development environment. Do not silently port to Fabric, NeoForge, another Minecraft version, or another Java version.
+- Target: Minecraft 1.20.1, Forge 47.x, Java 17.
+- This is a new implementation, not a port.
 
-## First steps for every contributor
-1. Read this file.
-2. Read `docs/DESIGN.md` and `docs/IMPLEMENTATION_PLAN.md`.
-3. Inspect the actual code and resources before making claims about behavior.
-4. Preserve the core design: instinctive, ambiguous threat awareness; never turn this into an enemy radar.
-5. Do not infer behavior from class, field, registry, or variable names. Verify runtime logic and resources.
-6. Keep changes scoped. Avoid unrelated refactors and generated comment clutter.
-7. Update the docs when an implemented behavior or design decision changes.
+## First steps
+1. Read this file and `docs/DESIGN.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/STATUS.md`.
+2. Inspect actual code and data before describing behavior.
+3. Preserve instinctive, ambiguous threat awareness. Never turn it into an enemy radar.
+4. Do not infer functionality from names alone.
+5. Keep changes scoped; update docs when behavior changes.
 
-## Core gameplay constraints
-- The first prototype uses HUD thoughts only. Audio is intentionally out of scope until requested.
-- The player must never receive exact coordinates, exact enemy counts, health bars, outlines, or through-wall highlights.
-- Base scan radius: 50 blocks. Radius is a broad candidate search, not a promise that every candidate produces a warning.
-- Threat classification must distinguish hostility from physical size. A huge passive herbivore is not hostile merely because its bounding box is enormous.
-- Large threats are classified from their actual bounding box, supporting dimensions up to 20 blocks.
-- Underground mobs should not trigger the surface instinct. Do not use `canSeeSky` as the only surface test.
-- Geometric line of sight is not the same as visual recognition. Lighting, blindness, distance, apparent size, and obstruction must affect visual clarity.
-- The awareness cache is temporary gaze/progress tracking only. It may be cleared when no tracking is needed. Encounter state and already-recognized entity state are separate.
-- Avoid repeated text spam. One opening thought per encounter, with rare escalation thoughts only when the situation materially changes.
-- Thought data belongs in an editable JSON file under the game's config directory, seeded from the bundled defaults.
+## Core constraints
+- HUD thoughts only. Audio is out of scope until requested.
+- Never show coordinates, exact enemy counts, health bars, outlines, through-wall highlights or directional enemy radar.
+- Base scan radius: 50 blocks. Candidate detection does not guarantee a warning.
+- Hostility and physical size are independent; passive giants are not threats by size alone.
+- Any hostile AABB dimension >20 blocks receives an absurd-scale tier.
+- Deep underground entities are normally excluded. The only default underground exception is Alex's Caves Luxtructosaurus (`alexscaves:luxtructosaurus`).
+- Luxtructosaurus is separately allowlisted for rare reaction testing. Its registered 6×8.5 AABB is not >20.
+- Visual recognition depends on lighting, view direction, distance, apparent size, blindness, Night Vision and obstruction.
+- Awareness cache is temporary gaze/progress tracking; encounter state is separate.
+- Ordinary opening thoughts have a 90-second global cooldown. Target acquisition and sustained AABB-based approach can interrupt it with repeat protection.
+- Known AABBs are tracked each client tick. Player motion toward a stationary mob must not count as entity approach.
+- Thought JSON is editable. New IDs merge; default migrations update only unchanged old lines and preserve user edits.
 
-## Architecture expectations
-Keep scanning/classification, encounter state, awareness, thought selection/data, and HUD rendering as separate responsibilities. Client-only presentation and gaze tracking must not leak into dedicated-server code. Scan loaded entities only; never force chunk loads.
+## Architecture
+Keep scanning/classification, movement tracking, encounter state, awareness, context/selection/data and HUD separate. Client-only presentation must not leak into dedicated-server code. Never force-load chunks.
 
-## Build and verification
-- Build target: Forge 1.20.1 / Java 17.
-- CI must use GitHub-hosted runners, not self-hosted infrastructure.
-- Do not claim a build passed unless a workflow or local Gradle build actually passed.
-- Document any compile/runtime limitation honestly.
-
-## Ownership and approval
-The repository owner makes final design decisions. Suggestions are welcome, but do not silently introduce major mechanics that conflict with the design document.
+## Build
+- Forge 1.20.1 / Java 17.
+- GitHub-hosted Windows 2022 runners only.
+- Do not claim a build or in-game test passed without evidence.

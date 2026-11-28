@@ -1,90 +1,47 @@
 # Primal Instinct — Design
 
 ## Fantasy and boundaries
-
-Primal Instinct simulates a player's instinctive awareness of dangerous creatures around them. It does not identify targets precisely. It must never display coordinates, exact enemy counts, health bars, outlines, through-wall highlights, or a directional enemy radar. Its purpose is uncertainty, tension, and a reason to pay attention to the world.
-
-The first prototype expresses instinct through brief first-person internal thoughts rendered in the HUD. Audio is intentionally excluded from this prototype.
+Primal Instinct simulates a player's instinctive awareness of dangerous creatures. It never exposes coordinates, exact enemy counts, health bars, outlines, through-wall highlights or a directional enemy radar. It should feel like a half-conscious warning, not a tactical briefing. HUD thoughts are the first prototype; audio is deferred.
 
 ## Threat search
-
-- Base candidate radius: 50 blocks.
+- Base radius 50 blocks.
 - Search loaded entities only; never force-load chunks.
-- Scan on a configurable interval (initial target: 30 ticks).
-- Sneaking may gently extend the range; sprinting may reduce it.
-- The broad radius only finds candidates. It does not mean all candidates must cause a warning.
-- Only surface-level threats count. Use terrain height and full entity bounds, not `canSeeSky` or feet position alone. Leaves, trees and small overhangs must not accidentally hide ordinary surface creatures from the scanner. Deep cave entities should be ignored.
-- Keep the initial implementation efficient: one broad spatial query per scan, then cheap filtering and cached candidates between scans.
+- World scans are periodic; known candidates' AABBs are sampled every client tick.
+- Sneaking may extend range and sprinting may reduce it.
+- Surface filtering uses terrain height and the complete AABB, not `canSeeSky` alone.
+- Deep underground entities are filtered except explicit IDs in the underground allowlist. Only Luxtructosaurus is allowlisted by default.
 
-## Threat classification and physical scale
+## Threat classification and scale
+Hostility and size are independent. Hostile marker interfaces, active aggression, targeting the player, or explicit registry-ID overrides can establish hostility. Tame creatures, allies and ignored IDs are excluded. Size alone never establishes hostility.
 
-Hostility and size are independent. Hostile marker interfaces, active aggression, or actively targeting the player are strong evidence of danger. Tame creatures, the player, allies and explicitly ignored entity types are excluded. Size alone never establishes hostility: a huge passive herbivore remains safe unless it is actually aggressive or the owner explicitly adds its entity type to the threat list.
+AABB scale uses the largest dimension: ordinary <2.5, large 2.5–4, massive 4–8, colossal 8–12, titanic 12–20, absurd >20 blocks. Absurd scale changes presentation only after hostility is established.
 
-The client config contains two compatibility lists:
-- `additionalThreatEntityTypes`: entity registry IDs for modded threats that do not expose standard hostility contracts;
-- `ignoredEntityTypes`: entity registry IDs that must be ignored even if they are oversized or otherwise classified as hostile.
+## Actual movement and urgent events
+Approach is not inferred from the shrinking distance between player and entity. A tracker stores the previous AABB and the player's position at that sample, then measures the entity hitbox's world-space translation toward that previous player position. Multiple aligned samples are required.
 
-Read actual AABBs. Classify from the largest dimension (width, depth or height), supporting entities up to 20×20×20 and retaining detection above that size. A giant hitbox raises threat priority and changes the tone of feedback; size alone does not establish hostility.
+When the player walks toward a stationary mob, the mob's AABB does not translate and no approach event occurs. Target acquisition or sustained approach may interrupt the 90-second ordinary cooldown. Per-entity and global urgent repeat protection prevent constant alerts.
 
-Suggested scale tiers:
-- ordinary: below 2.5 blocks;
-- large: 2.5–4;
-- massive: 4–8;
-- colossal: 8–12;
-- titanic: 12 and above.
+## Visual recognition and environment
+A player can look at a creature and still fail to recognize it if it is too dark or obscured.
+- Geometric LOS and visual recognition remain separate.
+- View direction is split into direct, peripheral and outside-view states.
+- Lighting, distance, apparent angular size, blindness and Night Vision affect awareness.
+- Opaque obstruction prevents awareness progress.
+- Darkness permits uncertain or silhouette-level thoughts without forcing recognition.
 
-## Visual recognition
+Context uses day/night, local rain/thunder, player's biome tags, local geometric openness, group shape, scale, behavior, vertical placement, view direction and player state. `open` is estimated with short block rays, not assumed from plains biome membership. Fog wording waits for a reliable fog signal.
 
-A player can look directly at a creature and still fail to recognize it if it is too dark or visually obscured.
+## Groups and encounter state
+One entity is `single`, two nearby threats are `pair`, three or more in a spatially close cluster are `swarm`. Five or more add `crowded`; angular coverage can add `surrounded`. Group distance is AABB-to-AABB.
 
-Keep geometry and recognition separate:
-- line of sight is checked from the player's eyes to the part of the entity AABB intersected by the view ray, not only to the entity's eye position;
-- visual clarity estimates whether the player could distinguish the creature;
-- lighting, distance, apparent angular size, blindness and view alignment affect awareness;
-- Night Vision should improve recognition;
-- darkness should permit uncertain silhouette-level awareness without forcing recognition;
-- a wall or opaque obstruction must prevent progress;
-- large visible silhouettes should be easier to notice than small ones at the same distance.
+One opening thought is allowed per unresolved encounter, subject to 90-second global cooldown. Target acquisition and verified approach can interrupt it. Simultaneous urgency events are merged. Rare reactions occur once per encounter for absurd-scale or configured special entities.
 
-Awareness is a temporary UUID-to-progress cache for gaze tracking. It is safe to clear when there are no candidates requiring tracking. Encounter state and the remembered fact that a creature was already recognized are separate from this cache.
+## Thoughts and rare reactions
+Thought JSON uses `requires`, `prefers`, `forbids`, `weight`, `kind` and `revision`. The bundled bank now contains 477 unique lines. Default corrections migrate only when the saved text still equals the old default; customized lines are preserved.
 
-## Grouping and encounter state
+Thoughts must remain short, uncertain and first-person. Do not claim an entity is moving, approaching, following or keeping pace unless code measures it.
 
-Three or more threats only count as a swarm when they are spatially close enough to plausibly form one group. Group distance is measured between entity bounding boxes, so huge entities are grouped by their occupied space rather than only by their center points.
+Rare reactions are sparse and slightly irreverent. A hostile AABB >20 in any dimension qualifies; named IDs can be added separately. The reaction uses an original animated mascot sticker with a brief subtle flash and fade, not the supplied movie GIF asset. It must not turn the whole mod into a meme feed.
 
-Priority:
-1. massive or larger hostile creature;
-2. a nearby clustered swarm;
-3. a single hostile creature.
-
-Use one opening thought per active unresolved encounter. Do not repeat ordinary thoughts as distance changes. Rare escalation thoughts are allowed when the situation materially changes, for example a much larger threat enters or an existing threat's AABB grows into a massive scale. Once all currently known threats have been visually recognized, stop warnings for those entities. Do not forget that recognition merely because the temporary gaze cache was cleared.
-
-## Situational thought system
-
-Thoughts are data, not hard-coded branches. The editable JSON database uses tags for:
-- distance and approach;
-- night, darkness, dim light, rain and thunder; fog-specific tagging remains future work until a reliable signal is available;
-- forest, open terrain and other surroundings;
-- above/below/behind/nearby positioning;
-- single threats, clustered groups and surrounded states;
-- hostile behavior such as stalking, hunting, approaching and rushing;
-- entity scale from large through titanic;
-- player states such as vulnerable, sprinting and sneaking;
-- perception states such as uncertain, silhouette, occluded and recognized.
-
-A thought can require several tags and prefer others. It can also forbid incompatible tags. Selection must have a fallback when no exact combination exists, plus recent-history protection so a small subset does not repeat constantly.
-
-The bundled seed contains 400 curated lines and is expected to grow toward 500–600 after in-game repetition testing. On startup, missing default IDs are merged into the user's config JSON while existing text edits are preserved.
-
-## HUD presentation
-
-Thoughts appear directly in the HUD, not as chat messages or static subtitles. Text enters character-by-character with a small upward settling motion, remains readable, then disperses upward and sideways while fading. Critical warnings may subtly vibrate, but must remain legible. Provide settings for HUD and motion intensity.
-
-## Performance and compatibility
-
-- All gaze tracking and HUD presentation are client-side.
-- Do not put client-only classes on common/server initialization paths.
-- Scan loaded entities only.
-- Avoid per-frame world-wide scans.
-- JSON parsing happens on load/reload, not every tick.
-- Modded hostile entities should work through common Minecraft hostility/targeting contracts and the explicit entity ID override lists rather than relying on class-name guesses.
+## HUD and performance
+Text hold is 88 ticks (4.4 seconds). HUD, gaze and movement tracking are client-side. World scans remain periodic. JSON is parsed on load.
