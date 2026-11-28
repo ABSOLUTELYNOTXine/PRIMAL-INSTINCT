@@ -1483,7 +1483,7 @@
   },
   {
     "id": "swarm-02",
-    "text": "I am not alone out here.",
+    "text": "I am not the only thing moving out here.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2741,7 +2741,7 @@
   },
   {
     "id": "escalation-08",
-    "text": "I need to move now.",
+    "text": "I cannot hesitate now.",
     "kind": "escalation",
     "requires": [],
     "prefers": [],
