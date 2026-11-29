@@ -60,7 +60,14 @@ public final class ClientInstinctController{
                 ThoughtDefinition thought=SELECTOR.choose(DATABASE,context,kind);
                 if(thought!=null){
                     if(signal.kind()==EncounterSignal.Kind.RARE_REACTION)ThoughtHud.showRare(thought.text,tickCounter);
-                    else ThoughtHud.show(thought.text,signal.kind()==EncounterSignal.Kind.ESCALATION||signal.kind()==EncounterSignal.Kind.URGENT,tickCounter);
+                    else {
+                        ThoughtHud.Presentation presentation = switch (signal.kind()) {
+                            case ESCALATION -> ThoughtHud.Presentation.ESCALATION;
+                            case URGENT -> ThoughtHud.Presentation.URGENT;
+                            default -> ThoughtHud.Presentation.NORMAL;
+                        };
+                        ThoughtHud.show(thought.text, presentation, tickCounter);
+                    }
                 }
             }
         }
@@ -97,16 +104,19 @@ public final class ClientInstinctController{
         if ("rare_reaction".equals(thought.kind)) {
             ThoughtHud.showRare(thought.text, tickCounter);
         } else {
-            ThoughtHud.show(thought.text,
-                    "urgent".equals(thought.kind) || "escalation".equals(thought.kind),
-                    tickCounter);
+            ThoughtHud.Presentation presentation = switch (thought.kind) {
+                case "urgent" -> ThoughtHud.Presentation.URGENT;
+                case "escalation" -> ThoughtHud.Presentation.ESCALATION;
+                default -> ThoughtHud.Presentation.NORMAL;
+            };
+            ThoughtHud.show(thought.text, presentation, tickCounter);
         }
         return true;
     }
 
     public static boolean forceText(String forcedText) {
         if (Minecraft.getInstance().player == null || forcedText == null || forcedText.isBlank()) return false;
-        ThoughtHud.show(forcedText, false, tickCounter);
+        ThoughtHud.show(forcedText, ThoughtHud.Presentation.NORMAL, tickCounter);
         return true;
     }
 

@@ -1,4 +1,5 @@
 package com.primalinstinct.client;
+
 import com.primalinstinct.PrimalInstinct;
 import com.primalinstinct.config.InstinctConfig;
 import net.minecraft.client.Minecraft;
@@ -10,50 +11,173 @@ import net.minecraftforge.client.event.RenderGuiOverlayEvent;
 import net.minecraftforge.client.gui.overlay.VanillaGuiOverlay;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-@Mod.EventBusSubscriber(modid=PrimalInstinct.MOD_ID,bus=Mod.EventBusSubscriber.Bus.FORGE,value=Dist.CLIENT)
-public final class ThoughtHud{
-    private static final int APPEAR_TICKS=12,HOLD_TICKS=88,DISPERSE_TICKS=24;
-    private static final ResourceLocation REACTION_TEXTURE=new ResourceLocation(PrimalInstinct.MOD_ID,"textures/gui/reactions/nope_reaction_strip.png");
-    private static final int FRAME_SIZE=96,FRAME_COUNT=5,FRAME_TICKS=8,FADE_TICKS=20;
-    private static String text="";private static int startedAt;private static boolean critical,rareReaction;
-    private ThoughtHud(){}
-    public static void show(String thought,boolean isCritical,int tick){text=thought==null?"":thought.trim();startedAt=tick;critical=isCritical;rareReaction=false;}
-    public static void showRare(String thought,int tick){show(thought,false,tick);rareReaction=true;}
-    public static void clear(){text="";rareReaction=false;}
-    @SubscribeEvent public static void onRender(RenderGuiOverlayEvent.Post event){
-        if(event.getOverlay()!=VanillaGuiOverlay.HOTBAR.type()||text.isBlank()||!InstinctConfig.THOUGHTS_ENABLED.get())return;
-        Minecraft mc=Minecraft.getInstance();if(mc.options.hideGui)return;
-        int elapsed=ClientInstinctController.getTickCounter()-startedAt;
-        if(elapsed>=APPEAR_TICKS+HOLD_TICKS+DISPERSE_TICKS){text="";rareReaction=false;return;}
-        GuiGraphics g=event.getGuiGraphics();int sw=event.getWindow().getGuiScaledWidth(),sh=event.getWindow().getGuiScaledHeight();
-        if(rareReaction)renderRare(g,sw,sh,elapsed);
-        int y=(int)(sh*.70D),width=mc.font.width(text);double x=(sw-width)/2.0D;
-        for(int i=0;i<text.length();i++){
-            char c=text.charAt(i);int cw=mc.font.width(String.valueOf(c));double local=elapsed-i*.28D;
-            double appear=Mth.clamp(local/APPEAR_TICKS,0,1),eased=easeOutBack(appear);
-            double alpha=Math.min(1,appear*1.8D),offset=(1-eased)*8;
-            if(elapsed>APPEAR_TICKS+HOLD_TICKS){
-                double disperse=Mth.clamp((elapsed-APPEAR_TICKS-HOLD_TICKS)/(double)DISPERSE_TICKS,0,1);
-                alpha*=1-disperse;offset-=disperse*(10+i*.35D);x+=Math.sin(elapsed*.13D+i*.7D)*disperse*2;
-            }
-            if(critical&&InstinctConfig.THOUGHT_VIBRATION.get()&&elapsed>APPEAR_TICKS&&elapsed<APPEAR_TICKS+HOLD_TICKS){
-                x+=Math.sin(elapsed*1.9D+i*.6D)*1.15D;offset+=Math.sin(elapsed*2.1D+i)*.75D;
-            }
-            int color=(Mth.clamp((int)(alpha*235),0,235)<<24)|(critical?0xFFF0DF:0xE8E8E2);
-            if(alpha>0&&local>=0)g.drawString(mc.font,String.valueOf(c),(int)Math.round(x),y+(int)Math.round(offset),color,true);
-            x+=cw;
+
+@Mod.EventBusSubscriber(modid = PrimalInstinct.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE, value = Dist.CLIENT)
+public final class ThoughtHud {
+    private static final int APPEAR_TICKS = 7;
+    private static final int HOLD_TICKS = 88;
+    private static final int DISPERSE_TICKS = 22;
+    private static final ResourceLocation REACTION_TEXTURE =
+            new ResourceLocation(PrimalInstinct.MOD_ID, "textures/gui/reactions/nope_reaction_strip.png");
+    private static final int FRAME_SIZE = 96;
+    private static final int FRAME_COUNT = 7;
+    private static final int FRAME_TICKS = 5;
+    private static final int REACTION_FADE_TICKS = 12;
+
+    private static String text = "";
+    private static int startedAt;
+    private static Presentation presentation = Presentation.NORMAL;
+    private static boolean rareReaction;
+
+    private ThoughtHud() {
+    }
+
+    public enum Presentation {
+        NORMAL,
+        URGENT,
+        ESCALATION
+    }
+
+    public static void show(String thought, Presentation level, int tick) {
+        text = thought == null ? "" : thought.trim();
+        startedAt = tick;
+        presentation = level == null ? Presentation.NORMAL : level;
+        rareReaction = false;
+    }
+
+    public static void showRare(String thought, int tick) {
+        show(thought, Presentation.NORMAL, tick);
+        rareReaction = true;
+    }
+
+    public static void clear() {
+        text = "";
+        rareReaction = false;
+        presentation = Presentation.NORMAL;
+    }
+
+    @SubscribeEvent
+    public static void onRender(RenderGuiOverlayEvent.Post event) {
+        if (event.getOverlay() != VanillaGuiOverlay.HOTBAR.type()
+                || text.isBlank()
+                || !InstinctConfig.THOUGHTS_ENABLED.get()) {
+            return;
+        }
+
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.options.hideGui) {
+            return;
+        }
+
+        int elapsed = ClientInstinctController.getTickCounter() - startedAt;
+        if (elapsed >= APPEAR_TICKS + HOLD_TICKS + DISPERSE_TICKS) {
+            clear();
+            return;
+        }
+
+        GuiGraphics graphics = event.getGuiGraphics();
+        int screenWidth = event.getWindow().getGuiScaledWidth();
+        int screenHeight = event.getWindow().getGuiScaledHeight();
+
+        if (rareReaction) {
+            renderRare(graphics, screenWidth, screenHeight, elapsed);
+        }
+
+        double appear = Mth.clamp(elapsed / (double) APPEAR_TICKS, 0.0D, 1.0D);
+        double settle = 1.0D - Math.pow(1.0D - appear, 3.0D);
+        double alpha = Math.min(1.0D, appear * 1.5D);
+        double yOffset = (1.0D - settle) * 4.0D;
+
+        if (elapsed > APPEAR_TICKS + HOLD_TICKS) {
+            double fade = Mth.clamp(
+                    (elapsed - APPEAR_TICKS - HOLD_TICKS) / (double) DISPERSE_TICKS,
+                    0.0D,
+                    1.0D
+            );
+            alpha *= 1.0D - fade;
+            yOffset -= fade * 4.0D;
+        }
+
+        double shakeX = tremor(elapsed, 17);
+        double shakeY = tremor(elapsed, 41) * 0.36D;
+        int textWidth = mc.font.width(text);
+        double x = (screenWidth - textWidth) / 2.0D + shakeX;
+        int y = (int) Math.round(screenHeight * 0.70D + yOffset + shakeY);
+        int textColor = presentation == Presentation.NORMAL ? 0xEAE8E2 : 0xFFF0DD;
+        int color = (Mth.clamp((int) (alpha * 235.0D), 0, 235) << 24) | textColor;
+
+        if (alpha > 0.0D) {
+            graphics.drawString(mc.font, text, (int) Math.round(x), y, color, true);
         }
     }
-    private static void renderRare(GuiGraphics g,int sw,int sh,int elapsed){
-        int playTicks=FRAME_COUNT*FRAME_TICKS;if(elapsed>=playTicks+FADE_TICKS)return;
-        if(elapsed<2)g.fill(0,0,sw,sh,((elapsed==0?42:18)<<24)|0xFFFFFF);
-        int frame=Math.min(FRAME_COUNT-1,elapsed/FRAME_TICKS);
-        double alpha=elapsed>=playTicks?1-Mth.clamp((elapsed-playTicks)/(double)FADE_TICKS,0,1):1;
-        double scale=elapsed<4?1.18-.18*(elapsed/4.0D):1;
-        int size=(int)Math.round(128*scale),x=(sw-size)/2,y=(int)(sh*.34D)-(size-128)/2;
-        g.setColor(1,1,1,(float)alpha);
-        g.blit(REACTION_TEXTURE,x,y,size,size,frame*FRAME_SIZE,0,FRAME_SIZE,FRAME_SIZE,FRAME_SIZE*FRAME_COUNT,FRAME_SIZE);
-        g.setColor(1,1,1,1);
+
+    private static double tremor(int elapsed, int salt) {
+        if (presentation == Presentation.NORMAL || elapsed <= 0 || elapsed > 14) {
+            return 0.0D;
+        }
+
+        double decay = Math.exp(-elapsed / (presentation == Presentation.ESCALATION ? 6.5D : 4.0D));
+        double secondBeat = presentation == Presentation.ESCALATION
+                ? 0.48D * Math.exp(-Math.pow((elapsed - 5.0D) / 1.6D, 2.0D))
+                : 0.0D;
+        double attack = Mth.clamp(elapsed / 2.0D, 0.0D, 1.0D);
+        double amplitude = presentation == Presentation.ESCALATION ? 2.0D : 1.25D;
+        return smoothNoise(elapsed, salt) * amplitude * (decay + secondBeat) * attack;
     }
-    private static double easeOutBack(double v){double c1=1.70158,c3=c1+1,shift=v-1;return 1+c3*shift*shift*shift+c1*shift*shift;}
+
+    private static double smoothNoise(int tick, int salt) {
+        int segment = tick / 2;
+        double blend = (tick % 2) / 2.0D;
+        blend = blend * blend * (3.0D - 2.0D * blend);
+        double first = noiseValue(segment, salt);
+        double second = noiseValue(segment + 1, salt);
+        return first + (second - first) * blend;
+    }
+
+    private static double noiseValue(int tick, int salt) {
+        long value = tick * 0x9E3779B97F4A7C15L + salt * 0x632BE59BD9B4E019L;
+        value ^= value >>> 30;
+        value *= 0xBF58476D1CE4E5B9L;
+        value ^= value >>> 27;
+        value *= 0x94D049BB133111EBL;
+        value ^= value >>> 31;
+        return ((value >>> 11) / (double) (1L << 53)) * 2.0D - 1.0D;
+    }
+
+    private static void renderRare(GuiGraphics graphics, int screenWidth, int screenHeight, int elapsed) {
+        int animationTicks = FRAME_COUNT * FRAME_TICKS;
+        if (elapsed >= animationTicks + REACTION_FADE_TICKS) {
+            return;
+        }
+
+        if (elapsed < 2) {
+            int flashAlpha = elapsed == 0 ? 34 : 14;
+            graphics.fill(0, 0, screenWidth, screenHeight, (flashAlpha << 24) | 0xFFFFFF);
+        }
+
+        int frame = Math.min(FRAME_COUNT - 1, elapsed / FRAME_TICKS);
+        double alpha = elapsed >= animationTicks
+                ? 1.0D - Mth.clamp((elapsed - animationTicks) / (double) REACTION_FADE_TICKS, 0.0D, 1.0D)
+                : 1.0D;
+        double pop = elapsed < 4 ? 1.12D - 0.12D * (elapsed / 4.0D) : 1.0D;
+        int size = (int) Math.round(126.0D * pop);
+        int x = (screenWidth - size) / 2;
+        int y = (int) (screenHeight * 0.34D) - (size - 126) / 2;
+
+        graphics.setColor(1.0F, 1.0F, 1.0F, (float) alpha);
+        graphics.blit(
+                REACTION_TEXTURE,
+                x,
+                y,
+                size,
+                size,
+                frame * FRAME_SIZE,
+                0,
+                FRAME_SIZE,
+                FRAME_SIZE,
+                FRAME_SIZE * FRAME_COUNT,
+                FRAME_SIZE
+        );
+        graphics.setColor(1.0F, 1.0F, 1.0F, 1.0F);
+    }
 }

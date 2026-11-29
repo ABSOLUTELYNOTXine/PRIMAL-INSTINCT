@@ -20,9 +20,12 @@ Updated: 2026-11-29
 - Thought bank expanded from 400 to 477; false movement/view claims were revised.
 - Config migrations update only unchanged old default lines; user customizations are preserved.
 - Text hold is now 88 ticks.
-- Original 5-frame rare reaction sticker flashes briefly and dissolves.
+- Original seven-frame reaction sticker, adapted from the user's supplied reaction reference without copying the film footage, flashes briefly and dissolves.
 - Added `/p force` client preview command with normal, urgent, rare, boss, absurd and size-context categories, plus custom text.
-- Added five tall-context thoughts; bundled bank now contains 482 unique lines.
+- Added five tall-context thoughts; bundled bank now contains 482 entries.
+- Rewrote the full thought bank in a fragmentary, first-reaction voice and made escalation selection context-aware.
+- Replaced independent per-character vibration with a damped whole-line tremor for urgent thoughts and a distinct double-pulse for escalation.
+- Replaced the old reaction strip with a new seven-frame original mascot animation.
 
 ## Luxtructosaurus
 Alex's Caves registers its hitbox at 6×8.5; it is not >20. The named exception makes it useful for testing cave detection and rare reactions. It must be within this mod's 50-block radius.
