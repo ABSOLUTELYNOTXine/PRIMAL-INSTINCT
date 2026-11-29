@@ -241,7 +241,7 @@
   },
   {
     "id": "single-17",
-    "text": "Give it a second... listen.",
+    "text": "Give it a second... let it settle.",
     "kind": "opening",
     "requires": [
       "single"
@@ -252,7 +252,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-18",
@@ -959,7 +959,7 @@
   },
   {
     "id": "dark-03",
-    "text": "Stay still... listen.",
+    "text": "Stay still... let my eyes adjust.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -973,7 +973,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-04",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "storm-01",
-    "text": "Thunder... I missed something.",
+    "text": "Lightning... I lost the shape.",
     "kind": "opening",
     "requires": [
       "storm"
@@ -1788,7 +1788,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "storm-02",
@@ -1822,7 +1822,7 @@
   },
   {
     "id": "storm-04",
-    "text": "The thunder makes everything uncertain.",
+    "text": "The flashes keep breaking up the view.",
     "kind": "opening",
     "requires": [
       "storm"
@@ -1833,7 +1833,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "storm-05",
@@ -1871,7 +1871,7 @@
   },
   {
     "id": "swarm-02",
-    "text": "Too many shapes moving at once.",
+    "text": "Too many shapes at once.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1886,7 +1886,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-03",
@@ -2023,7 +2023,7 @@
   },
   {
     "id": "swarm-10",
-    "text": "There's movement everywhere I look.",
+    "text": "There are shapes everywhere I look.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2038,7 +2038,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-11",
@@ -2080,7 +2080,7 @@
   },
   {
     "id": "swarm-13",
-    "text": "Don't let the group close the space.",
+    "text": "The group leaves too little room.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2095,7 +2095,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-14",
@@ -2118,7 +2118,7 @@
   },
   {
     "id": "swarm-15",
-    "text": "Too many things moving together...",
+    "text": "Too many things in one place...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2133,7 +2133,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "crowded-01",
@@ -2404,7 +2404,7 @@
   },
   {
     "id": "massive-13",
-    "text": "That is... far too large.",
+    "text": "That's larger than I'm comfortable with...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2416,7 +2416,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "colossal-01",
@@ -3080,7 +3080,7 @@
   },
   {
     "id": "sneaking-02",
-    "text": "My footsteps aren't the only thing here.",
+    "text": "Staying quiet doesn't make me alone.",
     "kind": "opening",
     "requires": [
       "sneaking"
@@ -3091,7 +3091,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "sneaking-03",
@@ -3494,7 +3494,7 @@
   },
   {
     "id": "combination-11",
-    "text": "The storm is hiding too much movement...",
+    "text": "The storm hides too much at once...",
     "kind": "opening",
     "requires": [
       "storm",
@@ -3506,7 +3506,7 @@
       "pair"
     ],
     "weight": 2,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combination-12",
@@ -3609,7 +3609,7 @@
   },
   {
     "id": "combination-19",
-    "text": "They're closing in together... move.",
+    "text": "Something in that group is rushing me... move.",
     "kind": "opening",
     "requires": [
       "swarm",
@@ -3621,7 +3621,7 @@
       "pair"
     ],
     "weight": 2,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combination-20",
@@ -3810,7 +3810,7 @@
   },
   {
     "id": "context-surrounded-07",
-    "text": "I can't keep all of them in view.",
+    "text": "My eyes can't cover every side.",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3818,7 +3818,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-surrounded-08",
@@ -4202,7 +4202,7 @@
   },
   {
     "id": "context-open-05",
-    "text": "Something is crossing the open ground.",
+    "text": "Something is out in the open.",
     "kind": "opening",
     "requires": [
       "open"
@@ -4210,7 +4210,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-open-06",
@@ -4274,7 +4274,7 @@
   },
   {
     "id": "context-snowy-03",
-    "text": "I don't like that movement against the snow.",
+    "text": "I don't like that shape against the snow.",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4282,7 +4282,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-04",
@@ -4322,7 +4322,7 @@
   },
   {
     "id": "context-snowy-07",
-    "text": "Something is crossing the frozen ground.",
+    "text": "Something is out on the frozen ground.",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4330,7 +4330,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-08",
@@ -5063,7 +5063,7 @@
   },
   {
     "id": "context-rain-night-04",
-    "text": "I can't tell rain from movement.",
+    "text": "I can't separate the rain from those shapes.",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5074,7 +5074,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-05",
@@ -5138,7 +5138,7 @@
   },
   {
     "id": "context-storm-close-01",
-    "text": "Thunder is loud... but that is closer.",
+    "text": "Lightning flashes... but that is closer.",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5151,7 +5151,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-02",
@@ -5172,7 +5172,7 @@
   },
   {
     "id": "context-storm-close-03",
-    "text": "Don't let the thunder distract me.",
+    "text": "Don't let the flashes distract me.",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5185,11 +5185,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-04",
-    "text": "The next rumble could hide too much.",
+    "text": "The next flash could show too much.",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5202,7 +5202,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-05",
@@ -5442,7 +5442,7 @@
   },
   {
     "id": "context-massive-swarm-04",
-    "text": "A giant presence inside all that movement.",
+    "text": "A giant presence among all those shapes.",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5454,7 +5454,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-05",
@@ -5490,7 +5490,7 @@
   },
   {
     "id": "context-massive-swarm-07",
-    "text": "Something massive is moving with the others.",
+    "text": "Something massive is with the others.",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5502,7 +5502,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-08",
@@ -5735,7 +5735,7 @@
   },
   {
     "id": "context-behind-close-06",
-    "text": "Don't let it get any closer.",
+    "text": "No space left... I need out.",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5748,7 +5748,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-07",
@@ -5816,7 +5816,7 @@
   },
   {
     "id": "context-above-night-03",
-    "text": "I don't like that shape overhead.",
+    "text": "Something up there... and I can't place it.",
     "kind": "opening",
     "requires": [
       "above",
@@ -5827,7 +5827,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-above-night-04",
@@ -5846,7 +5846,7 @@
   },
   {
     "id": "context-above-night-05",
-    "text": "Something is moving along the high ground.",
+    "text": "Something is high up... in the dark.",
     "kind": "opening",
     "requires": [
       "above",
@@ -5857,7 +5857,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-above-night-06",
@@ -7320,7 +7320,7 @@
   },
   {
     "id": "combo-storm-behind-01",
-    "text": "Thunder behind me... I can't place that feeling.",
+    "text": "Something at my back... the storm hides its outline.",
     "kind": "opening",
     "requires": [
       "storm",
@@ -7331,7 +7331,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combo-large-open-01",
@@ -7402,7 +7402,7 @@
   },
   {
     "id": "combo-swarm-open-01",
-    "text": "Too much movement across that open space...",
+    "text": "Too many shapes against that open space...",
     "kind": "opening",
     "requires": [
       "swarm",
@@ -7416,7 +7416,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combo-vulnerable-dark-01",

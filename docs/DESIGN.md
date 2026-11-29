@@ -48,3 +48,7 @@ Rare reactions are sparse and slightly irreverent. A hostile AABB >20 in any dim
 
 ## HUD and performance
 Text hold is 88 ticks (4.4 seconds). HUD, gaze and movement tracking are client-side. World scans remain periodic. JSON is parsed on load.
+
+
+## Thought presentation
+Normal thoughts appear as complete fragments, with no vibration. Urgent thoughts receive one brief damped whole-line tremor; escalation receives a heavier double-pulse. Movement wording is reserved for tracked approach/rush/stalking states. The current pass has no audio sensing or audio output.

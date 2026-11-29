@@ -22,7 +22,7 @@ Updated: 2026-11-29
 - Text hold is now 88 ticks.
 - Original seven-frame reaction sticker, adapted from the user's supplied reaction reference without copying the film footage, flashes briefly and dissolves.
 - Added `/p force` client preview command with normal, urgent, rare, boss, absurd and size-context categories, plus custom text.
-- Added five tall-context thoughts; bundled bank now contains 482 entries.
+- Added five tall-context thoughts; bundled bank now contains 482 distinct thought messages.
 - Rewrote the full thought bank in a fragmentary, first-reaction voice and made escalation selection context-aware.
 - Replaced independent per-character vibration with a damped whole-line tremor for urgent thoughts and a distinct double-pulse for escalation.
 - Replaced the old reaction strip with a new seven-frame original mascot animation.
@@ -32,3 +32,8 @@ Alex's Caves registers its hitbox at 6×8.5; it is not >20. The named exception 
 
 ## Verification
 This branch update still needs a fresh CI build and an in-game test. No runtime behavior is being claimed as verified yet.
+
+## Final voice cleanup
+- Removed wording that implied sound detection; weather context is described visually only.
+- Removed unmeasured movement claims from static swarm, open-ground and biome contexts.
+- Cleaned the last repeated lines. The 482 bundled entries now have 482 distinct texts.

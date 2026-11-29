@@ -542,6 +542,35 @@ public final class ThoughtDatabase{
             Map.entry("tall-04", "I cannot quite tell where its outline ends."),
             Map.entry("tall-05", "I did not notice how high it stood until now.")
     );
+    private static final Map<String, String> VOICE_V2_DEFAULTS = Map.ofEntries(
+            Map.entry("single-17", "Give it a second... listen."),
+            Map.entry("dark-03", "Stay still... listen."),
+            Map.entry("storm-01", "Thunder... I missed something."),
+            Map.entry("storm-04", "The thunder makes everything uncertain."),
+            Map.entry("swarm-02", "Too many shapes moving at once."),
+            Map.entry("swarm-10", "There's movement everywhere I look."),
+            Map.entry("swarm-13", "Don't let the group close the space."),
+            Map.entry("swarm-15", "Too many things moving together..."),
+            Map.entry("sneaking-02", "My footsteps aren't the only thing here."),
+            Map.entry("combination-11", "The storm is hiding too much movement..."),
+            Map.entry("combination-19", "They're closing in together... move."),
+            Map.entry("context-open-05", "Something is crossing the open ground."),
+            Map.entry("context-snowy-03", "I don't like that movement against the snow."),
+            Map.entry("context-snowy-07", "Something is crossing the frozen ground."),
+            Map.entry("context-rain-night-04", "I can't tell rain from movement."),
+            Map.entry("context-storm-close-01", "Thunder is loud... but that is closer."),
+            Map.entry("context-storm-close-03", "Don't let the thunder distract me."),
+            Map.entry("context-storm-close-04", "The next rumble could hide too much."),
+            Map.entry("context-massive-swarm-04", "A giant presence inside all that movement."),
+            Map.entry("context-massive-swarm-07", "Something massive is moving with the others."),
+            Map.entry("context-above-night-05", "Something is moving along the high ground."),
+            Map.entry("combo-storm-behind-01", "Thunder behind me... I can't place that feeling."),
+            Map.entry("combo-swarm-open-01", "Too much movement across that open space..."),
+            Map.entry("context-behind-close-06", "Don't let it get any closer."),
+            Map.entry("context-surrounded-07", "I can't keep all of them in view."),
+            Map.entry("massive-13", "That is... far too large."),
+            Map.entry("context-above-night-03", "I don't like that shape overhead.")
+    );
     private List<ThoughtDefinition> thoughts=List.of();
     public void load(){
         List<ThoughtDefinition> defaults=readDefaultsSafely();
@@ -558,8 +587,10 @@ public final class ThoughtDatabase{
                 if(!hasId(t))continue;
                 ThoughtDefinition bundled=defaultsById.get(t.id);String old=LEGACY_DEFAULT_TEXTS.get(t.id);
                 String previousBundled=PREVIOUS_BUNDLED_DEFAULTS.get(t.id);
+                String previousVoice=VOICE_V2_DEFAULTS.get(t.id);
                 boolean unchangedDefault=(old!=null&&old.equals(t.text))
-                        ||(previousBundled!=null&&previousBundled.equals(t.text));
+                        ||(previousBundled!=null&&previousBundled.equals(t.text))
+                        ||(previousVoice!=null&&previousVoice.equals(t.text));
                 if(bundled!=null&&t.revision<bundled.revision&&unchangedDefault){
                     t.text=bundled.text;t.kind=bundled.kind;t.requires=List.copyOf(bundled.requires);
                     t.prefers=List.copyOf(bundled.prefers);t.forbids=List.copyOf(bundled.forbids);

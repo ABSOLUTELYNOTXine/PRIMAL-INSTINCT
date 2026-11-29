@@ -8,8 +8,10 @@
 - Urgent thoughts may interrupt with a short command. Escalation should feel heavier, not merely louder.
 - Rare humor belongs only to rare reactions, not the everyday thought pool.
 
+The current bank contains 482 distinct text entries.
+
 ## Implemented in this pass
-- Rewrote the bundled thought bank in this voice.
+- Rewrote the bundled thought bank in this voice and removed unmeasured sound/movement claims.
 - Normal thoughts appear and settle without vibration.
 - Urgent thoughts use a brief damped tremor across the full line.
 - Escalation uses a stronger, short double-pulse.
