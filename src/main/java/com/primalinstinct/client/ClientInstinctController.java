@@ -50,6 +50,7 @@ public final class ClientInstinctController{
         if(due){lastScanTick=tickCounter;candidates=ThreatScanner.scan(level,player);}
         else {candidates=ThreatScanner.refresh(level,player,candidates);}
         MOVEMENT.tick(player,candidates);
+        AWARENESS.tick(player,candidates,ENCOUNTERS,tickCounter);
         {
             List<ThreatGroup> groups=ThreatGrouper.group(candidates);
             EncounterSignal signal=ENCOUNTERS.update(candidates,groups,MOVEMENT,tickCounter);
@@ -72,7 +73,6 @@ public final class ClientInstinctController{
                 }
             }
         }
-        AWARENESS.tick(player,candidates,ENCOUNTERS);
         ENCOUNTERS.reconcileRecognition(candidates);
     }
     public static boolean forceThought(String requestedCategory) {
@@ -95,7 +95,8 @@ public final class ClientInstinctController{
             case "massive" -> t -> t.requires != null && t.requires.contains("massive");
             case "colossal" -> t -> t.requires != null && t.requires.contains("colossal");
             case "titanic" -> t -> t.requires != null && t.requires.contains("titanic");
-            case "all" -> t -> true;
+            case "all" -> t -> "opening".equals(t.kind) || "urgent".equals(t.kind)
+                    || "escalation".equals(t.kind) || "rare_reaction".equals(t.kind);
             default -> null;
         };
         if (filter == null) return false;

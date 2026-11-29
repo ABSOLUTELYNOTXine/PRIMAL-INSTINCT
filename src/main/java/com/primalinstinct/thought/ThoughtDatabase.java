@@ -17,6 +17,7 @@ import java.util.Map;
 public final class ThoughtDatabase{
     private static final Gson GSON=new GsonBuilder().setPrettyPrinting().create();
     private static final String RESOURCE="/data/primal_instinct/instinct/thoughts.json";
+    private static final String LEGACY_RESOURCE="/data/primal_instinct/instinct/thoughts_legacy_v3.json";
     private static final Map<String,String> LEGACY_DEFAULT_TEXTS=Map.ofEntries(
             Map.entry("single-11", "There is movement I have not placed."),
             Map.entry("far-03", "There is movement somewhere beyond the quiet."),
@@ -582,16 +583,32 @@ public final class ThoughtDatabase{
             try(Reader reader=Files.newBufferedReader(file,StandardCharsets.UTF_8)){configured=readThoughts(reader);}
             Map<String,ThoughtDefinition> defaultsById=new LinkedHashMap<>();
             for(ThoughtDefinition t:defaults)if(hasId(t))defaultsById.put(t.id,t);
+            Map<String,String> legacyTexts=readLegacyTextById();
             Map<String,ThoughtDefinition> merged=new LinkedHashMap<>();boolean migrated=false;
             for(ThoughtDefinition t:configured){
                 if(!hasId(t))continue;
-                ThoughtDefinition bundled=defaultsById.get(t.id);String old=LEGACY_DEFAULT_TEXTS.get(t.id);
-                String previousBundled=PREVIOUS_BUNDLED_DEFAULTS.get(t.id);
-                String previousVoice=VOICE_V2_DEFAULTS.get(t.id);
-                boolean unchangedDefault=(old!=null&&old.equals(t.text))
-                        ||(previousBundled!=null&&previousBundled.equals(t.text))
-                        ||(previousVoice!=null&&previousVoice.equals(t.text))
-                        ||(bundled!=null&&sameExceptEllipsisEdges(t.text,bundled.text));
+                ThoughtDefinition bundled=defaultsById.get(t.id);
+                String legacy=legacyTexts.get(t.id);
+                String historical=LEGACY_DEFAULT_TEXTS.get(t.id);
+                if(historical==null)historical=PREVIOUS_BUNDLED_DEFAULTS.get(t.id);
+                if(historical==null)historical=VOICE_V2_DEFAULTS.get(t.id);
+                boolean unchangedLegacy=(legacy!=null&&sameExceptEllipsisEdges(t.text,legacy))
+                        ||(historical!=null&&sameExceptEllipsisEdges(t.text,historical));
+                if(legacy!=null||historical!=null){
+                    if(unchangedLegacy){
+                        migrated=true;
+                        continue;
+                    }
+                    t.id="archived-custom-"+t.id;
+                    t.kind="archived_custom";
+                    t.requires=new java.util.ArrayList<>();
+                    t.prefers=new java.util.ArrayList<>();
+                    t.forbids=new java.util.ArrayList<>();
+                    merged.put(t.id,t);
+                    migrated=true;
+                    continue;
+                }
+                boolean unchangedDefault=bundled!=null&&sameExceptEllipsisEdges(t.text,bundled.text);
                 if(bundled!=null&&t.revision<bundled.revision&&unchangedDefault){
                     t.text=bundled.text;t.kind=bundled.kind;t.requires=List.copyOf(bundled.requires);
                     t.prefers=List.copyOf(bundled.prefers);t.forbids=List.copyOf(bundled.forbids);
@@ -606,6 +623,20 @@ public final class ThoughtDatabase{
         }catch(IOException|JsonParseException ex){
             System.err.println("[Primal Instinct] Could not load thoughts.json: "+ex.getMessage());thoughts=List.copyOf(defaults);
         }
+    }
+    private static Map<String,String> readLegacyTextById(){
+        Map<String,String> result=new LinkedHashMap<>();
+        try(InputStream input=ThoughtDatabase.class.getResourceAsStream(LEGACY_RESOURCE)){
+            if(input==null)return result;
+            try(Reader reader=new InputStreamReader(input,StandardCharsets.UTF_8)){
+                for(ThoughtDefinition thought:readThoughts(reader)){
+                    if(hasId(thought))result.put(thought.id,thought.text);
+                }
+            }
+        }catch(IOException|JsonParseException ex){
+            System.err.println("[Primal Instinct] Could not read legacy thought defaults: "+ex.getMessage());
+        }
+        return result;
     }
     public List<ThoughtDefinition> all(){return thoughts;}
     public int size(){return thoughts.size();}

@@ -1,31 +1,34 @@
 # Instinct voice and future direction
 
 ## Voice rules
-- A thought is an involuntary reaction, not an omniscient description of a creature.
-- Prefer fragments, interruptions, hesitation and occasional ellipses over complete explanatory sentences.
-- Keep claims tied to measured context. "It is closing in" requires tracked AABB movement; "it noticed me" requires the targeting state.
-- Normal awareness should create unease, not issue tactical commands.
-- Urgent thoughts may interrupt with a short command. Escalation should feel heavier, not merely louder.
-- Rare humor belongs only to rare reactions, not the everyday thought pool.
+- A thought is an involuntary reaction, not a description of a creature.
+- Use fragments, interruptions, hesitation and deliberate ellipses.
+- Normal thoughts should sound like unease or a bodily impression, not a command channel.
+- Short imperatives such as `MOVE.` are rare and require a genuinely acute internal state.
+- Escalation should feel heavier and more persistent, not like a report of a new target.
+- Rare humor belongs only to rare-reaction events.
+- Silence is a valid and important outcome. Candidate detection does not guarantee text.
 
-The current bank contains 484 distinct text entries.
+## Examples of the intended register
+- `... Something's off.`
+- `The air feels heavier there...`
+- `... Too quiet.`
+- `Not right... not quite.`
+- `MOVE.`
+- `... No. No.`
 
-## Implemented in this pass
-- Rewrote the bundled thought bank in this voice and removed unmeasured sound/movement claims.
+The active bank is a small curated set, not a phrase-count goal. Do not expand it to hundreds of variants. Revise the entire voice only when playtesting shows a clear mismatch.
+
+## Presentation
 - Normal thoughts appear and settle without vibration.
 - Urgent thoughts use a brief damped tremor across the full line.
-- Escalation uses a stronger, short double-pulse.
-- Replaced the reaction sticker with a seven-frame original character animation.
+- Escalation uses a continuous, slow, low-amplitude sway for the full visible lifetime.
+- Leading/trailing ellipses are part of the delivery rhythm, not random decoration.
 
-## Ideas for later testing
-1. **A thought before the thought.** In a small number of uncertain encounters, begin with a very short fragment such as "Wait..." before the full thought. Only use it when a second, stronger signal actually arrives; never create a permanent alert loop.
-2. **Residual unease.** After a threat leaves the scan area, sometimes leave a faint, short afterthought. It should not reveal the creature's location or claim it is still nearby.
-3. **Event-specific thought selection.** Urgent and escalation thoughts must never be replaced by an unrelated opening line; each event kind has a low-priority generic fallback.
-4. **Recognition changing the thought.** Let the first impression be vague, then allow a later, stronger impression only when the player's view or the threat state genuinely changes. Avoid repeating the same sentence with extra punctuation.
-5. **Situation contrast.** Use the mismatch between a calm setting and a dangerous presence: daylight that does not feel safe, open ground with no cover, or a familiar-looking silhouette that does not quite fit.
-6. **A memory of pressure.** Within one encounter, shift from uncertainty to recognition to urgency, while keeping the 90-second ordinary cooldown and urgent repeat protection.
+## Audio boundary
+Audio, music, sound assets, sound playback and sound design are fully user-authored. Do not generate or implement audio, and do not replace the user's audio direction with more HUD messages or visual noise. Code may later expose semantic state/events for the user's audio layer, but only when explicitly requested.
 
-## Explicitly out of scope for this pass
-- No audio.
-- No coordinates, exact counts, health bars, outlines, directional markers or through-wall awareness.
-- No constant screen shake, heartbeat overlay or frequent meme reactions.
+## Explicitly out of scope
+- No coordinates, exact counts, entity IDs, entity names, health bars, outlines, directional markers or through-wall awareness.
+- No literal eye tracking claims.
+- No constant screen shake, heartbeat overlay, synthetic audio or frequent meme reactions.

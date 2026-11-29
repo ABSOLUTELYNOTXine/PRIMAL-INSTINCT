@@ -1,5 +1,7 @@
 package com.primalinstinct.core;
 
+import net.minecraft.client.Camera;
+import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.player.Player;
@@ -12,99 +14,208 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Optional;
 
 public final class VisualClarity {
+    private static final Vec3 WORLD_UP = new Vec3(0.0D, 1.0D, 0.0D);
+    private static final double TOTAL_SAMPLE_WEIGHT = 10.0D;
+    private static final double FOV_PADDING = Math.toRadians(1.5D);
+
     private VisualClarity() {
     }
 
     public static Result evaluate(Player player, ThreatCandidate candidate) {
+        Minecraft minecraft = Minecraft.getInstance();
+        Camera camera = minecraft.gameRenderer.getMainCamera();
         Level level = player.level();
-        Focus focus = findFocus(player, level, candidate.entity().getBoundingBox());
-        int light = level.getMaxLocalRawBrightness(BlockPos.containing(focus.point()));
+        Vec3 cameraPosition = camera == null ? player.getEyePosition() : camera.getPosition();
+        Vec3 look = camera == null ? player.getLookAngle().normalize() : camera.getLookVector().normalize();
 
-        if (!focus.lineOfSight()) {
-            return new Result(false, 0.0D, 0.0D, light, focus.viewDot());
+        Vec3 right = look.cross(WORLD_UP);
+        if (right.lengthSqr() < 1.0E-6D) {
+            right = new Vec3(1.0D, 0.0D, 0.0D);
+        } else {
+            right = right.normalize();
+        }
+        Vec3 up = right.cross(look).normalize();
+
+        double verticalFov = Math.toRadians(clamp(minecraft.options.fov().get(), 30.0D, 110.0D));
+        double aspect = minecraft.getWindow().getWidth()
+                / (double) Math.max(1, minecraft.getWindow().getHeight());
+        double verticalHalfFov = verticalFov * 0.5D;
+        double horizontalHalfFov = Math.atan(Math.tan(verticalHalfFov) * Math.max(0.1D, aspect));
+
+        AABB bounds = candidate.entity().getBoundingBox();
+        Vec3 center = bounds.getCenter();
+        double distance = Math.max(0.1D, cameraPosition.distanceTo(center));
+        double extent = Math.max(
+                Math.max(bounds.getXsize(), bounds.getZsize()),
+                bounds.getYsize() * 0.55D
+        );
+        double apparentSize = Math.toDegrees(2.0D * Math.atan2(extent * 0.5D, distance));
+
+        Vec3[] samples = samplePoints(bounds);
+        double visibleWeight = 0.0D;
+        double inViewWeight = 0.0D;
+        double bestViewDot = 0.0D;
+        int brightestPoint = 0;
+
+        for (int i = 0; i < samples.length; i++) {
+            Vec3 point = samples[i];
+            Vec3 offset = point.subtract(cameraPosition);
+            if (offset.lengthSqr() < 1.0E-7D) {
+                continue;
+            }
+            Vec3 direction = offset.normalize();
+            if (!insideFrustum(direction, look, right, up, horizontalHalfFov, verticalHalfFov)) {
+                continue;
+            }
+
+            double weight = i == 0 ? 2.0D : 1.0D;
+            inViewWeight += weight;
+            if (!hasClearBlockRay(level, player, cameraPosition, point)) {
+                continue;
+            }
+
+            visibleWeight += weight;
+            bestViewDot = Math.max(bestViewDot, direction.dot(look));
+            brightestPoint = Math.max(
+                    brightestPoint,
+                    level.getMaxLocalRawBrightness(BlockPos.containing(point))
+            );
         }
 
-        if (player.hasEffect(MobEffects.BLINDNESS)) {
-            return new Result(true, 0.0D, 0.0D, light, focus.viewDot());
+        Optional<Vec3> centerRayHit = bounds.contains(cameraPosition)
+                ? Optional.of(center)
+                : bounds.clip(
+                        cameraPosition,
+                        cameraPosition.add(look.scale(distance + bounds.getSize() + 1.0D))
+                );
+        Vec3 directPoint = centerRayHit.orElse(null);
+        boolean directFocus = directPoint != null
+                && hasClearBlockRay(level, player, cameraPosition, directPoint);
+
+        if (directFocus) {
+            inViewWeight = Math.max(inViewWeight, 2.0D);
+            visibleWeight = Math.max(visibleWeight, 2.0D);
+            bestViewDot = 1.0D;
+            brightestPoint = Math.max(
+                    brightestPoint,
+                    level.getMaxLocalRawBrightness(BlockPos.containing(directPoint))
+            );
         }
+
+        boolean inView = inViewWeight > 0.0D;
+        boolean lineOfSight = visibleWeight > 0.0D;
+        boolean peripheral = lineOfSight && !directFocus;
+        int blockLight = Math.max(0, brightestPoint);
+
+        if (!lineOfSight) {
+            return new Result(false, inView, false, false, 0.0D, 0.0D,
+                    0.0D, apparentSize, blockLight, bestViewDot);
+        }
+
+        double visibility = clamp(visibleWeight / TOTAL_SAMPLE_WEIGHT, 0.0D, 1.0D);
+        double screenCoverage = clamp(inViewWeight / TOTAL_SAMPLE_WEIGHT, 0.0D, 1.0D);
+        double occlusion = clamp(visibleWeight / Math.max(0.01D, inViewWeight), 0.0D, 1.0D);
 
         boolean nightVision = player.hasEffect(MobEffects.NIGHT_VISION);
         boolean darkness = player.hasEffect(MobEffects.DARKNESS);
         if (nightVision) {
-            light = 15;
+            blockLight = 15;
         }
 
-        double lightFactor = Math.pow(Math.max(0.0D, light / 15.0D), 0.72D);
+        double lightFactor = Math.pow(blockLight / 15.0D, 0.72D);
+        if (blockLight <= 1 && !nightVision) {
+            lightFactor = Math.max(lightFactor, 0.10D);
+        }
         if (darkness && !nightVision) {
             lightFactor *= 0.45D;
         }
-        if (level.isRainingAt(BlockPos.containing(focus.point()))) {
-            lightFactor *= 0.93D;
-        }
-        if (level.isThundering()) {
-            lightFactor *= 0.94D;
-        }
 
-        double apparentExtent = Math.max(
-                Math.max(candidate.horizontalWidth(), candidate.horizontalDepth()),
-                candidate.height() * 0.55D
-        );
-        double apparentRatio = apparentExtent / Math.max(2.0D, candidate.distance());
+        double distanceFactor = clamp(1.0D - Math.max(0.0D, distance - 12.0D) / 110.0D, 0.40D, 1.0D);
+        double sizeFactor = clamp(apparentSize / 9.0D, 0.12D, 1.0D);
+        double coverageFactor = 0.30D + screenCoverage * 0.70D;
+        double clarity = clamp(lightFactor * distanceFactor * sizeFactor * coverageFactor * occlusion, 0.0D, 1.0D);
 
         double maxProgress;
-        if (light <= 1 && !nightVision) {
-            // Darkness can reveal a large silhouette, but should not grant full recognition.
-            maxProgress = 0.42D + clamp(apparentRatio * 0.28D, 0.0D, 0.43D);
-        } else if (light <= 4 && !nightVision) {
-            maxProgress = 0.72D + clamp(apparentRatio * 0.28D, 0.0D, 0.28D);
+        if (player.hasEffect(MobEffects.BLINDNESS)) {
+            maxProgress = 0.0D;
+        } else if (blockLight <= 1 && !nightVision) {
+            maxProgress = 0.38D + clamp(apparentSize / 30.0D, 0.0D, 0.34D);
+        } else if (blockLight <= 4 && !nightVision) {
+            maxProgress = 0.62D + clamp(apparentSize / 38.0D, 0.0D, 0.30D);
         } else {
             maxProgress = 1.0D;
         }
+
         if (darkness && !nightVision) {
-            maxProgress = Math.min(maxProgress, 0.78D);
+            maxProgress = Math.min(maxProgress, 0.76D);
+        }
+        if (visibility < 0.18D) {
+            maxProgress = Math.min(maxProgress, 0.70D);
         }
 
-        double distanceFactor = clamp(1.0D - Math.max(0.0D, candidate.distance() - 8.0D) / 85.0D, 0.35D, 1.0D);
-        double sizeFactor = clamp(0.58D + apparentExtent / Math.max(12.0D, candidate.distance() * 1.4D), 0.58D, 1.0D);
-        if (candidate.scale().isMassiveOrLarger()) {
-            sizeFactor = Math.max(sizeFactor, 0.88D);
-        }
-
-        double clarity = clamp(lightFactor * distanceFactor * sizeFactor, 0.0D, 1.0D);
-        return new Result(true, clarity, maxProgress, light, focus.viewDot());
+        return new Result(
+                true,
+                true,
+                directFocus,
+                peripheral,
+                visibility,
+                clarity,
+                maxProgress,
+                apparentSize,
+                blockLight,
+                bestViewDot
+        );
     }
 
-    private static Focus findFocus(Player player, Level level, AABB bounds) {
-        Vec3 eye = player.getEyePosition();
-        Vec3 look = player.getLookAngle();
-        Vec3 center = bounds.getCenter();
-        double halfDiagonal = Math.sqrt(
-                bounds.getXsize() * bounds.getXsize()
-                        + bounds.getYsize() * bounds.getYsize()
-                        + bounds.getZsize() * bounds.getZsize()
-        ) * 0.5D;
-        double rayLength = eye.distanceTo(center) + halfDiagonal + 1.0D;
-        Vec3 rayEnd = eye.add(look.scale(Math.max(16.0D, rayLength)));
+    public static Vec3 cameraLookDirection(Player player) {
+        Camera camera = Minecraft.getInstance().gameRenderer.getMainCamera();
+        Vec3 look = camera == null ? player.getLookAngle() : camera.getLookVector();
+        return look.lengthSqr() < 1.0E-8D ? player.getLookAngle().normalize() : look.normalize();
+    }
 
-        Optional<Vec3> rayIntersection = bounds.clip(eye, rayEnd);
-        if (rayIntersection.isPresent()) {
-            Vec3 point = rayIntersection.get();
-            return new Focus(hasClearBlockRay(level, player, eye, point), point, 1.0D);
+    private static Vec3[] samplePoints(AABB bounds) {
+        double insetX = Math.min(0.12D, bounds.getXsize() * 0.10D);
+        double insetY = Math.min(0.12D, bounds.getYsize() * 0.10D);
+        double insetZ = Math.min(0.12D, bounds.getZsize() * 0.10D);
+        double[] xs = {bounds.minX + insetX, bounds.maxX - insetX};
+        double[] ys = {bounds.minY + insetY, bounds.maxY - insetY};
+        double[] zs = {bounds.minZ + insetZ, bounds.maxZ - insetZ};
+
+        Vec3[] points = new Vec3[9];
+        points[0] = bounds.getCenter();
+        int index = 1;
+        for (double x : xs) {
+            for (double y : ys) {
+                for (double z : zs) {
+                    points[index++] = new Vec3(x, y, z);
+                }
+            }
+        }
+        return points;
+    }
+
+    private static boolean insideFrustum(
+            Vec3 direction,
+            Vec3 look,
+            Vec3 right,
+            Vec3 up,
+            double horizontalHalfFov,
+            double verticalHalfFov
+    ) {
+        double forward = direction.dot(look);
+        if (forward <= 0.0D) {
+            return false;
         }
 
-        Vec3 nearest = new Vec3(
-                clamp(eye.x, bounds.minX, bounds.maxX),
-                clamp(eye.y, bounds.minY, bounds.maxY),
-                clamp(eye.z, bounds.minZ, bounds.maxZ)
+        double rightAmount = direction.dot(right);
+        double upAmount = direction.dot(up);
+        double horizontalAngle = Math.atan2(Math.abs(rightAmount), forward);
+        double verticalAngle = Math.atan2(
+                Math.abs(upAmount),
+                Math.sqrt(forward * forward + rightAmount * rightAmount)
         );
-        Vec3 direction = nearest.subtract(eye);
-        if (direction.lengthSqr() < 1.0E-7D) {
-            nearest = center;
-            direction = nearest.subtract(eye);
-        }
-        double viewDot = direction.lengthSqr() < 1.0E-7D ? 1.0D : look.dot(direction.normalize());
-        boolean visible = hasClearBlockRay(level, player, eye, nearest);
-        return new Focus(visible, nearest, viewDot);
+        return horizontalAngle <= horizontalHalfFov + FOV_PADDING
+                && verticalAngle <= verticalHalfFov + FOV_PADDING;
     }
 
     private static boolean hasClearBlockRay(Level level, Player player, Vec3 start, Vec3 end) {
@@ -124,18 +235,20 @@ public final class VisualClarity {
         return Math.max(min, Math.min(max, value));
     }
 
-    private record Focus(boolean lineOfSight, Vec3 point, double viewDot) {
-    }
-
     public record Result(
             boolean lineOfSight,
+            boolean inView,
+            boolean directFocus,
+            boolean peripheral,
+            double visibility,
             double clarity,
             double maxProgress,
+            double apparentSize,
             int blockLight,
             double viewDot
     ) {
         public boolean isSilhouetteOnly() {
-            return maxProgress < 0.95D;
+            return maxProgress > 0.0D && maxProgress < 0.92D;
         }
     }
 }

@@ -1,0 +1,1938 @@
+[
+  {
+    "id": "single-01",
+    "text": "Wait... I'm not alone."
+  },
+  {
+    "id": "single-02",
+    "text": "Something's off..."
+  },
+  {
+    "id": "single-03",
+    "text": "Hold on... that feeling again."
+  },
+  {
+    "id": "single-04",
+    "text": "... The quiet feels wrong."
+  },
+  {
+    "id": "single-05",
+    "text": "I felt something... there."
+  },
+  {
+    "id": "single-06",
+    "text": "Keep your eyes open..."
+  },
+  {
+    "id": "single-07",
+    "text": "Not sure what... but something."
+  },
+  {
+    "id": "single-08",
+    "text": "Don't ignore that feeling..."
+  },
+  {
+    "id": "single-09",
+    "text": "There it is again..."
+  },
+  {
+    "id": "single-10",
+    "text": "... I should slow down."
+  },
+  {
+    "id": "single-11",
+    "text": "... Why does this place feel occupied?"
+  },
+  {
+    "id": "single-12",
+    "text": "I don't like this..."
+  },
+  {
+    "id": "single-13",
+    "text": "Something is here... somewhere."
+  },
+  {
+    "id": "single-14",
+    "text": "That wasn't nothing..."
+  },
+  {
+    "id": "single-15",
+    "text": "I felt it before I saw it..."
+  },
+  {
+    "id": "single-16",
+    "text": "Stay alert... just in case."
+  },
+  {
+    "id": "single-17",
+    "text": "Give it a second... let it settle."
+  },
+  {
+    "id": "single-18",
+    "text": "Something's at the edge of my thoughts..."
+  },
+  {
+    "id": "single-19",
+    "text": "... No. Something's wrong."
+  },
+  {
+    "id": "single-20",
+    "text": "I need to pay attention..."
+  },
+  {
+    "id": "far-01",
+    "text": "Something... way out there."
+  },
+  {
+    "id": "far-02",
+    "text": "Too far to make out. Still there..."
+  },
+  {
+    "id": "far-03",
+    "text": "I caught a shape in the distance..."
+  },
+  {
+    "id": "far-04",
+    "text": "I can't place it from here..."
+  },
+  {
+    "id": "far-05",
+    "text": "... Something's out there beyond the quiet."
+  },
+  {
+    "id": "far-06",
+    "text": "Don't lose track of that far-off shape..."
+  },
+  {
+    "id": "far-07",
+    "text": "It's barely there... but I feel it."
+  },
+  {
+    "id": "far-08",
+    "text": "... Too distant to understand. Not distant enough to forget."
+  },
+  {
+    "id": "far-09",
+    "text": "I can't tell what it is from here..."
+  },
+  {
+    "id": "far-10",
+    "text": "Something is waiting beyond my sight..."
+  },
+  {
+    "id": "medium-01",
+    "text": "Not close... but not far enough."
+  },
+  {
+    "id": "medium-02",
+    "text": "Something's within reach of my attention..."
+  },
+  {
+    "id": "medium-03",
+    "text": "Keep that feeling in mind..."
+  },
+  {
+    "id": "medium-04",
+    "text": "... That unease isn't going away."
+  },
+  {
+    "id": "medium-05",
+    "text": "Too far to see clearly. Too near to ignore..."
+  },
+  {
+    "id": "medium-06",
+    "text": "It's somewhere around here..."
+  },
+  {
+    "id": "medium-07",
+    "text": "... I should keep this in mind."
+  },
+  {
+    "id": "medium-08",
+    "text": "Something is just outside my comfort..."
+  },
+  {
+    "id": "close-01",
+    "text": "Too close for comfort..."
+  },
+  {
+    "id": "close-02",
+    "text": "... I need room. Now."
+  },
+  {
+    "id": "close-03",
+    "text": "That presence is crowding my space..."
+  },
+  {
+    "id": "close-04",
+    "text": "Don't let it get any closer..."
+  },
+  {
+    "id": "close-05",
+    "text": "... I can feel how near it is."
+  },
+  {
+    "id": "close-06",
+    "text": "No more ignoring that..."
+  },
+  {
+    "id": "close-07",
+    "text": "Back up. Slowly..."
+  },
+  {
+    "id": "close-08",
+    "text": "... That's much too close."
+  },
+  {
+    "id": "close-09",
+    "text": "I should not stay here..."
+  },
+  {
+    "id": "close-10",
+    "text": "I need some distance. Now..."
+  },
+  {
+    "id": "critical-01",
+    "text": "Right here..."
+  },
+  {
+    "id": "critical-02",
+    "text": "Move. Now..."
+  },
+  {
+    "id": "critical-03",
+    "text": "Too close. Too close..."
+  },
+  {
+    "id": "critical-04",
+    "text": "... No time to think."
+  },
+  {
+    "id": "critical-05",
+    "text": "... Get out of reach!"
+  },
+  {
+    "id": "critical-06",
+    "text": "... Now. Move!"
+  },
+  {
+    "id": "critical-07",
+    "text": "... I need space. Immediately."
+  },
+  {
+    "id": "critical-08",
+    "text": "It's right on top of me..."
+  },
+  {
+    "id": "dark-01",
+    "text": "Something's there..."
+  },
+  {
+    "id": "dark-02",
+    "text": "... I can't see it. I know it's there."
+  },
+  {
+    "id": "dark-03",
+    "text": "Stay still... let my eyes adjust."
+  },
+  {
+    "id": "dark-04",
+    "text": "The dark swallowed the shape..."
+  },
+  {
+    "id": "dark-05",
+    "text": "... I can't tell what I'm looking at."
+  },
+  {
+    "id": "dark-06",
+    "text": "Don't trust that empty patch..."
+  },
+  {
+    "id": "dark-07",
+    "text": "That shadow doesn't feel empty..."
+  },
+  {
+    "id": "dark-08",
+    "text": "... Something's just beyond the light."
+  },
+  {
+    "id": "dark-09",
+    "text": "I saw something... didn't I?"
+  },
+  {
+    "id": "dark-10",
+    "text": "No outline. No details. Just that feeling..."
+  },
+  {
+    "id": "dark-11",
+    "text": "... The dark is hiding too much."
+  },
+  {
+    "id": "dark-12",
+    "text": "I don't want to look away..."
+  },
+  {
+    "id": "dark-13",
+    "text": "There's something past the light..."
+  },
+  {
+    "id": "dark-14",
+    "text": "... Don't mistake darkness for emptiness."
+  },
+  {
+    "id": "dark-15",
+    "text": "I can't shake that shape from my mind..."
+  },
+  {
+    "id": "dark-16",
+    "text": "That patch of dark feels occupied..."
+  },
+  {
+    "id": "dark-17",
+    "text": "... I don't like what I can't make out."
+  },
+  {
+    "id": "dark-18",
+    "text": "Wait... was that a shape?"
+  },
+  {
+    "id": "dark-19",
+    "text": "Keep watching the edge of the light..."
+  },
+  {
+    "id": "dark-20",
+    "text": "... Something is there. I just can't place it."
+  },
+  {
+    "id": "dim-01",
+    "text": "Only a shape... nothing more."
+  },
+  {
+    "id": "dim-02",
+    "text": "I can't get a proper look..."
+  },
+  {
+    "id": "dim-03",
+    "text": "... That outline keeps slipping away."
+  },
+  {
+    "id": "dim-04",
+    "text": "Something is blending into the gloom..."
+  },
+  {
+    "id": "dim-05",
+    "text": "I almost have it... almost."
+  },
+  {
+    "id": "dim-06",
+    "text": "... Don't mistake a silhouette for safety."
+  },
+  {
+    "id": "dim-07",
+    "text": "I can see enough to feel uneasy..."
+  },
+  {
+    "id": "dim-08",
+    "text": "Still too dim to tell what it is..."
+  },
+  {
+    "id": "dim-09",
+    "text": "... That shape doesn't belong there."
+  },
+  {
+    "id": "dim-10",
+    "text": "I need a better look. Carefully..."
+  },
+  {
+    "id": "night-01",
+    "text": "Night has made this place feel smaller..."
+  },
+  {
+    "id": "night-02",
+    "text": "... Something is awake out there."
+  },
+  {
+    "id": "night-03",
+    "text": "The dark hasn't gone quiet..."
+  },
+  {
+    "id": "night-04",
+    "text": "Keep your eyes open tonight..."
+  },
+  {
+    "id": "night-05",
+    "text": "... This doesn't feel like an empty night."
+  },
+  {
+    "id": "night-06",
+    "text": "I should not wander blindly..."
+  },
+  {
+    "id": "night-07",
+    "text": "The night is hiding too much..."
+  },
+  {
+    "id": "night-08",
+    "text": "... Something out there has my attention."
+  },
+  {
+    "id": "forest-01",
+    "text": "Too many places to disappear..."
+  },
+  {
+    "id": "forest-02",
+    "text": "The trees are hiding more than wind..."
+  },
+  {
+    "id": "forest-03",
+    "text": "... Something is between the trunks."
+  },
+  {
+    "id": "forest-04",
+    "text": "I lost the shape in the trees..."
+  },
+  {
+    "id": "forest-05",
+    "text": "I don't like how still this feels..."
+  },
+  {
+    "id": "forest-06",
+    "text": "... Something is tucked away out there."
+  },
+  {
+    "id": "forest-07",
+    "text": "The forest feels occupied..."
+  },
+  {
+    "id": "forest-08",
+    "text": "I should watch the gaps between the trees..."
+  },
+  {
+    "id": "rain-01",
+    "text": "Rain... I can't read the distance."
+  },
+  {
+    "id": "rain-02",
+    "text": "Something is out there beneath the downpour..."
+  },
+  {
+    "id": "rain-03",
+    "text": "I keep losing that shape in the rain..."
+  },
+  {
+    "id": "rain-04",
+    "text": "... The rain makes this place feel blind."
+  },
+  {
+    "id": "rain-05",
+    "text": "This weather is hiding too much..."
+  },
+  {
+    "id": "storm-01",
+    "text": "Lightning... I lost the shape."
+  },
+  {
+    "id": "storm-02",
+    "text": "... The storm is covering too much."
+  },
+  {
+    "id": "storm-03",
+    "text": "I need to keep my attention up..."
+  },
+  {
+    "id": "storm-04",
+    "text": "The flashes keep breaking up the view..."
+  },
+  {
+    "id": "storm-05",
+    "text": "... I don't like what the storm is hiding."
+  },
+  {
+    "id": "swarm-01",
+    "text": "Not just one..."
+  },
+  {
+    "id": "swarm-02",
+    "text": "Too many shapes at once..."
+  },
+  {
+    "id": "swarm-03",
+    "text": "... I can't keep all of them in view."
+  },
+  {
+    "id": "swarm-04",
+    "text": "One direction isn't enough..."
+  },
+  {
+    "id": "swarm-05",
+    "text": "There are more than I can track..."
+  },
+  {
+    "id": "swarm-06",
+    "text": "... This is getting crowded."
+  },
+  {
+    "id": "swarm-07",
+    "text": "I need space from all of them..."
+  },
+  {
+    "id": "swarm-08",
+    "text": "Too many... no clear way through."
+  },
+  {
+    "id": "swarm-09",
+    "text": "... I can't follow every shape."
+  },
+  {
+    "id": "swarm-10",
+    "text": "There are shapes everywhere I look..."
+  },
+  {
+    "id": "swarm-11",
+    "text": "I keep losing one shape behind another..."
+  },
+  {
+    "id": "swarm-12",
+    "text": "... This is too much to watch at once."
+  },
+  {
+    "id": "swarm-13",
+    "text": "The group leaves too little room..."
+  },
+  {
+    "id": "swarm-14",
+    "text": "I need to stop looking at just one..."
+  },
+  {
+    "id": "swarm-15",
+    "text": "Too many things in one place..."
+  },
+  {
+    "id": "crowded-01",
+    "text": "Too many. I can't watch them all..."
+  },
+  {
+    "id": "crowded-02",
+    "text": "There's no quiet side of this place..."
+  },
+  {
+    "id": "crowded-03",
+    "text": "Everywhere I look... another shape."
+  },
+  {
+    "id": "crowded-04",
+    "text": "I need a clear way out..."
+  },
+  {
+    "id": "crowded-05",
+    "text": "This place is getting crowded with danger..."
+  },
+  {
+    "id": "massive-01",
+    "text": "That is... far too large."
+  },
+  {
+    "id": "massive-02",
+    "text": "I need more distance from that..."
+  },
+  {
+    "id": "massive-03",
+    "text": "That shape should not be this big..."
+  },
+  {
+    "id": "massive-04",
+    "text": "... It's taking up too much of my view."
+  },
+  {
+    "id": "massive-05",
+    "text": "I can't take all of it in at once..."
+  },
+  {
+    "id": "massive-06",
+    "text": "That's not something I want close..."
+  },
+  {
+    "id": "massive-07",
+    "text": "Something that large... stay back."
+  },
+  {
+    "id": "massive-08",
+    "text": "I need to look twice at that shape..."
+  },
+  {
+    "id": "massive-09",
+    "text": "I don't like how much space it takes up..."
+  },
+  {
+    "id": "massive-10",
+    "text": "... That presence feels enormous."
+  },
+  {
+    "id": "massive-11",
+    "text": "I wasn't ready for something that size..."
+  },
+  {
+    "id": "massive-12",
+    "text": "That's a lot of creature..."
+  },
+  {
+    "id": "massive-13",
+    "text": "That's larger than I'm comfortable with..."
+  },
+  {
+    "id": "colossal-01",
+    "text": "That's bigger than I expected... much bigger."
+  },
+  {
+    "id": "colossal-02",
+    "text": "I have to look twice to take it in..."
+  },
+  {
+    "id": "colossal-03",
+    "text": "... There's too much of it."
+  },
+  {
+    "id": "colossal-04",
+    "text": "I need to get clear of that thing..."
+  },
+  {
+    "id": "colossal-05",
+    "text": "The world feels smaller beside it..."
+  },
+  {
+    "id": "titanic-01",
+    "text": "That is beyond anything I can handle..."
+  },
+  {
+    "id": "titanic-02",
+    "text": "I don't want to know how large it is..."
+  },
+  {
+    "id": "titanic-03",
+    "text": "Something that big shouldn't be this close..."
+  },
+  {
+    "id": "titanic-04",
+    "text": "No... that's enormous."
+  },
+  {
+    "id": "hunting-01",
+    "text": "It sees me..."
+  },
+  {
+    "id": "hunting-02",
+    "text": "It knows where I am..."
+  },
+  {
+    "id": "hunting-03",
+    "text": "... It noticed me. Don't freeze."
+  },
+  {
+    "id": "hunting-04",
+    "text": "It's not looking away..."
+  },
+  {
+    "id": "hunting-05",
+    "text": "I think it has chosen me..."
+  },
+  {
+    "id": "hunting-06",
+    "text": "It's focused on me..."
+  },
+  {
+    "id": "hunting-07",
+    "text": "I'm the thing it's watching..."
+  },
+  {
+    "id": "hunting-08",
+    "text": "It knows I'm here. Damn..."
+  },
+  {
+    "id": "rushing-01",
+    "text": "... Move! It's closing fast."
+  },
+  {
+    "id": "rushing-02",
+    "text": "Now. Get out of the way..."
+  },
+  {
+    "id": "rushing-03",
+    "text": "It's rushing me..."
+  },
+  {
+    "id": "rushing-04",
+    "text": "... No time. Move."
+  },
+  {
+    "id": "rushing-05",
+    "text": "It's coming too quickly..."
+  },
+  {
+    "id": "rushing-06",
+    "text": "Move before it reaches me..."
+  },
+  {
+    "id": "rushing-07",
+    "text": "... That gap is disappearing fast."
+  },
+  {
+    "id": "above-01",
+    "text": "Up there..."
+  },
+  {
+    "id": "above-02",
+    "text": "Something's higher than me..."
+  },
+  {
+    "id": "above-03",
+    "text": "... Don't forget to look up."
+  },
+  {
+    "id": "above-04",
+    "text": "I don't like that shape overhead..."
+  },
+  {
+    "id": "above-05",
+    "text": "It's above me... somewhere."
+  },
+  {
+    "id": "behind-01",
+    "text": "Don't turn too late..."
+  },
+  {
+    "id": "behind-02",
+    "text": "Something is at my back..."
+  },
+  {
+    "id": "behind-03",
+    "text": "I need to check behind me..."
+  },
+  {
+    "id": "behind-04",
+    "text": "Not in front of me... behind."
+  },
+  {
+    "id": "behind-05",
+    "text": "I feel it at my back..."
+  },
+  {
+    "id": "behind-06",
+    "text": "Something is too close behind me..."
+  },
+  {
+    "id": "vulnerable-01",
+    "text": "Not now... I'm in no shape for this."
+  },
+  {
+    "id": "vulnerable-02",
+    "text": "I can't afford another mistake..."
+  },
+  {
+    "id": "vulnerable-03",
+    "text": "I need somewhere safe..."
+  },
+  {
+    "id": "vulnerable-04",
+    "text": "... Don't let it get close."
+  },
+  {
+    "id": "vulnerable-05",
+    "text": "I have to keep my distance..."
+  },
+  {
+    "id": "vulnerable-06",
+    "text": "This is a bad time to be cornered..."
+  },
+  {
+    "id": "sneaking-01",
+    "text": "Quiet... but not safe."
+  },
+  {
+    "id": "sneaking-02",
+    "text": "Staying quiet doesn't make me alone..."
+  },
+  {
+    "id": "sneaking-03",
+    "text": "Stay low... stay aware."
+  },
+  {
+    "id": "sneaking-04",
+    "text": "... Silence doesn't mean alone."
+  },
+  {
+    "id": "sprinting-01",
+    "text": "Keep moving... don't lose track."
+  },
+  {
+    "id": "sprinting-02",
+    "text": "I can't keep this pace forever..."
+  },
+  {
+    "id": "sprinting-03",
+    "text": "... Running isn't making me feel safer."
+  },
+  {
+    "id": "sprinting-04",
+    "text": "Don't let panic choose my path..."
+  },
+  {
+    "id": "escalation-01",
+    "text": "Wait... there's more to this than I felt before."
+  },
+  {
+    "id": "escalation-02",
+    "text": "No... that's much larger than I sensed."
+  },
+  {
+    "id": "escalation-03",
+    "text": "Something about it just changed..."
+  },
+  {
+    "id": "escalation-04",
+    "text": "The whole situation feels heavier now..."
+  },
+  {
+    "id": "escalation-05",
+    "text": "... That wasn't the size I sensed before."
+  },
+  {
+    "id": "escalation-06",
+    "text": "I missed how much space it takes..."
+  },
+  {
+    "id": "escalation-07",
+    "text": "My instincts just got louder..."
+  },
+  {
+    "id": "escalation-08",
+    "text": "No... this is bigger than I thought."
+  },
+  {
+    "id": "escalation-09",
+    "text": "That feeling just became a warning..."
+  },
+  {
+    "id": "escalation-10",
+    "text": "I need to rethink this..."
+  },
+  {
+    "id": "combination-01",
+    "text": "Not just one... and the dark won't give me a clear look."
+  },
+  {
+    "id": "combination-02",
+    "text": "Too many shapes... I can't separate them."
+  },
+  {
+    "id": "combination-03",
+    "text": "That one is huge. I can feel it beyond the light..."
+  },
+  {
+    "id": "combination-04",
+    "text": "Something that big... even the night can't hide it."
+  },
+  {
+    "id": "combination-05",
+    "text": "I can't see it. It knows exactly where I am..."
+  },
+  {
+    "id": "combination-06",
+    "text": "Something is cutting through the dark... fast."
+  },
+  {
+    "id": "combination-07",
+    "text": "Behind me... but I can't see what."
+  },
+  {
+    "id": "combination-08",
+    "text": "I can barely make it out. It's focused on me..."
+  },
+  {
+    "id": "combination-09",
+    "text": "The trees are full of shapes... too many."
+  },
+  {
+    "id": "combination-10",
+    "text": "It noticed me between the trunks..."
+  },
+  {
+    "id": "combination-11",
+    "text": "The storm hides too much at once..."
+  },
+  {
+    "id": "combination-12",
+    "text": "The rain is in my eyes... I can't place it."
+  },
+  {
+    "id": "combination-13",
+    "text": "This isn't a good moment for a group..."
+  },
+  {
+    "id": "combination-14",
+    "text": "That thing is huge... and I'm in no shape for this."
+  },
+  {
+    "id": "combination-15",
+    "text": "Behind me... it knows I'm here."
+  },
+  {
+    "id": "combination-16",
+    "text": "... Move! It's already too close."
+  },
+  {
+    "id": "combination-17",
+    "text": "That thing is awake tonight... and it's massive."
+  },
+  {
+    "id": "combination-18",
+    "text": "Something huge is lost in those trees..."
+  },
+  {
+    "id": "combination-19",
+    "text": "Something in that group is rushing me... move."
+  },
+  {
+    "id": "combination-20",
+    "text": "That is much too large to be this close..."
+  },
+  {
+    "id": "context-below-01",
+    "text": "Below me... something's there."
+  },
+  {
+    "id": "context-below-02",
+    "text": "... I don't like what's down that slope."
+  },
+  {
+    "id": "context-below-03",
+    "text": "Keep an eye on the lower ground..."
+  },
+  {
+    "id": "context-below-04",
+    "text": "Something is lower than I am..."
+  },
+  {
+    "id": "context-below-05",
+    "text": "... That drop doesn't feel empty."
+  },
+  {
+    "id": "context-below-06",
+    "text": "I should not forget what's beneath me..."
+  },
+  {
+    "id": "context-below-07",
+    "text": "Something is down there..."
+  },
+  {
+    "id": "context-below-08",
+    "text": "... I don't want to go any lower."
+  },
+  {
+    "id": "context-surrounded-01",
+    "text": "All around me..."
+  },
+  {
+    "id": "context-surrounded-02",
+    "text": "Too many directions. Pick one? No..."
+  },
+  {
+    "id": "context-surrounded-03",
+    "text": "... There isn't a safe side here."
+  },
+  {
+    "id": "context-surrounded-04",
+    "text": "I'm being pressed from every side..."
+  },
+  {
+    "id": "context-surrounded-05",
+    "text": "Find a way out... now."
+  },
+  {
+    "id": "context-surrounded-06",
+    "text": "... Every direction feels occupied."
+  },
+  {
+    "id": "context-surrounded-07",
+    "text": "My eyes can't cover every side..."
+  },
+  {
+    "id": "context-surrounded-08",
+    "text": "I need space. They're taking it away..."
+  },
+  {
+    "id": "context-approaching-01",
+    "text": "Closer... it's actually getting closer."
+  },
+  {
+    "id": "context-approaching-02",
+    "text": "That gap is shrinking. I didn't move..."
+  },
+  {
+    "id": "context-approaching-03",
+    "text": "It's coming this way..."
+  },
+  {
+    "id": "context-approaching-04",
+    "text": "... I can see the distance changing."
+  },
+  {
+    "id": "context-approaching-05",
+    "text": "It's not staying where it was..."
+  },
+  {
+    "id": "context-approaching-06",
+    "text": "Closer. Keep watching..."
+  },
+  {
+    "id": "context-approaching-07",
+    "text": "... That movement is coming toward me."
+  },
+  {
+    "id": "context-approaching-08",
+    "text": "It's getting nearer... don't wait."
+  },
+  {
+    "id": "context-stalking-01",
+    "text": "It keeps its distance... for now."
+  },
+  {
+    "id": "context-stalking-02",
+    "text": "... It's following without rushing."
+  },
+  {
+    "id": "context-stalking-03",
+    "text": "I think it's waiting for me to slip..."
+  },
+  {
+    "id": "context-stalking-04",
+    "text": "There it is again, at the edge of my attention..."
+  },
+  {
+    "id": "context-stalking-05",
+    "text": "It's matching my path..."
+  },
+  {
+    "id": "context-stalking-06",
+    "text": "It hasn't stopped following..."
+  },
+  {
+    "id": "context-stalking-07",
+    "text": "I can't shake the feeling it's tracking me..."
+  },
+  {
+    "id": "context-stalking-08",
+    "text": "Quietly... still following."
+  },
+  {
+    "id": "context-blind-01",
+    "text": "I can't trust my eyes right now..."
+  },
+  {
+    "id": "context-blind-02",
+    "text": "Something's near... I can't see it."
+  },
+  {
+    "id": "context-blind-03",
+    "text": "... My sight is gone. Stay still."
+  },
+  {
+    "id": "context-blind-04",
+    "text": "I know it's close. I can't place it..."
+  },
+  {
+    "id": "context-blind-05",
+    "text": "Don't move blindly toward it..."
+  },
+  {
+    "id": "context-blind-06",
+    "text": "... I can't tell what's in front of me."
+  },
+  {
+    "id": "context-blind-07",
+    "text": "Something is there beyond my sight..."
+  },
+  {
+    "id": "context-blind-08",
+    "text": "Find somewhere safe... then think."
+  },
+  {
+    "id": "context-open-01",
+    "text": "Nowhere to hide out here..."
+  },
+  {
+    "id": "context-open-02",
+    "text": "Too much open ground..."
+  },
+  {
+    "id": "context-open-03",
+    "text": "I have almost no cover..."
+  },
+  {
+    "id": "context-open-04",
+    "text": "... I feel exposed out here."
+  },
+  {
+    "id": "context-open-05",
+    "text": "Something is out in the open..."
+  },
+  {
+    "id": "context-open-06",
+    "text": "I should not stand still here..."
+  },
+  {
+    "id": "context-open-07",
+    "text": "... I can see the space. Not the danger."
+  },
+  {
+    "id": "context-open-08",
+    "text": "There's nothing between me and it..."
+  },
+  {
+    "id": "context-snowy-01",
+    "text": "Something's out there across the snow..."
+  },
+  {
+    "id": "context-snowy-02",
+    "text": "The white ground is hiding a shape..."
+  },
+  {
+    "id": "context-snowy-03",
+    "text": "I don't like that shape against the snow..."
+  },
+  {
+    "id": "context-snowy-04",
+    "text": "Something is out there in the cold..."
+  },
+  {
+    "id": "context-snowy-05",
+    "text": "... The snow is too quiet."
+  },
+  {
+    "id": "context-snowy-06",
+    "text": "There's a shape beyond the pale ground..."
+  },
+  {
+    "id": "context-snowy-07",
+    "text": "Something is out on the frozen ground..."
+  },
+  {
+    "id": "context-snowy-08",
+    "text": "... The cold hasn't driven everything away."
+  },
+  {
+    "id": "context-swamp-01",
+    "text": "The water isn't the only thing stirring..."
+  },
+  {
+    "id": "context-swamp-02",
+    "text": "Something's hidden in the wet undergrowth..."
+  },
+  {
+    "id": "context-swamp-03",
+    "text": "... I can't place that shape in the reeds."
+  },
+  {
+    "id": "context-swamp-04",
+    "text": "The swamp feels occupied..."
+  },
+  {
+    "id": "context-swamp-05",
+    "text": "Something is waiting in the marsh..."
+  },
+  {
+    "id": "context-swamp-06",
+    "text": "... I don't like how the water breaks the view."
+  },
+  {
+    "id": "context-swamp-07",
+    "text": "This place feels wrong... and crowded."
+  },
+  {
+    "id": "context-swamp-08",
+    "text": "The ground turns to water. It's still here..."
+  },
+  {
+    "id": "context-desert-01",
+    "text": "... Something's out there beyond the heat."
+  },
+  {
+    "id": "context-desert-02",
+    "text": "The open sand gives me nowhere to hide..."
+  },
+  {
+    "id": "context-desert-03",
+    "text": "This emptiness isn't reassuring..."
+  },
+  {
+    "id": "context-desert-04",
+    "text": "... The desert isn't as empty as it looks."
+  },
+  {
+    "id": "context-desert-05",
+    "text": "Something's beyond those dunes..."
+  },
+  {
+    "id": "context-desert-06",
+    "text": "Don't mistake silence for safety..."
+  },
+  {
+    "id": "context-desert-07",
+    "text": "... The quiet carries too far out here."
+  },
+  {
+    "id": "context-desert-08",
+    "text": "Something is near in this empty place..."
+  },
+  {
+    "id": "context-day-01",
+    "text": "Even in daylight... something feels wrong."
+  },
+  {
+    "id": "context-day-02",
+    "text": "... The sun hasn't made this place safe."
+  },
+  {
+    "id": "context-day-03",
+    "text": "... It's here, even in plain sight?"
+  },
+  {
+    "id": "context-day-04",
+    "text": "Don't let the daylight make you careless..."
+  },
+  {
+    "id": "context-day-05",
+    "text": "... The light hasn't settled this feeling."
+  },
+  {
+    "id": "context-day-06",
+    "text": "I should be able to see it..."
+  },
+  {
+    "id": "context-day-07",
+    "text": "Something is nearby under this clear sky..."
+  },
+  {
+    "id": "context-day-08",
+    "text": "... I don't feel alone out here."
+  },
+  {
+    "id": "context-isolated-01",
+    "text": "Just one presence... still enough."
+  },
+  {
+    "id": "context-isolated-02",
+    "text": "One is plenty to make me uneasy..."
+  },
+  {
+    "id": "context-isolated-03",
+    "text": "... It's keeping to itself nearby."
+  },
+  {
+    "id": "context-isolated-04",
+    "text": "Only one shape... that I know of."
+  },
+  {
+    "id": "context-isolated-05",
+    "text": "A lone presence. Don't underestimate it..."
+  },
+  {
+    "id": "context-isolated-06",
+    "text": "... The quiet seems to belong to one thing."
+  },
+  {
+    "id": "context-isolated-07",
+    "text": "One hunter is still a hunter..."
+  },
+  {
+    "id": "context-isolated-08",
+    "text": "I don't like being alone with that..."
+  },
+  {
+    "id": "context-silhouette-01",
+    "text": "That outline... something's wrong with it."
+  },
+  {
+    "id": "context-silhouette-02",
+    "text": "Only the shape. No details..."
+  },
+  {
+    "id": "context-silhouette-03",
+    "text": "I can't make out its edges..."
+  },
+  {
+    "id": "context-silhouette-04",
+    "text": "... Something is outlined against the dark."
+  },
+  {
+    "id": "context-silhouette-05",
+    "text": "I can't tell what I'm seeing..."
+  },
+  {
+    "id": "context-silhouette-06",
+    "text": "That shape is too large to ignore..."
+  },
+  {
+    "id": "context-silhouette-07",
+    "text": "A form where there should be nothing..."
+  },
+  {
+    "id": "context-silhouette-08",
+    "text": "I still can't place that outline..."
+  },
+  {
+    "id": "context-clear_view-01",
+    "text": "There. I can see it now..."
+  },
+  {
+    "id": "context-clear_view-02",
+    "text": "That shape is clear enough..."
+  },
+  {
+    "id": "context-clear_view-03",
+    "text": "I can make it out. I wish I couldn't..."
+  },
+  {
+    "id": "context-clear_view-04",
+    "text": "I know what I'm looking at now..."
+  },
+  {
+    "id": "context-clear_view-05",
+    "text": "... No more guessing. It's there."
+  },
+  {
+    "id": "context-clear_view-06",
+    "text": "I can see enough to know I'm not alone..."
+  },
+  {
+    "id": "context-clear_view-07",
+    "text": "Don't look away from it..."
+  },
+  {
+    "id": "context-clear_view-08",
+    "text": "... That's what my instincts were warning me about."
+  },
+  {
+    "id": "context-rain-night-01",
+    "text": "Rain and darkness... too much is hidden."
+  },
+  {
+    "id": "context-rain-night-02",
+    "text": "Something's beyond the wet trees..."
+  },
+  {
+    "id": "context-rain-night-03",
+    "text": "... The night has swallowed the view."
+  },
+  {
+    "id": "context-rain-night-04",
+    "text": "I can't separate the rain from those shapes..."
+  },
+  {
+    "id": "context-rain-night-05",
+    "text": "Something is out there in the dark rain..."
+  },
+  {
+    "id": "context-rain-night-06",
+    "text": "... The night feels closer in this weather."
+  },
+  {
+    "id": "context-rain-night-07",
+    "text": "The rain keeps breaking up the shapes..."
+  },
+  {
+    "id": "context-rain-night-08",
+    "text": "I should not trust what little I can see..."
+  },
+  {
+    "id": "context-storm-close-01",
+    "text": "Lightning flashes... but that is closer."
+  },
+  {
+    "id": "context-storm-close-02",
+    "text": "Something is near enough to matter..."
+  },
+  {
+    "id": "context-storm-close-03",
+    "text": "Don't let the flashes distract me..."
+  },
+  {
+    "id": "context-storm-close-04",
+    "text": "... The next flash could show too much."
+  },
+  {
+    "id": "context-storm-close-05",
+    "text": "It's close, even in this storm..."
+  },
+  {
+    "id": "context-storm-close-06",
+    "text": "The storm is loud. My instincts are louder..."
+  },
+  {
+    "id": "context-storm-close-07",
+    "text": "... I need to move before I lose track."
+  },
+  {
+    "id": "context-storm-close-08",
+    "text": "The storm hasn't driven it away..."
+  },
+  {
+    "id": "context-colossal-dark-01",
+    "text": "A huge shape... lost in the dark."
+  },
+  {
+    "id": "context-colossal-dark-02",
+    "text": "... I can't see all of it. Maybe that's better."
+  },
+  {
+    "id": "context-colossal-dark-03",
+    "text": "Something enormous is swallowing the light..."
+  },
+  {
+    "id": "context-colossal-dark-04",
+    "text": "The dark cannot hide how big it is..."
+  },
+  {
+    "id": "context-colossal-dark-05",
+    "text": "Only a massive outline..."
+  },
+  {
+    "id": "context-colossal-dark-06",
+    "text": "That shadow is far too large..."
+  },
+  {
+    "id": "context-colossal-dark-07",
+    "text": "Something huge is standing beyond the light..."
+  },
+  {
+    "id": "context-colossal-dark-08",
+    "text": "... I wish I knew how far away it was."
+  },
+  {
+    "id": "context-massive-swarm-01",
+    "text": "Something huge is mixed in with them..."
+  },
+  {
+    "id": "context-massive-swarm-02",
+    "text": "One of those shapes feels much bigger..."
+  },
+  {
+    "id": "context-massive-swarm-03",
+    "text": "... The group is hiding something enormous."
+  },
+  {
+    "id": "context-massive-swarm-04",
+    "text": "A giant presence among all those shapes..."
+  },
+  {
+    "id": "context-massive-swarm-05",
+    "text": "Too many shapes... one is much too big."
+  },
+  {
+    "id": "context-massive-swarm-06",
+    "text": "... I can't place the largest one."
+  },
+  {
+    "id": "context-massive-swarm-07",
+    "text": "Something massive is with the others..."
+  },
+  {
+    "id": "context-massive-swarm-08",
+    "text": "The group feels wrong. Something huge is there..."
+  },
+  {
+    "id": "context-vulnerable-critical-01",
+    "text": "I can't take a hit right now... move."
+  },
+  {
+    "id": "context-vulnerable-critical-02",
+    "text": "Get away before it reaches me..."
+  },
+  {
+    "id": "context-vulnerable-critical-03",
+    "text": "I'm in no shape to face that..."
+  },
+  {
+    "id": "context-vulnerable-critical-04",
+    "text": "... No room for another mistake."
+  },
+  {
+    "id": "context-vulnerable-critical-05",
+    "text": "Cover. Now..."
+  },
+  {
+    "id": "context-vulnerable-critical-06",
+    "text": "This is the worst possible moment..."
+  },
+  {
+    "id": "context-vulnerable-critical-07",
+    "text": "Back away... carefully."
+  },
+  {
+    "id": "context-vulnerable-critical-08",
+    "text": "I can't stand my ground here..."
+  },
+  {
+    "id": "context-behind-close-01",
+    "text": "Right behind me... too close."
+  },
+  {
+    "id": "context-behind-close-02",
+    "text": "... I can feel it at my back."
+  },
+  {
+    "id": "context-behind-close-03",
+    "text": "Too close to ignore. Too close..."
+  },
+  {
+    "id": "context-behind-close-04",
+    "text": "Turn. Now..."
+  },
+  {
+    "id": "context-behind-close-05",
+    "text": "... It's almost on my heels."
+  },
+  {
+    "id": "context-behind-close-06",
+    "text": "No space left... I need out."
+  },
+  {
+    "id": "context-behind-close-07",
+    "text": "There's no room left behind me..."
+  },
+  {
+    "id": "context-behind-close-08",
+    "text": "... Move before I look back."
+  },
+  {
+    "id": "context-above-night-01",
+    "text": "Something above... in the dark."
+  },
+  {
+    "id": "context-above-night-02",
+    "text": "The branches are hiding something..."
+  },
+  {
+    "id": "context-above-night-03",
+    "text": "Something up there... and I can't place it."
+  },
+  {
+    "id": "context-above-night-04",
+    "text": "There's a form higher up..."
+  },
+  {
+    "id": "context-above-night-05",
+    "text": "Something is high up... in the dark."
+  },
+  {
+    "id": "context-above-night-06",
+    "text": "Look up... carefully."
+  },
+  {
+    "id": "context-above-night-07",
+    "text": "The darkness above isn't empty..."
+  },
+  {
+    "id": "context-above-night-08",
+    "text": "Something is keeping to the heights..."
+  },
+  {
+    "id": "context-approaching-night-01",
+    "text": "Closer through the dark..."
+  },
+  {
+    "id": "context-approaching-night-02",
+    "text": "I can feel it moving toward me..."
+  },
+  {
+    "id": "context-approaching-night-03",
+    "text": "It's closing in after sundown..."
+  },
+  {
+    "id": "context-approaching-night-04",
+    "text": "... Something is coming from where I can't see."
+  },
+  {
+    "id": "context-approaching-night-05",
+    "text": "The night is hiding its approach..."
+  },
+  {
+    "id": "context-approaching-night-06",
+    "text": "It's getting nearer..."
+  },
+  {
+    "id": "context-approaching-night-07",
+    "text": "... Something is crossing the darkness toward me."
+  },
+  {
+    "id": "context-approaching-night-08",
+    "text": "Don't wait for it to reach the light..."
+  },
+  {
+    "id": "context-titanic-close-01",
+    "text": "Something impossibly large... right here."
+  },
+  {
+    "id": "context-titanic-close-02",
+    "text": "... I'm far too close to that."
+  },
+  {
+    "id": "context-titanic-close-03",
+    "text": "The scale of it is overwhelming..."
+  },
+  {
+    "id": "context-titanic-close-04",
+    "text": "Get away from that thing..."
+  },
+  {
+    "id": "context-titanic-close-05",
+    "text": "... It's too big to be this close."
+  },
+  {
+    "id": "context-titanic-close-06",
+    "text": "I can feel its size all around me..."
+  },
+  {
+    "id": "context-titanic-close-07",
+    "text": "No mistaking how enormous it is now..."
+  },
+  {
+    "id": "context-titanic-close-08",
+    "text": "... I need distance. A lot of it."
+  },
+  {
+    "id": "pair-01",
+    "text": "Something else is here..."
+  },
+  {
+    "id": "pair-02",
+    "text": "Not alone. Not even close..."
+  },
+  {
+    "id": "pair-03",
+    "text": "... I should not focus on just one shape."
+  },
+  {
+    "id": "pair-04",
+    "text": "There's another presence nearby..."
+  },
+  {
+    "id": "pair-05",
+    "text": "I keep catching a second shape..."
+  },
+  {
+    "id": "pair-06",
+    "text": "Company... the kind I don't want."
+  },
+  {
+    "id": "pair-07",
+    "text": "I can't watch both at once..."
+  },
+  {
+    "id": "pair-08",
+    "text": "The quiet is coming from more than one place..."
+  },
+  {
+    "id": "occluded-01",
+    "text": "... Something's close, but I can't get a clear look."
+  },
+  {
+    "id": "occluded-02",
+    "text": "It's on the other side of that cover..."
+  },
+  {
+    "id": "occluded-03",
+    "text": "I can sense it. The way is blocked..."
+  },
+  {
+    "id": "occluded-04",
+    "text": "... I can't see past what's in the way."
+  },
+  {
+    "id": "occluded-05",
+    "text": "That silence feels deliberate..."
+  },
+  {
+    "id": "occluded-06",
+    "text": "Something is hidden from view..."
+  },
+  {
+    "id": "occluded-07",
+    "text": "... Don't mistake cover for safety."
+  },
+  {
+    "id": "occluded-08",
+    "text": "I can't tell what's behind the obstruction..."
+  },
+  {
+    "id": "peripheral-01",
+    "text": "Something keeps catching the edge of my eye..."
+  },
+  {
+    "id": "peripheral-02",
+    "text": "I almost saw it move... beside my focus."
+  },
+  {
+    "id": "peripheral-03",
+    "text": "Look again. Slowly..."
+  },
+  {
+    "id": "peripheral-04",
+    "text": "There's a shape just outside my focus..."
+  },
+  {
+    "id": "peripheral-05",
+    "text": "... I can't quite focus on it."
+  },
+  {
+    "id": "peripheral-06",
+    "text": "It's there when I stop looking directly..."
+  },
+  {
+    "id": "peripheral-07",
+    "text": "I keep noticing it without seeing it clearly..."
+  },
+  {
+    "id": "outside-view-01",
+    "text": "... I don't like what I can't see."
+  },
+  {
+    "id": "outside-view-02",
+    "text": "Something's beyond where I'm looking..."
+  },
+  {
+    "id": "outside-view-03",
+    "text": "Check the surroundings... carefully."
+  },
+  {
+    "id": "outside-view-04",
+    "text": "... The feeling is coming from outside my focus."
+  },
+  {
+    "id": "outside-view-05",
+    "text": "I can't watch everything at once..."
+  },
+  {
+    "id": "outside-view-06",
+    "text": "Something is near, just not where I'm looking..."
+  },
+  {
+    "id": "outside-view-07",
+    "text": "... Don't stare only at the path ahead."
+  },
+  {
+    "id": "in-view-01",
+    "text": "There... that's the shape."
+  },
+  {
+    "id": "in-view-02",
+    "text": "I can see it now. Finally..."
+  },
+  {
+    "id": "in-view-03",
+    "text": "That's what the feeling was about..."
+  },
+  {
+    "id": "in-view-04",
+    "text": "I can see enough. Keep your distance..."
+  },
+  {
+    "id": "in-view-05",
+    "text": "It's no longer just a shape in the dark..."
+  },
+  {
+    "id": "in-view-06",
+    "text": "... Now I understand why I felt uneasy."
+  },
+  {
+    "id": "in-view-07",
+    "text": "Don't stare too long. Stay aware..."
+  },
+  {
+    "id": "large-01",
+    "text": "That's bigger than it should be..."
+  },
+  {
+    "id": "large-02",
+    "text": "... Give that shape some room."
+  },
+  {
+    "id": "large-03",
+    "text": "Something that size shouldn't be this quiet..."
+  },
+  {
+    "id": "large-04",
+    "text": "That outline has too much weight..."
+  },
+  {
+    "id": "large-05",
+    "text": "... I don't want to test how strong it is."
+  },
+  {
+    "id": "large-06",
+    "text": "Something unusually large is nearby..."
+  },
+  {
+    "id": "urgent-target-01",
+    "text": "It sees me... it sees me."
+  },
+  {
+    "id": "urgent-target-02",
+    "text": "... It knows I'm here. Move."
+  },
+  {
+    "id": "urgent-target-03",
+    "text": "That thing has turned its attention on me..."
+  },
+  {
+    "id": "urgent-approach-01",
+    "text": "It's coming closer... now."
+  },
+  {
+    "id": "urgent-approach-02",
+    "text": "... That thing is closing the gap."
+  },
+  {
+    "id": "urgent-approach-03",
+    "text": "The rain isn't hiding its approach..."
+  },
+  {
+    "id": "urgent-approach-04",
+    "text": "I can't see it clearly. It's still getting closer..."
+  },
+  {
+    "id": "urgent-approach-05",
+    "text": "That movement is coming toward me..."
+  },
+  {
+    "id": "urgent-rushing-01",
+    "text": "... It's moving too fast!"
+  },
+  {
+    "id": "urgent-rushing-02",
+    "text": "Move. It's closing in fast..."
+  },
+  {
+    "id": "rare-absurd-01",
+    "text": "Nah... no chance."
+  },
+  {
+    "id": "rare-absurd-02",
+    "text": "Nope. I'm not dealing with that..."
+  },
+  {
+    "id": "rare-absurd-03",
+    "text": "You know what? I'll stay over here..."
+  },
+  {
+    "id": "rare-absurd-04",
+    "text": "... That's above my pay grade."
+  },
+  {
+    "id": "rare-absurd-05",
+    "text": "I'm going to pretend I didn't see that..."
+  },
+  {
+    "id": "rare-boss-01",
+    "text": "Nope... I'm not built for that."
+  },
+  {
+    "id": "rare-boss-02",
+    "text": "... That's a problem for a much larger me."
+  },
+  {
+    "id": "rare-boss-03",
+    "text": "I'm going to leave that... right there."
+  },
+  {
+    "id": "rare-boss-04",
+    "text": "Absolutely not. Not today..."
+  },
+  {
+    "id": "combo-rain-forest-01",
+    "text": "The rain's eating the shapes between the trees..."
+  },
+  {
+    "id": "combo-rain-open-01",
+    "text": "Rain on open ground... nowhere to hide."
+  },
+  {
+    "id": "combo-dark-swamp-01",
+    "text": "The dark makes this water feel deeper..."
+  },
+  {
+    "id": "combo-night-snow-01",
+    "text": "Snow in the night... I still can't make out that shape."
+  },
+  {
+    "id": "combo-day-forest-01",
+    "text": "Even in daylight, the trees keep too much hidden..."
+  },
+  {
+    "id": "combo-storm-behind-01",
+    "text": "Something at my back... the storm hides its outline."
+  },
+  {
+    "id": "combo-large-open-01",
+    "text": "Too little cover for something that large..."
+  },
+  {
+    "id": "combo-massive-rain-01",
+    "text": "Rain falling around something enormous..."
+  },
+  {
+    "id": "combo-pair-dark-01",
+    "text": "More than one shape... somewhere in the dark."
+  },
+  {
+    "id": "combo-pair-forest-01",
+    "text": "The trees are hiding more than one presence..."
+  },
+  {
+    "id": "combo-swarm-open-01",
+    "text": "Too many shapes against that open space..."
+  },
+  {
+    "id": "combo-vulnerable-dark-01",
+    "text": "I can't see clearly... and I can't afford to guess."
+  },
+  {
+    "id": "combo-occluded-hunting-01",
+    "text": "It knows where I am. I still can't see it..."
+  },
+  {
+    "id": "combo-peripheral-rain-01",
+    "text": "Something keeps slipping to the edge of my sight through the rain..."
+  },
+  {
+    "id": "combo-titanic-forest-01",
+    "text": "Something enormous is making the forest feel smaller..."
+  },
+  {
+    "id": "tall-01",
+    "text": "That thing just keeps going up..."
+  },
+  {
+    "id": "tall-02",
+    "text": "I have to look up to take it in..."
+  },
+  {
+    "id": "tall-03",
+    "text": "Too tall. Too narrow. Something's off..."
+  },
+  {
+    "id": "tall-04",
+    "text": "I can't see where that outline ends..."
+  },
+  {
+    "id": "tall-05",
+    "text": "I didn't realise how high it was until now..."
+  },
+  {
+    "id": "urgent-fallback-01",
+    "text": "Wait... pay attention."
+  },
+  {
+    "id": "escalation-fallback-01",
+    "text": "No... something just changed."
+  }
+]

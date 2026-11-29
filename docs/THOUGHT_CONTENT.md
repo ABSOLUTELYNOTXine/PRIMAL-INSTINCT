@@ -1,24 +1,28 @@
 # Thought content
 
-The bundled database contains **484 unique English thoughts**. Entries have ID, text, kind, required/preferred/forbidden tags, weight and revision.
+The active bank is intentionally compact. It replaces the previous 484 descriptive lines with a curated set of short, ambiguous impulses.
 
-## Context families
-- structure: single, pair, swarm, crowded, surrounded;
-- distance and scale: far, medium, close, critical, large, massive, colossal, titanic, absurd_scale, tall;
-- behavior: hunting, stalking, approaching, rushing;
-- position and view: above, below, behind, in_view, peripheral, outside_view, occluded;
-- clarity: dark, dim, silhouette, clear_view, blind, uncertain;
-- environment: day, night, rain, storm, thunder, forest, open, snowy, swamp, desert;
-- player state: vulnerable, sprinting, sneaking;
-- rare cases: rare_boss and rare_reaction.
+## Voice rules
+- Thoughts are involuntary reactions, not omniscient observations.
+- Prefer fragments, pauses and unfinished lines over complete explanations.
+- Leading or trailing `...` is a core rhythm. It should suggest hesitation, interruption, or something the player cannot fully articulate.
+- Keep ordinary lines uncertain and non-informational.
+- No line may identify a creature, direction, distance, count, size, position or measured behavior.
+- Normal awareness creates unease rather than issuing commands.
+- Strong commands such as `MOVE.` are reserved for the internal acute state.
+- Rare humor belongs only to rare-reaction events.
 
-`requires` must all match; `prefers` improves ranking; `forbids` rejects incompatible scenes. Recent IDs are protected from immediate repetition. Urgent and escalation kinds each have a low-priority generic fallback, and event selection never substitutes an opening thought for another kind.
+## Selection
+Entries use `id`, `text`, `kind`, `requires`, `prefers`, `forbids`, `weight` and `revision`.
+- `opening`: low-intensity unease.
+- `urgent`: a sudden instinctive interruption.
+- `escalation`: sustained stronger pressure.
+- `rare_reaction`: sparse special reaction.
+- The `acute` tag is internal only. It is set for a nearby threat that has acquired the player or is rushing. It is never printed to the HUD.
 
-Do not add fog, sound-detection or exact positional claims until code can support them. Do not phrase a creature as moving, approaching, following or keeping pace unless the corresponding context is measured.
+## Config migration
+The old v3 bundled bank is kept only as a migration reference. Unchanged old defaults are removed when the new bank loads. If a player edited an old line, the wording is preserved in config with kind `archived_custom`; it is not automatically displayed because the old line may violate the new voice rules.
 
+New defaults continue to merge by ID. Do not overwrite user customizations to entries in the active bank.
 
-`/p force` is the local client preview command; `/p force text <message>` previews arbitrary wording without changing encounter state.
-
-
-## Punctuation and delivery
-Ellipses are a core part of the voice: most lines should hesitate at the beginning or trail off at the end. Use them to leave a thought unfinished, not to add random decoration. Preserve deliberate pauses already written inside a line. Escalation presentation is a continuous, subtle sway; the text should feel unsettled without becoming difficult to read.
+`/p force` previews a random active opening thought. `/p force urgent`, `/p force escalation`, `/p force rare`, `/p force boss`, `/p force absurd` and `/p force all` preview active categories. `/p force text <message>` previews arbitrary HUD wording without changing encounter state.
