@@ -51,4 +51,4 @@ Rare reactions are sparse and slightly irreverent. A hostile AABB >20 in any dim
 ## HUD and performance
 Text hold is 88 ticks (4.4 seconds). HUD, gaze and movement tracking are client-side. World scans remain periodic; live refresh and urgency checks operate only on the already tracked candidate list. JSON is parsed on load.
 
-Normal thoughts appear as complete fragments, with no vibration. Urgent thoughts receive one brief damped whole-line tremor; escalation receives a heavier double-pulse. Tremor phase is interpolated with partial-tick time for smooth motion between game ticks and respects the critical-thought-vibration config toggle. The current pass has no audio sensing or audio output.
+Thoughts use leading or trailing ellipses as intentional hesitation, not as a report of exact events. Normal thoughts remain still. Urgent thoughts receive one brief damped whole-line tremor. Escalation text instead has a continuous, low-amplitude horizontal and vertical sway for its full visible lifetime; it is smooth rather than jittering and respects the critical-thought-vibration config toggle. The current pass has no audio sensing or audio output.

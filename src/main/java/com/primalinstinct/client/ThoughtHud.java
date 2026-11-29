@@ -99,11 +99,22 @@ public final class ThoughtHud {
         }
 
         double animationTime = elapsed + Mth.clamp(mc.getFrameTime(), 0.0F, 1.0F);
-        double shakeX = tremor(animationTime, 17);
-        double shakeY = tremor(animationTime, 41) * 0.36D;
+        double motionX = 0.0D;
+        double motionY = 0.0D;
+
+        if (presentation == Presentation.ESCALATION && InstinctConfig.THOUGHT_VIBRATION.get()) {
+            // A slow, continuous sway keeps escalation uneasy without shaking the text.
+            double phase = animationTime * 0.075D;
+            motionX = Math.sin(phase) * 2.0D;
+            motionY = Math.sin(phase * 0.68D) * 0.9D;
+        } else if (presentation == Presentation.URGENT) {
+            motionX = tremor(animationTime, 17);
+            motionY = tremor(animationTime, 41) * 0.36D;
+        }
+
         int textWidth = mc.font.width(text);
-        double x = (screenWidth - textWidth) / 2.0D + shakeX;
-        int y = (int) Math.round(screenHeight * 0.70D + yOffset + shakeY);
+        double x = (screenWidth - textWidth) / 2.0D + motionX;
+        int y = (int) Math.round(screenHeight * 0.70D + yOffset + motionY);
         int textColor = presentation == Presentation.NORMAL ? 0xEAE8E2 : 0xFFF0DD;
         int color = (Mth.clamp((int) (alpha * 235.0D), 0, 235) << 24) | textColor;
 
@@ -113,27 +124,16 @@ public final class ThoughtHud {
     }
 
     private static double tremor(double elapsed, int salt) {
-        if (presentation == Presentation.NORMAL
+        if (presentation != Presentation.URGENT
                 || !InstinctConfig.THOUGHT_VIBRATION.get()
                 || elapsed < 0.0D
                 || elapsed > 13.0D) {
             return 0.0D;
         }
 
-        // A damped impulse, sampled with partial-tick time so motion stays smooth at any FPS.
+        // A short, damped urgent impulse, interpolated smoothly between rendered frames.
         double phase = elapsed * 5.2D + salt * 0.47D;
-        double pulse = Math.sin(phase) * Math.exp(-elapsed / 3.0D);
-        double amplitude = presentation == Presentation.ESCALATION ? 2.6D : 1.9D;
-
-        if (presentation == Presentation.ESCALATION) {
-            double secondTime = elapsed - 4.0D;
-            if (secondTime >= 0.0D) {
-                double secondPhase = secondTime * 5.2D + salt * 0.47D;
-                pulse += 0.78D * Math.sin(secondPhase) * Math.exp(-secondTime / 2.8D);
-            }
-        }
-
-        return pulse * amplitude;
+        return Math.sin(phase) * Math.exp(-elapsed / 3.0D) * 1.9D;
     }
 
     private static void renderRare(GuiGraphics graphics, int screenWidth, int screenHeight, int elapsed) {

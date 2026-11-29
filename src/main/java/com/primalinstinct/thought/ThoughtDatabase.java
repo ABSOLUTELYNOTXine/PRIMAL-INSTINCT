@@ -590,7 +590,8 @@ public final class ThoughtDatabase{
                 String previousVoice=VOICE_V2_DEFAULTS.get(t.id);
                 boolean unchangedDefault=(old!=null&&old.equals(t.text))
                         ||(previousBundled!=null&&previousBundled.equals(t.text))
-                        ||(previousVoice!=null&&previousVoice.equals(t.text));
+                        ||(previousVoice!=null&&previousVoice.equals(t.text))
+                        ||(bundled!=null&&sameExceptEllipsisEdges(t.text,bundled.text));
                 if(bundled!=null&&t.revision<bundled.revision&&unchangedDefault){
                     t.text=bundled.text;t.kind=bundled.kind;t.requires=List.copyOf(bundled.requires);
                     t.prefers=List.copyOf(bundled.prefers);t.forbids=List.copyOf(bundled.forbids);
@@ -620,5 +621,16 @@ public final class ThoughtDatabase{
         return Arrays.stream(data).filter(ThoughtDatabase::hasId).filter(t->t.text!=null&&!t.text.isBlank()).toList();
     }
     private static boolean hasId(ThoughtDefinition t){return t!=null&&t.id!=null&&!t.id.isBlank();}
+    private static boolean sameExceptEllipsisEdges(String current,String bundled){
+        return normalizeEllipsisEdges(current).equals(normalizeEllipsisEdges(bundled));
+    }
+    private static String normalizeEllipsisEdges(String text){
+        if(text==null)return "";
+        return text.trim()
+                .replaceFirst("^(?:(?:\\.{3})|…)+\\s*","")
+                .replaceFirst("\\s*(?:(?:\\.{3})|…)+$","")
+                .replaceFirst("[.!?]+$","")
+                .trim();
+    }
     private static void write(Path path,List<ThoughtDefinition> data)throws IOException{Files.writeString(path,GSON.toJson(data),StandardCharsets.UTF_8);}
 }

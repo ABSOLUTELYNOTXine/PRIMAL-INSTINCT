@@ -43,3 +43,11 @@ Alex's Caves registers its hitbox at 6×8.5; it is not >20. The named exception 
 - Removed wording that implied sound detection; weather context is described visually only.
 - Removed unmeasured movement claims from static swarm, open-ground and biome contexts.
 - Cleaned the last repeated lines. The 484 bundled entries now have 484 distinct texts.
+
+
+## Instinct presentation adjustment
+- Added leading or trailing ellipses to bundled thought lines that previously had none, making hesitation and incomplete perception part of the text rhythm. Existing authored ellipses were preserved.
+- Updated the config migration to apply this punctuation-only style change to unchanged bundled defaults while preserving customized wording.
+- Urgent text retains its short damped tremor. Escalation now uses a continuous, slow, low-amplitude horizontal/vertical sway for the full visible duration rather than a brief double-pulse.
+- The sway is visual only and uses the existing critical-thought-vibration setting. Audio remains outside the implementation.
+- CI and in-game verification for this pass are pending.

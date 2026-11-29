@@ -26,6 +26,8 @@
 - [x] Add `/p force` client preview command with category and custom-text modes.
 - [x] Rebalance AABB size to horizontal footprint plus capped vertical contribution; add the `tall` context.
 - [x] Smooth partial-tick HUD tremor and connect its config toggle.
+- [x] Give bundled thought lines deliberate leading or trailing ellipses while preserving player-edited wording.
+- [x] Replace escalation's brief double-pulse with continuous, low-amplitude HUD sway for the full display.
 - [x] Keep urgent/escalation fallbacks in their own event kinds.
 - [ ] Build this updated branch.
 - [ ] Test live client behavior, especially Luxtructosaurus and movement.

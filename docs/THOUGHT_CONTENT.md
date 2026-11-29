@@ -18,3 +18,7 @@ Do not add fog, sound-detection or exact positional claims until code can suppor
 
 
 `/p force` is the local client preview command; `/p force text <message>` previews arbitrary wording without changing encounter state.
+
+
+## Punctuation and delivery
+Ellipses are a core part of the voice: most lines should hesitate at the beginning or trail off at the end. Use them to leave a thought unfinished, not to add random decoration. Preserve deliberate pauses already written inside a line. Escalation presentation is a continuous, subtle sway; the text should feel unsettled without becoming difficult to read.

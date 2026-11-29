@@ -27,6 +27,7 @@
 - Encounter memory survives 10 seconds without candidates. Per-entity urgent state rearms after 3 seconds inactive; an independent 1-second global urgent throttle prevents bursts.
 - `/p force` is a client-only preview command. Categories include `normal`, `urgent`, `rare`, `boss`, `absurd` and size contexts; `/p force text <message>` previews custom wording without changing encounter state.
 - Thought JSON is editable. New IDs merge; default migrations update only unchanged old lines and preserve user edits.
+- Ellipses are deliberate hesitation, not decoration: most bundled thoughts begin or end with `...` so the line feels incomplete or internally interrupted. Escalation text uses a continuous, low-amplitude sway while visible; urgent text keeps its brief damped tremor.
 
 ## Architecture
 Keep scanning/classification, movement tracking, encounter state, awareness, context/selection/data and HUD separate. Client-only presentation must not leak into dedicated-server code. Never force-load chunks.

@@ -16,7 +16,7 @@
   },
   {
     "id": "single-02",
-    "text": "Something's off.",
+    "text": "Something's off...",
     "kind": "opening",
     "requires": [
       "single"
@@ -27,7 +27,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-03",
@@ -46,7 +46,7 @@
   },
   {
     "id": "single-04",
-    "text": "The quiet feels wrong.",
+    "text": "... The quiet feels wrong.",
     "kind": "opening",
     "requires": [
       "single"
@@ -57,7 +57,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-05",
@@ -76,7 +76,7 @@
   },
   {
     "id": "single-06",
-    "text": "Keep your eyes open.",
+    "text": "Keep your eyes open...",
     "kind": "opening",
     "requires": [
       "single"
@@ -87,7 +87,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-07",
@@ -106,7 +106,7 @@
   },
   {
     "id": "single-08",
-    "text": "Don't ignore that feeling.",
+    "text": "Don't ignore that feeling...",
     "kind": "opening",
     "requires": [
       "single"
@@ -117,7 +117,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-09",
@@ -136,7 +136,7 @@
   },
   {
     "id": "single-10",
-    "text": "I should slow down.",
+    "text": "... I should slow down.",
     "kind": "opening",
     "requires": [
       "single"
@@ -147,11 +147,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-11",
-    "text": "Why does this place feel occupied?",
+    "text": "... Why does this place feel occupied?",
     "kind": "opening",
     "requires": [
       "single"
@@ -162,11 +162,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-12",
-    "text": "I don't like this.",
+    "text": "I don't like this...",
     "kind": "opening",
     "requires": [
       "single"
@@ -177,7 +177,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-13",
@@ -196,7 +196,7 @@
   },
   {
     "id": "single-14",
-    "text": "That wasn't nothing.",
+    "text": "That wasn't nothing...",
     "kind": "opening",
     "requires": [
       "single"
@@ -207,11 +207,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-15",
-    "text": "I felt it before I saw it.",
+    "text": "I felt it before I saw it...",
     "kind": "opening",
     "requires": [
       "single"
@@ -222,7 +222,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-16",
@@ -256,7 +256,7 @@
   },
   {
     "id": "single-18",
-    "text": "Something's at the edge of my thoughts.",
+    "text": "Something's at the edge of my thoughts...",
     "kind": "opening",
     "requires": [
       "single"
@@ -267,11 +267,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-19",
-    "text": "No. Something's wrong.",
+    "text": "... No. Something's wrong.",
     "kind": "opening",
     "requires": [
       "single"
@@ -282,11 +282,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "single-20",
-    "text": "I need to pay attention.",
+    "text": "I need to pay attention...",
     "kind": "opening",
     "requires": [
       "single"
@@ -297,7 +297,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-01",
@@ -339,7 +339,7 @@
   },
   {
     "id": "far-03",
-    "text": "I caught a shape in the distance.",
+    "text": "I caught a shape in the distance...",
     "kind": "opening",
     "requires": [
       "far"
@@ -354,11 +354,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-04",
-    "text": "I can't place it from here.",
+    "text": "I can't place it from here...",
     "kind": "opening",
     "requires": [
       "far"
@@ -373,11 +373,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-05",
-    "text": "Something's out there beyond the quiet.",
+    "text": "... Something's out there beyond the quiet.",
     "kind": "opening",
     "requires": [
       "far"
@@ -392,11 +392,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-06",
-    "text": "Don't lose track of that far-off shape.",
+    "text": "Don't lose track of that far-off shape...",
     "kind": "opening",
     "requires": [
       "far"
@@ -411,7 +411,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-07",
@@ -434,7 +434,7 @@
   },
   {
     "id": "far-08",
-    "text": "Too distant to understand. Not distant enough to forget.",
+    "text": "... Too distant to understand. Not distant enough to forget.",
     "kind": "opening",
     "requires": [
       "far"
@@ -449,11 +449,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-09",
-    "text": "I can't tell what it is from here.",
+    "text": "I can't tell what it is from here...",
     "kind": "opening",
     "requires": [
       "far"
@@ -468,7 +468,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "far-10",
@@ -507,7 +507,7 @@
   },
   {
     "id": "medium-02",
-    "text": "Something's within reach of my attention.",
+    "text": "Something's within reach of my attention...",
     "kind": "opening",
     "requires": [
       "medium"
@@ -519,11 +519,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "medium-03",
-    "text": "Keep that feeling in mind.",
+    "text": "Keep that feeling in mind...",
     "kind": "opening",
     "requires": [
       "medium"
@@ -535,11 +535,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "medium-04",
-    "text": "That unease isn't going away.",
+    "text": "... That unease isn't going away.",
     "kind": "opening",
     "requires": [
       "medium"
@@ -551,11 +551,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "medium-05",
-    "text": "Too far to see clearly. Too near to ignore.",
+    "text": "Too far to see clearly. Too near to ignore...",
     "kind": "opening",
     "requires": [
       "medium"
@@ -567,7 +567,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "medium-06",
@@ -587,7 +587,7 @@
   },
   {
     "id": "medium-07",
-    "text": "I should keep this in mind.",
+    "text": "... I should keep this in mind.",
     "kind": "opening",
     "requires": [
       "medium"
@@ -599,11 +599,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "medium-08",
-    "text": "Something is just outside my comfort.",
+    "text": "Something is just outside my comfort...",
     "kind": "opening",
     "requires": [
       "medium"
@@ -615,7 +615,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-01",
@@ -635,7 +635,7 @@
   },
   {
     "id": "close-02",
-    "text": "I need room. Now.",
+    "text": "... I need room. Now.",
     "kind": "opening",
     "requires": [
       "close"
@@ -647,11 +647,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-03",
-    "text": "That presence is crowding my space.",
+    "text": "That presence is crowding my space...",
     "kind": "opening",
     "requires": [
       "close"
@@ -663,11 +663,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-04",
-    "text": "Don't let it get any closer.",
+    "text": "Don't let it get any closer...",
     "kind": "opening",
     "requires": [
       "close"
@@ -679,11 +679,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-05",
-    "text": "I can feel how near it is.",
+    "text": "... I can feel how near it is.",
     "kind": "opening",
     "requires": [
       "close"
@@ -695,7 +695,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-06",
@@ -715,7 +715,7 @@
   },
   {
     "id": "close-07",
-    "text": "Back up. Slowly.",
+    "text": "Back up. Slowly...",
     "kind": "opening",
     "requires": [
       "close"
@@ -727,11 +727,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-08",
-    "text": "That's much too close.",
+    "text": "... That's much too close.",
     "kind": "opening",
     "requires": [
       "close"
@@ -743,11 +743,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-09",
-    "text": "I should not stay here.",
+    "text": "I should not stay here...",
     "kind": "opening",
     "requires": [
       "close"
@@ -759,11 +759,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "close-10",
-    "text": "I need some distance. Now.",
+    "text": "I need some distance. Now...",
     "kind": "opening",
     "requires": [
       "close"
@@ -775,7 +775,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-01",
@@ -797,7 +797,7 @@
   },
   {
     "id": "critical-02",
-    "text": "Move. Now.",
+    "text": "Move. Now...",
     "kind": "opening",
     "requires": [
       "critical"
@@ -811,11 +811,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-03",
-    "text": "Too close. Too close.",
+    "text": "Too close. Too close...",
     "kind": "opening",
     "requires": [
       "critical"
@@ -829,11 +829,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-04",
-    "text": "No time to think.",
+    "text": "... No time to think.",
     "kind": "opening",
     "requires": [
       "critical"
@@ -847,11 +847,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-05",
-    "text": "Get out of reach!",
+    "text": "... Get out of reach!",
     "kind": "opening",
     "requires": [
       "critical"
@@ -865,11 +865,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-06",
-    "text": "Now. Move!",
+    "text": "... Now. Move!",
     "kind": "opening",
     "requires": [
       "critical"
@@ -883,11 +883,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-07",
-    "text": "I need space. Immediately.",
+    "text": "... I need space. Immediately.",
     "kind": "opening",
     "requires": [
       "critical"
@@ -901,7 +901,7 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "critical-08",
@@ -941,7 +941,7 @@
   },
   {
     "id": "dark-02",
-    "text": "I can't see it. I know it's there.",
+    "text": "... I can't see it. I know it's there.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -955,7 +955,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-03",
@@ -977,7 +977,7 @@
   },
   {
     "id": "dark-04",
-    "text": "The dark swallowed the shape.",
+    "text": "The dark swallowed the shape...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -991,11 +991,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-05",
-    "text": "I can't tell what I'm looking at.",
+    "text": "... I can't tell what I'm looking at.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1009,11 +1009,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-06",
-    "text": "Don't trust that empty patch.",
+    "text": "Don't trust that empty patch...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1027,11 +1027,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-07",
-    "text": "That shadow doesn't feel empty.",
+    "text": "That shadow doesn't feel empty...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1045,11 +1045,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-08",
-    "text": "Something's just beyond the light.",
+    "text": "... Something's just beyond the light.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1063,7 +1063,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-09",
@@ -1085,7 +1085,7 @@
   },
   {
     "id": "dark-10",
-    "text": "No outline. No details. Just that feeling.",
+    "text": "No outline. No details. Just that feeling...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1099,11 +1099,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-11",
-    "text": "The dark is hiding too much.",
+    "text": "... The dark is hiding too much.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1117,11 +1117,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-12",
-    "text": "I don't want to look away.",
+    "text": "I don't want to look away...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1135,7 +1135,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-13",
@@ -1157,7 +1157,7 @@
   },
   {
     "id": "dark-14",
-    "text": "Don't mistake darkness for emptiness.",
+    "text": "... Don't mistake darkness for emptiness.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1171,11 +1171,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-15",
-    "text": "I can't shake that shape from my mind.",
+    "text": "I can't shake that shape from my mind...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1189,11 +1189,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-16",
-    "text": "That patch of dark feels occupied.",
+    "text": "That patch of dark feels occupied...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1207,11 +1207,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-17",
-    "text": "I don't like what I can't make out.",
+    "text": "... I don't like what I can't make out.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1225,7 +1225,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-18",
@@ -1247,7 +1247,7 @@
   },
   {
     "id": "dark-19",
-    "text": "Keep watching the edge of the light.",
+    "text": "Keep watching the edge of the light...",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1261,11 +1261,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dark-20",
-    "text": "Something is there. I just can't place it.",
+    "text": "... Something is there. I just can't place it.",
     "kind": "opening",
     "requires": [
       "dark"
@@ -1279,7 +1279,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-01",
@@ -1300,7 +1300,7 @@
   },
   {
     "id": "dim-02",
-    "text": "I can't get a proper look.",
+    "text": "I can't get a proper look...",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1313,11 +1313,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-03",
-    "text": "That outline keeps slipping away.",
+    "text": "... That outline keeps slipping away.",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1330,11 +1330,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-04",
-    "text": "Something is blending into the gloom.",
+    "text": "Something is blending into the gloom...",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1347,7 +1347,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-05",
@@ -1368,7 +1368,7 @@
   },
   {
     "id": "dim-06",
-    "text": "Don't mistake a silhouette for safety.",
+    "text": "... Don't mistake a silhouette for safety.",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1381,11 +1381,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-07",
-    "text": "I can see enough to feel uneasy.",
+    "text": "I can see enough to feel uneasy...",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1398,11 +1398,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-08",
-    "text": "Still too dim to tell what it is.",
+    "text": "Still too dim to tell what it is...",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1415,11 +1415,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-09",
-    "text": "That shape doesn't belong there.",
+    "text": "... That shape doesn't belong there.",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1432,11 +1432,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "dim-10",
-    "text": "I need a better look. Carefully.",
+    "text": "I need a better look. Carefully...",
     "kind": "opening",
     "requires": [
       "dim"
@@ -1449,7 +1449,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-01",
@@ -1470,7 +1470,7 @@
   },
   {
     "id": "night-02",
-    "text": "Something is awake out there.",
+    "text": "... Something is awake out there.",
     "kind": "opening",
     "requires": [
       "night"
@@ -1483,11 +1483,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-03",
-    "text": "The dark hasn't gone quiet.",
+    "text": "The dark hasn't gone quiet...",
     "kind": "opening",
     "requires": [
       "night"
@@ -1500,11 +1500,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-04",
-    "text": "Keep your eyes open tonight.",
+    "text": "Keep your eyes open tonight...",
     "kind": "opening",
     "requires": [
       "night"
@@ -1517,11 +1517,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-05",
-    "text": "This doesn't feel like an empty night.",
+    "text": "... This doesn't feel like an empty night.",
     "kind": "opening",
     "requires": [
       "night"
@@ -1534,11 +1534,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-06",
-    "text": "I should not wander blindly.",
+    "text": "I should not wander blindly...",
     "kind": "opening",
     "requires": [
       "night"
@@ -1551,11 +1551,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-07",
-    "text": "The night is hiding too much.",
+    "text": "The night is hiding too much...",
     "kind": "opening",
     "requires": [
       "night"
@@ -1568,11 +1568,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "night-08",
-    "text": "Something out there has my attention.",
+    "text": "... Something out there has my attention.",
     "kind": "opening",
     "requires": [
       "night"
@@ -1585,7 +1585,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "forest-01",
@@ -1605,7 +1605,7 @@
   },
   {
     "id": "forest-02",
-    "text": "The trees are hiding more than wind.",
+    "text": "The trees are hiding more than wind...",
     "kind": "opening",
     "requires": [
       "forest"
@@ -1617,11 +1617,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "forest-03",
-    "text": "Something is between the trunks.",
+    "text": "... Something is between the trunks.",
     "kind": "opening",
     "requires": [
       "forest"
@@ -1633,7 +1633,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "forest-04",
@@ -1653,7 +1653,7 @@
   },
   {
     "id": "forest-05",
-    "text": "I don't like how still this feels.",
+    "text": "I don't like how still this feels...",
     "kind": "opening",
     "requires": [
       "forest"
@@ -1665,11 +1665,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "forest-06",
-    "text": "Something is tucked away out there.",
+    "text": "... Something is tucked away out there.",
     "kind": "opening",
     "requires": [
       "forest"
@@ -1681,11 +1681,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "forest-07",
-    "text": "The forest feels occupied.",
+    "text": "The forest feels occupied...",
     "kind": "opening",
     "requires": [
       "forest"
@@ -1697,11 +1697,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "forest-08",
-    "text": "I should watch the gaps between the trees.",
+    "text": "I should watch the gaps between the trees...",
     "kind": "opening",
     "requires": [
       "forest"
@@ -1713,7 +1713,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rain-01",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "rain-02",
-    "text": "Something is out there beneath the downpour.",
+    "text": "Something is out there beneath the downpour...",
     "kind": "opening",
     "requires": [
       "rain"
@@ -1737,11 +1737,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rain-03",
-    "text": "I keep losing that shape in the rain.",
+    "text": "I keep losing that shape in the rain...",
     "kind": "opening",
     "requires": [
       "rain"
@@ -1749,11 +1749,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rain-04",
-    "text": "The rain makes this place feel blind.",
+    "text": "... The rain makes this place feel blind.",
     "kind": "opening",
     "requires": [
       "rain"
@@ -1761,11 +1761,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rain-05",
-    "text": "This weather is hiding too much.",
+    "text": "This weather is hiding too much...",
     "kind": "opening",
     "requires": [
       "rain"
@@ -1773,7 +1773,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "storm-01",
@@ -1792,7 +1792,7 @@
   },
   {
     "id": "storm-02",
-    "text": "The storm is covering too much.",
+    "text": "... The storm is covering too much.",
     "kind": "opening",
     "requires": [
       "storm"
@@ -1803,11 +1803,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "storm-03",
-    "text": "I need to keep my attention up.",
+    "text": "I need to keep my attention up...",
     "kind": "opening",
     "requires": [
       "storm"
@@ -1818,11 +1818,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "storm-04",
-    "text": "The flashes keep breaking up the view.",
+    "text": "The flashes keep breaking up the view...",
     "kind": "opening",
     "requires": [
       "storm"
@@ -1837,7 +1837,7 @@
   },
   {
     "id": "storm-05",
-    "text": "I don't like what the storm is hiding.",
+    "text": "... I don't like what the storm is hiding.",
     "kind": "opening",
     "requires": [
       "storm"
@@ -1848,7 +1848,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-01",
@@ -1871,7 +1871,7 @@
   },
   {
     "id": "swarm-02",
-    "text": "Too many shapes at once.",
+    "text": "Too many shapes at once...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1890,7 +1890,7 @@
   },
   {
     "id": "swarm-03",
-    "text": "I can't keep all of them in view.",
+    "text": "... I can't keep all of them in view.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1905,11 +1905,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-04",
-    "text": "One direction isn't enough.",
+    "text": "One direction isn't enough...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1924,11 +1924,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-05",
-    "text": "There are more than I can track.",
+    "text": "There are more than I can track...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1943,11 +1943,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-06",
-    "text": "This is getting crowded.",
+    "text": "... This is getting crowded.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1962,11 +1962,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-07",
-    "text": "I need space from all of them.",
+    "text": "I need space from all of them...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -1981,7 +1981,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-08",
@@ -2004,7 +2004,7 @@
   },
   {
     "id": "swarm-09",
-    "text": "I can't follow every shape.",
+    "text": "... I can't follow every shape.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2019,11 +2019,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-10",
-    "text": "There are shapes everywhere I look.",
+    "text": "There are shapes everywhere I look...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2042,7 +2042,7 @@
   },
   {
     "id": "swarm-11",
-    "text": "I keep losing one shape behind another.",
+    "text": "I keep losing one shape behind another...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2057,11 +2057,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-12",
-    "text": "This is too much to watch at once.",
+    "text": "... This is too much to watch at once.",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2076,11 +2076,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-13",
-    "text": "The group leaves too little room.",
+    "text": "The group leaves too little room...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2099,7 +2099,7 @@
   },
   {
     "id": "swarm-14",
-    "text": "I need to stop looking at just one.",
+    "text": "I need to stop looking at just one...",
     "kind": "opening",
     "requires": [
       "swarm"
@@ -2114,7 +2114,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "swarm-15",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "crowded-01",
-    "text": "Too many. I can't watch them all.",
+    "text": "Too many. I can't watch them all...",
     "kind": "opening",
     "requires": [
       "crowded"
@@ -2148,11 +2148,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "crowded-02",
-    "text": "There's no quiet side of this place.",
+    "text": "There's no quiet side of this place...",
     "kind": "opening",
     "requires": [
       "crowded"
@@ -2163,7 +2163,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "crowded-03",
@@ -2182,7 +2182,7 @@
   },
   {
     "id": "crowded-04",
-    "text": "I need a clear way out.",
+    "text": "I need a clear way out...",
     "kind": "opening",
     "requires": [
       "crowded"
@@ -2193,11 +2193,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "crowded-05",
-    "text": "This place is getting crowded with danger.",
+    "text": "This place is getting crowded with danger...",
     "kind": "opening",
     "requires": [
       "crowded"
@@ -2208,7 +2208,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-01",
@@ -2228,7 +2228,7 @@
   },
   {
     "id": "massive-02",
-    "text": "I need more distance from that.",
+    "text": "I need more distance from that...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2240,11 +2240,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-03",
-    "text": "That shape should not be this big.",
+    "text": "That shape should not be this big...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2256,11 +2256,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-04",
-    "text": "It's taking up too much of my view.",
+    "text": "... It's taking up too much of my view.",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2272,11 +2272,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-05",
-    "text": "I can't take all of it in at once.",
+    "text": "I can't take all of it in at once...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2288,11 +2288,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-06",
-    "text": "That's not something I want close.",
+    "text": "That's not something I want close...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2304,7 +2304,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-07",
@@ -2324,7 +2324,7 @@
   },
   {
     "id": "massive-08",
-    "text": "I need to look twice at that shape.",
+    "text": "I need to look twice at that shape...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2336,11 +2336,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-09",
-    "text": "I don't like how much space it takes up.",
+    "text": "I don't like how much space it takes up...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2352,11 +2352,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-10",
-    "text": "That presence feels enormous.",
+    "text": "... That presence feels enormous.",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2368,11 +2368,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-11",
-    "text": "I wasn't ready for something that size.",
+    "text": "I wasn't ready for something that size...",
     "kind": "opening",
     "requires": [
       "massive"
@@ -2384,7 +2384,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "massive-12",
@@ -2436,7 +2436,7 @@
   },
   {
     "id": "colossal-02",
-    "text": "I have to look twice to take it in.",
+    "text": "I have to look twice to take it in...",
     "kind": "opening",
     "requires": [
       "colossal"
@@ -2448,11 +2448,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "colossal-03",
-    "text": "There's too much of it.",
+    "text": "... There's too much of it.",
     "kind": "opening",
     "requires": [
       "colossal"
@@ -2464,11 +2464,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "colossal-04",
-    "text": "I need to get clear of that thing.",
+    "text": "I need to get clear of that thing...",
     "kind": "opening",
     "requires": [
       "colossal"
@@ -2480,11 +2480,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "colossal-05",
-    "text": "The world feels smaller beside it.",
+    "text": "The world feels smaller beside it...",
     "kind": "opening",
     "requires": [
       "colossal"
@@ -2496,7 +2496,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "titanic-01",
@@ -2516,7 +2516,7 @@
   },
   {
     "id": "titanic-02",
-    "text": "I don't want to know how large it is.",
+    "text": "I don't want to know how large it is...",
     "kind": "opening",
     "requires": [
       "titanic"
@@ -2528,11 +2528,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "titanic-03",
-    "text": "Something that big shouldn't be this close.",
+    "text": "Something that big shouldn't be this close...",
     "kind": "opening",
     "requires": [
       "titanic"
@@ -2544,7 +2544,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "titanic-04",
@@ -2580,7 +2580,7 @@
   },
   {
     "id": "hunting-02",
-    "text": "It knows where I am.",
+    "text": "It knows where I am...",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2592,11 +2592,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "hunting-03",
-    "text": "It noticed me. Don't freeze.",
+    "text": "... It noticed me. Don't freeze.",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2608,11 +2608,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "hunting-04",
-    "text": "It's not looking away.",
+    "text": "It's not looking away...",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2624,11 +2624,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "hunting-05",
-    "text": "I think it has chosen me.",
+    "text": "I think it has chosen me...",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2640,7 +2640,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "hunting-06",
@@ -2660,7 +2660,7 @@
   },
   {
     "id": "hunting-07",
-    "text": "I'm the thing it's watching.",
+    "text": "I'm the thing it's watching...",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2672,11 +2672,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "hunting-08",
-    "text": "It knows I'm here. Damn.",
+    "text": "It knows I'm here. Damn...",
     "kind": "opening",
     "requires": [
       "hunting"
@@ -2688,11 +2688,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rushing-01",
-    "text": "Move! It's closing fast.",
+    "text": "... Move! It's closing fast.",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2704,11 +2704,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rushing-02",
-    "text": "Now. Get out of the way.",
+    "text": "Now. Get out of the way...",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2720,7 +2720,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rushing-03",
@@ -2740,7 +2740,7 @@
   },
   {
     "id": "rushing-04",
-    "text": "No time. Move.",
+    "text": "... No time. Move.",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2752,11 +2752,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rushing-05",
-    "text": "It's coming too quickly.",
+    "text": "It's coming too quickly...",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2768,11 +2768,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rushing-06",
-    "text": "Move before it reaches me.",
+    "text": "Move before it reaches me...",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2784,11 +2784,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rushing-07",
-    "text": "That gap is disappearing fast.",
+    "text": "... That gap is disappearing fast.",
     "kind": "opening",
     "requires": [
       "rushing"
@@ -2800,7 +2800,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "above-01",
@@ -2819,7 +2819,7 @@
   },
   {
     "id": "above-02",
-    "text": "Something's higher than me.",
+    "text": "Something's higher than me...",
     "kind": "opening",
     "requires": [
       "above"
@@ -2830,11 +2830,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "above-03",
-    "text": "Don't forget to look up.",
+    "text": "... Don't forget to look up.",
     "kind": "opening",
     "requires": [
       "above"
@@ -2845,11 +2845,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "above-04",
-    "text": "I don't like that shape overhead.",
+    "text": "I don't like that shape overhead...",
     "kind": "opening",
     "requires": [
       "above"
@@ -2860,7 +2860,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "above-05",
@@ -2894,7 +2894,7 @@
   },
   {
     "id": "behind-02",
-    "text": "Something is at my back.",
+    "text": "Something is at my back...",
     "kind": "opening",
     "requires": [
       "behind"
@@ -2905,11 +2905,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "behind-03",
-    "text": "I need to check behind me.",
+    "text": "I need to check behind me...",
     "kind": "opening",
     "requires": [
       "behind"
@@ -2920,7 +2920,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "behind-04",
@@ -2939,7 +2939,7 @@
   },
   {
     "id": "behind-05",
-    "text": "I feel it at my back.",
+    "text": "I feel it at my back...",
     "kind": "opening",
     "requires": [
       "behind"
@@ -2950,11 +2950,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "behind-06",
-    "text": "Something is too close behind me.",
+    "text": "Something is too close behind me...",
     "kind": "opening",
     "requires": [
       "behind"
@@ -2965,7 +2965,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "vulnerable-01",
@@ -2985,7 +2985,7 @@
   },
   {
     "id": "vulnerable-02",
-    "text": "I can't afford another mistake.",
+    "text": "I can't afford another mistake...",
     "kind": "opening",
     "requires": [
       "vulnerable"
@@ -2997,11 +2997,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "vulnerable-03",
-    "text": "I need somewhere safe.",
+    "text": "I need somewhere safe...",
     "kind": "opening",
     "requires": [
       "vulnerable"
@@ -3013,11 +3013,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "vulnerable-04",
-    "text": "Don't let it get close.",
+    "text": "... Don't let it get close.",
     "kind": "opening",
     "requires": [
       "vulnerable"
@@ -3029,11 +3029,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "vulnerable-05",
-    "text": "I have to keep my distance.",
+    "text": "I have to keep my distance...",
     "kind": "opening",
     "requires": [
       "vulnerable"
@@ -3045,11 +3045,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "vulnerable-06",
-    "text": "This is a bad time to be cornered.",
+    "text": "This is a bad time to be cornered...",
     "kind": "opening",
     "requires": [
       "vulnerable"
@@ -3061,7 +3061,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "sneaking-01",
@@ -3080,7 +3080,7 @@
   },
   {
     "id": "sneaking-02",
-    "text": "Staying quiet doesn't make me alone.",
+    "text": "Staying quiet doesn't make me alone...",
     "kind": "opening",
     "requires": [
       "sneaking"
@@ -3110,7 +3110,7 @@
   },
   {
     "id": "sneaking-04",
-    "text": "Silence doesn't mean alone.",
+    "text": "... Silence doesn't mean alone.",
     "kind": "opening",
     "requires": [
       "sneaking"
@@ -3121,7 +3121,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "sprinting-01",
@@ -3143,7 +3143,7 @@
   },
   {
     "id": "sprinting-02",
-    "text": "I can't keep this pace forever.",
+    "text": "I can't keep this pace forever...",
     "kind": "opening",
     "requires": [
       "sprinting"
@@ -3155,11 +3155,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "sprinting-03",
-    "text": "Running isn't making me feel safer.",
+    "text": "... Running isn't making me feel safer.",
     "kind": "opening",
     "requires": [
       "sprinting"
@@ -3171,11 +3171,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "sprinting-04",
-    "text": "Don't let panic choose my path.",
+    "text": "Don't let panic choose my path...",
     "kind": "opening",
     "requires": [
       "sprinting"
@@ -3187,7 +3187,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "escalation-01",
@@ -3236,7 +3236,7 @@
   },
   {
     "id": "escalation-04",
-    "text": "The whole situation feels heavier now.",
+    "text": "The whole situation feels heavier now...",
     "kind": "escalation",
     "requires": [
       "massive"
@@ -3247,11 +3247,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "escalation-05",
-    "text": "That wasn't the size I sensed before.",
+    "text": "... That wasn't the size I sensed before.",
     "kind": "escalation",
     "requires": [
       "massive"
@@ -3262,7 +3262,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "escalation-06",
@@ -3281,7 +3281,7 @@
   },
   {
     "id": "escalation-07",
-    "text": "My instincts just got louder.",
+    "text": "My instincts just got louder...",
     "kind": "escalation",
     "requires": [
       "massive"
@@ -3292,7 +3292,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "escalation-08",
@@ -3311,7 +3311,7 @@
   },
   {
     "id": "escalation-09",
-    "text": "That feeling just became a warning.",
+    "text": "That feeling just became a warning...",
     "kind": "escalation",
     "requires": [
       "massive"
@@ -3322,11 +3322,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "escalation-10",
-    "text": "I need to rethink this.",
+    "text": "I need to rethink this...",
     "kind": "escalation",
     "requires": [
       "massive"
@@ -3337,7 +3337,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combination-01",
@@ -3375,7 +3375,7 @@
   },
   {
     "id": "combination-03",
-    "text": "That one is huge. I can feel it beyond the light.",
+    "text": "That one is huge. I can feel it beyond the light...",
     "kind": "opening",
     "requires": [
       "dark",
@@ -3386,7 +3386,7 @@
       "clear_view"
     ],
     "weight": 2,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combination-04",
@@ -3405,7 +3405,7 @@
   },
   {
     "id": "combination-05",
-    "text": "I can't see it. It knows exactly where I am.",
+    "text": "I can't see it. It knows exactly where I am...",
     "kind": "opening",
     "requires": [
       "dark",
@@ -3416,7 +3416,7 @@
       "clear_view"
     ],
     "weight": 2,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combination-06",
@@ -3565,7 +3565,7 @@
   },
   {
     "id": "combination-16",
-    "text": "Move! It's already too close.",
+    "text": "... Move! It's already too close.",
     "kind": "opening",
     "requires": [
       "critical",
@@ -3577,7 +3577,7 @@
       "medium"
     ],
     "weight": 2,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combination-17",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "combination-20",
-    "text": "That is much too large to be this close.",
+    "text": "That is much too large to be this close...",
     "kind": "opening",
     "requires": [
       "massive",
@@ -3638,7 +3638,7 @@
       "critical"
     ],
     "weight": 2,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-below-01",
@@ -3654,7 +3654,7 @@
   },
   {
     "id": "context-below-02",
-    "text": "I don't like what's down that slope.",
+    "text": "... I don't like what's down that slope.",
     "kind": "opening",
     "requires": [
       "below"
@@ -3662,7 +3662,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-below-03",
@@ -3678,7 +3678,7 @@
   },
   {
     "id": "context-below-04",
-    "text": "Something is lower than I am.",
+    "text": "Something is lower than I am...",
     "kind": "opening",
     "requires": [
       "below"
@@ -3686,11 +3686,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-below-05",
-    "text": "That drop doesn't feel empty.",
+    "text": "... That drop doesn't feel empty.",
     "kind": "opening",
     "requires": [
       "below"
@@ -3698,11 +3698,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-below-06",
-    "text": "I should not forget what's beneath me.",
+    "text": "I should not forget what's beneath me...",
     "kind": "opening",
     "requires": [
       "below"
@@ -3710,7 +3710,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-below-07",
@@ -3726,7 +3726,7 @@
   },
   {
     "id": "context-below-08",
-    "text": "I don't want to go any lower.",
+    "text": "... I don't want to go any lower.",
     "kind": "opening",
     "requires": [
       "below"
@@ -3734,7 +3734,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-surrounded-01",
@@ -3750,7 +3750,7 @@
   },
   {
     "id": "context-surrounded-02",
-    "text": "Too many directions. Pick one? No.",
+    "text": "Too many directions. Pick one? No...",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3758,11 +3758,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-surrounded-03",
-    "text": "There isn't a safe side here.",
+    "text": "... There isn't a safe side here.",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3770,11 +3770,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-surrounded-04",
-    "text": "I'm being pressed from every side.",
+    "text": "I'm being pressed from every side...",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3782,7 +3782,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-surrounded-05",
@@ -3798,7 +3798,7 @@
   },
   {
     "id": "context-surrounded-06",
-    "text": "Every direction feels occupied.",
+    "text": "... Every direction feels occupied.",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3806,11 +3806,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-surrounded-07",
-    "text": "My eyes can't cover every side.",
+    "text": "My eyes can't cover every side...",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3822,7 +3822,7 @@
   },
   {
     "id": "context-surrounded-08",
-    "text": "I need space. They're taking it away.",
+    "text": "I need space. They're taking it away...",
     "kind": "opening",
     "requires": [
       "surrounded"
@@ -3830,7 +3830,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-01",
@@ -3846,7 +3846,7 @@
   },
   {
     "id": "context-approaching-02",
-    "text": "That gap is shrinking. I didn't move.",
+    "text": "That gap is shrinking. I didn't move...",
     "kind": "opening",
     "requires": [
       "approaching"
@@ -3854,7 +3854,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-03",
@@ -3870,7 +3870,7 @@
   },
   {
     "id": "context-approaching-04",
-    "text": "I can see the distance changing.",
+    "text": "... I can see the distance changing.",
     "kind": "opening",
     "requires": [
       "approaching"
@@ -3878,11 +3878,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-05",
-    "text": "It's not staying where it was.",
+    "text": "It's not staying where it was...",
     "kind": "opening",
     "requires": [
       "approaching"
@@ -3890,11 +3890,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-06",
-    "text": "Closer. Keep watching.",
+    "text": "Closer. Keep watching...",
     "kind": "opening",
     "requires": [
       "approaching"
@@ -3902,11 +3902,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-07",
-    "text": "That movement is coming toward me.",
+    "text": "... That movement is coming toward me.",
     "kind": "opening",
     "requires": [
       "approaching"
@@ -3914,7 +3914,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-08",
@@ -3942,7 +3942,7 @@
   },
   {
     "id": "context-stalking-02",
-    "text": "It's following without rushing.",
+    "text": "... It's following without rushing.",
     "kind": "opening",
     "requires": [
       "stalking"
@@ -3950,11 +3950,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-stalking-03",
-    "text": "I think it's waiting for me to slip.",
+    "text": "I think it's waiting for me to slip...",
     "kind": "opening",
     "requires": [
       "stalking"
@@ -3962,11 +3962,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-stalking-04",
-    "text": "There it is again, at the edge of my attention.",
+    "text": "There it is again, at the edge of my attention...",
     "kind": "opening",
     "requires": [
       "stalking"
@@ -3974,7 +3974,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-stalking-05",
@@ -3990,7 +3990,7 @@
   },
   {
     "id": "context-stalking-06",
-    "text": "It hasn't stopped following.",
+    "text": "It hasn't stopped following...",
     "kind": "opening",
     "requires": [
       "stalking"
@@ -3998,11 +3998,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-stalking-07",
-    "text": "I can't shake the feeling it's tracking me.",
+    "text": "I can't shake the feeling it's tracking me...",
     "kind": "opening",
     "requires": [
       "stalking"
@@ -4010,7 +4010,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-stalking-08",
@@ -4026,7 +4026,7 @@
   },
   {
     "id": "context-blind-01",
-    "text": "I can't trust my eyes right now.",
+    "text": "I can't trust my eyes right now...",
     "kind": "opening",
     "requires": [
       "blind"
@@ -4038,7 +4038,7 @@
       "occluded"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-blind-02",
@@ -4058,7 +4058,7 @@
   },
   {
     "id": "context-blind-03",
-    "text": "My sight is gone. Stay still.",
+    "text": "... My sight is gone. Stay still.",
     "kind": "opening",
     "requires": [
       "blind"
@@ -4070,11 +4070,11 @@
       "occluded"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-blind-04",
-    "text": "I know it's close. I can't place it.",
+    "text": "I know it's close. I can't place it...",
     "kind": "opening",
     "requires": [
       "blind"
@@ -4086,11 +4086,11 @@
       "occluded"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-blind-05",
-    "text": "Don't move blindly toward it.",
+    "text": "Don't move blindly toward it...",
     "kind": "opening",
     "requires": [
       "blind"
@@ -4102,11 +4102,11 @@
       "occluded"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-blind-06",
-    "text": "I can't tell what's in front of me.",
+    "text": "... I can't tell what's in front of me.",
     "kind": "opening",
     "requires": [
       "blind"
@@ -4118,11 +4118,11 @@
       "occluded"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-blind-07",
-    "text": "Something is there beyond my sight.",
+    "text": "Something is there beyond my sight...",
     "kind": "opening",
     "requires": [
       "blind"
@@ -4134,7 +4134,7 @@
       "occluded"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-blind-08",
@@ -4166,7 +4166,7 @@
   },
   {
     "id": "context-open-02",
-    "text": "Too much open ground.",
+    "text": "Too much open ground...",
     "kind": "opening",
     "requires": [
       "open"
@@ -4174,11 +4174,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-open-03",
-    "text": "I have almost no cover.",
+    "text": "I have almost no cover...",
     "kind": "opening",
     "requires": [
       "open"
@@ -4186,11 +4186,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-open-04",
-    "text": "I feel exposed out here.",
+    "text": "... I feel exposed out here.",
     "kind": "opening",
     "requires": [
       "open"
@@ -4198,11 +4198,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-open-05",
-    "text": "Something is out in the open.",
+    "text": "Something is out in the open...",
     "kind": "opening",
     "requires": [
       "open"
@@ -4214,7 +4214,7 @@
   },
   {
     "id": "context-open-06",
-    "text": "I should not stand still here.",
+    "text": "I should not stand still here...",
     "kind": "opening",
     "requires": [
       "open"
@@ -4222,11 +4222,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-open-07",
-    "text": "I can see the space. Not the danger.",
+    "text": "... I can see the space. Not the danger.",
     "kind": "opening",
     "requires": [
       "open"
@@ -4234,11 +4234,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-open-08",
-    "text": "There's nothing between me and it.",
+    "text": "There's nothing between me and it...",
     "kind": "opening",
     "requires": [
       "open"
@@ -4246,11 +4246,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-01",
-    "text": "Something's out there across the snow.",
+    "text": "Something's out there across the snow...",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4258,7 +4258,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-02",
@@ -4274,7 +4274,7 @@
   },
   {
     "id": "context-snowy-03",
-    "text": "I don't like that shape against the snow.",
+    "text": "I don't like that shape against the snow...",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4286,7 +4286,7 @@
   },
   {
     "id": "context-snowy-04",
-    "text": "Something is out there in the cold.",
+    "text": "Something is out there in the cold...",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4294,11 +4294,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-05",
-    "text": "The snow is too quiet.",
+    "text": "... The snow is too quiet.",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4306,11 +4306,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-06",
-    "text": "There's a shape beyond the pale ground.",
+    "text": "There's a shape beyond the pale ground...",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4318,11 +4318,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-snowy-07",
-    "text": "Something is out on the frozen ground.",
+    "text": "Something is out on the frozen ground...",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4334,7 +4334,7 @@
   },
   {
     "id": "context-snowy-08",
-    "text": "The cold hasn't driven everything away.",
+    "text": "... The cold hasn't driven everything away.",
     "kind": "opening",
     "requires": [
       "snowy"
@@ -4342,7 +4342,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-swamp-01",
@@ -4358,7 +4358,7 @@
   },
   {
     "id": "context-swamp-02",
-    "text": "Something's hidden in the wet undergrowth.",
+    "text": "Something's hidden in the wet undergrowth...",
     "kind": "opening",
     "requires": [
       "swamp"
@@ -4366,11 +4366,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-swamp-03",
-    "text": "I can't place that shape in the reeds.",
+    "text": "... I can't place that shape in the reeds.",
     "kind": "opening",
     "requires": [
       "swamp"
@@ -4378,11 +4378,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-swamp-04",
-    "text": "The swamp feels occupied.",
+    "text": "The swamp feels occupied...",
     "kind": "opening",
     "requires": [
       "swamp"
@@ -4390,11 +4390,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-swamp-05",
-    "text": "Something is waiting in the marsh.",
+    "text": "Something is waiting in the marsh...",
     "kind": "opening",
     "requires": [
       "swamp"
@@ -4402,11 +4402,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-swamp-06",
-    "text": "I don't like how the water breaks the view.",
+    "text": "... I don't like how the water breaks the view.",
     "kind": "opening",
     "requires": [
       "swamp"
@@ -4414,7 +4414,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-swamp-07",
@@ -4430,7 +4430,7 @@
   },
   {
     "id": "context-swamp-08",
-    "text": "The ground turns to water. It's still here.",
+    "text": "The ground turns to water. It's still here...",
     "kind": "opening",
     "requires": [
       "swamp"
@@ -4438,11 +4438,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-01",
-    "text": "Something's out there beyond the heat.",
+    "text": "... Something's out there beyond the heat.",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4450,11 +4450,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-02",
-    "text": "The open sand gives me nowhere to hide.",
+    "text": "The open sand gives me nowhere to hide...",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4462,11 +4462,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-03",
-    "text": "This emptiness isn't reassuring.",
+    "text": "This emptiness isn't reassuring...",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4474,11 +4474,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-04",
-    "text": "The desert isn't as empty as it looks.",
+    "text": "... The desert isn't as empty as it looks.",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4486,7 +4486,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-05",
@@ -4502,7 +4502,7 @@
   },
   {
     "id": "context-desert-06",
-    "text": "Don't mistake silence for safety.",
+    "text": "Don't mistake silence for safety...",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4510,11 +4510,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-07",
-    "text": "The quiet carries too far out here.",
+    "text": "... The quiet carries too far out here.",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4522,11 +4522,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-desert-08",
-    "text": "Something is near in this empty place.",
+    "text": "Something is near in this empty place...",
     "kind": "opening",
     "requires": [
       "desert"
@@ -4534,7 +4534,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-day-01",
@@ -4552,7 +4552,7 @@
   },
   {
     "id": "context-day-02",
-    "text": "The sun hasn't made this place safe.",
+    "text": "... The sun hasn't made this place safe.",
     "kind": "opening",
     "requires": [
       "day"
@@ -4562,11 +4562,11 @@
       "night"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-day-03",
-    "text": "It's here, even in plain sight?",
+    "text": "... It's here, even in plain sight?",
     "kind": "opening",
     "requires": [
       "day"
@@ -4576,11 +4576,11 @@
       "night"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-day-04",
-    "text": "Don't let the daylight make you careless.",
+    "text": "Don't let the daylight make you careless...",
     "kind": "opening",
     "requires": [
       "day"
@@ -4590,11 +4590,11 @@
       "night"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-day-05",
-    "text": "The light hasn't settled this feeling.",
+    "text": "... The light hasn't settled this feeling.",
     "kind": "opening",
     "requires": [
       "day"
@@ -4604,7 +4604,7 @@
       "night"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-day-06",
@@ -4622,7 +4622,7 @@
   },
   {
     "id": "context-day-07",
-    "text": "Something is nearby under this clear sky.",
+    "text": "Something is nearby under this clear sky...",
     "kind": "opening",
     "requires": [
       "day"
@@ -4632,11 +4632,11 @@
       "night"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-day-08",
-    "text": "I don't feel alone out here.",
+    "text": "... I don't feel alone out here.",
     "kind": "opening",
     "requires": [
       "day"
@@ -4646,7 +4646,7 @@
       "night"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-isolated-01",
@@ -4662,7 +4662,7 @@
   },
   {
     "id": "context-isolated-02",
-    "text": "One is plenty to make me uneasy.",
+    "text": "One is plenty to make me uneasy...",
     "kind": "opening",
     "requires": [
       "isolated"
@@ -4670,11 +4670,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-isolated-03",
-    "text": "It's keeping to itself nearby.",
+    "text": "... It's keeping to itself nearby.",
     "kind": "opening",
     "requires": [
       "isolated"
@@ -4682,7 +4682,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-isolated-04",
@@ -4698,7 +4698,7 @@
   },
   {
     "id": "context-isolated-05",
-    "text": "A lone presence. Don't underestimate it.",
+    "text": "A lone presence. Don't underestimate it...",
     "kind": "opening",
     "requires": [
       "isolated"
@@ -4706,11 +4706,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-isolated-06",
-    "text": "The quiet seems to belong to one thing.",
+    "text": "... The quiet seems to belong to one thing.",
     "kind": "opening",
     "requires": [
       "isolated"
@@ -4718,11 +4718,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-isolated-07",
-    "text": "One hunter is still a hunter.",
+    "text": "One hunter is still a hunter...",
     "kind": "opening",
     "requires": [
       "isolated"
@@ -4730,11 +4730,11 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-isolated-08",
-    "text": "I don't like being alone with that.",
+    "text": "I don't like being alone with that...",
     "kind": "opening",
     "requires": [
       "isolated"
@@ -4742,7 +4742,7 @@
     "prefers": [],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-silhouette-01",
@@ -4762,7 +4762,7 @@
   },
   {
     "id": "context-silhouette-02",
-    "text": "Only the shape. No details.",
+    "text": "Only the shape. No details...",
     "kind": "opening",
     "requires": [
       "silhouette"
@@ -4774,11 +4774,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-silhouette-03",
-    "text": "I can't make out its edges.",
+    "text": "I can't make out its edges...",
     "kind": "opening",
     "requires": [
       "silhouette"
@@ -4790,11 +4790,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-silhouette-04",
-    "text": "Something is outlined against the dark.",
+    "text": "... Something is outlined against the dark.",
     "kind": "opening",
     "requires": [
       "silhouette"
@@ -4806,11 +4806,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-silhouette-05",
-    "text": "I can't tell what I'm seeing.",
+    "text": "I can't tell what I'm seeing...",
     "kind": "opening",
     "requires": [
       "silhouette"
@@ -4822,11 +4822,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-silhouette-06",
-    "text": "That shape is too large to ignore.",
+    "text": "That shape is too large to ignore...",
     "kind": "opening",
     "requires": [
       "silhouette"
@@ -4838,7 +4838,7 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-silhouette-07",
@@ -4858,7 +4858,7 @@
   },
   {
     "id": "context-silhouette-08",
-    "text": "I still can't place that outline.",
+    "text": "I still can't place that outline...",
     "kind": "opening",
     "requires": [
       "silhouette"
@@ -4870,11 +4870,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-01",
-    "text": "There. I can see it now.",
+    "text": "There. I can see it now...",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -4888,7 +4888,7 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-02",
@@ -4910,7 +4910,7 @@
   },
   {
     "id": "context-clear_view-03",
-    "text": "I can make it out. I wish I couldn't.",
+    "text": "I can make it out. I wish I couldn't...",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -4924,11 +4924,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-04",
-    "text": "I know what I'm looking at now.",
+    "text": "I know what I'm looking at now...",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -4942,11 +4942,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-05",
-    "text": "No more guessing. It's there.",
+    "text": "... No more guessing. It's there.",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -4960,11 +4960,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-06",
-    "text": "I can see enough to know I'm not alone.",
+    "text": "I can see enough to know I'm not alone...",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -4978,11 +4978,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-07",
-    "text": "Don't look away from it.",
+    "text": "Don't look away from it...",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -4996,11 +4996,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-clear_view-08",
-    "text": "That's what my instincts were warning me about.",
+    "text": "... That's what my instincts were warning me about.",
     "kind": "opening",
     "requires": [
       "clear_view"
@@ -5014,7 +5014,7 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-01",
@@ -5033,7 +5033,7 @@
   },
   {
     "id": "context-rain-night-02",
-    "text": "Something's beyond the wet trees.",
+    "text": "Something's beyond the wet trees...",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5044,11 +5044,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-03",
-    "text": "The night has swallowed the view.",
+    "text": "... The night has swallowed the view.",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5059,11 +5059,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-04",
-    "text": "I can't separate the rain from those shapes.",
+    "text": "I can't separate the rain from those shapes...",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5078,7 +5078,7 @@
   },
   {
     "id": "context-rain-night-05",
-    "text": "Something is out there in the dark rain.",
+    "text": "Something is out there in the dark rain...",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5089,11 +5089,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-06",
-    "text": "The night feels closer in this weather.",
+    "text": "... The night feels closer in this weather.",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5104,11 +5104,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-07",
-    "text": "The rain keeps breaking up the shapes.",
+    "text": "The rain keeps breaking up the shapes...",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5119,11 +5119,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-rain-night-08",
-    "text": "I should not trust what little I can see.",
+    "text": "I should not trust what little I can see...",
     "kind": "opening",
     "requires": [
       "rain",
@@ -5134,7 +5134,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-01",
@@ -5155,7 +5155,7 @@
   },
   {
     "id": "context-storm-close-02",
-    "text": "Something is near enough to matter.",
+    "text": "Something is near enough to matter...",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5168,11 +5168,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-03",
-    "text": "Don't let the flashes distract me.",
+    "text": "Don't let the flashes distract me...",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5189,7 +5189,7 @@
   },
   {
     "id": "context-storm-close-04",
-    "text": "The next flash could show too much.",
+    "text": "... The next flash could show too much.",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5206,7 +5206,7 @@
   },
   {
     "id": "context-storm-close-05",
-    "text": "It's close, even in this storm.",
+    "text": "It's close, even in this storm...",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5219,11 +5219,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-06",
-    "text": "The storm is loud. My instincts are louder.",
+    "text": "The storm is loud. My instincts are louder...",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5236,11 +5236,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-07",
-    "text": "I need to move before I lose track.",
+    "text": "... I need to move before I lose track.",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5253,11 +5253,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-storm-close-08",
-    "text": "The storm hasn't driven it away.",
+    "text": "The storm hasn't driven it away...",
     "kind": "opening",
     "requires": [
       "storm",
@@ -5270,7 +5270,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-colossal-dark-01",
@@ -5289,7 +5289,7 @@
   },
   {
     "id": "context-colossal-dark-02",
-    "text": "I can't see all of it. Maybe that's better.",
+    "text": "... I can't see all of it. Maybe that's better.",
     "kind": "opening",
     "requires": [
       "colossal",
@@ -5300,11 +5300,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-colossal-dark-03",
-    "text": "Something enormous is swallowing the light.",
+    "text": "Something enormous is swallowing the light...",
     "kind": "opening",
     "requires": [
       "colossal",
@@ -5315,11 +5315,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-colossal-dark-04",
-    "text": "The dark cannot hide how big it is.",
+    "text": "The dark cannot hide how big it is...",
     "kind": "opening",
     "requires": [
       "colossal",
@@ -5330,7 +5330,7 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-colossal-dark-05",
@@ -5349,7 +5349,7 @@
   },
   {
     "id": "context-colossal-dark-06",
-    "text": "That shadow is far too large.",
+    "text": "That shadow is far too large...",
     "kind": "opening",
     "requires": [
       "colossal",
@@ -5360,11 +5360,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-colossal-dark-07",
-    "text": "Something huge is standing beyond the light.",
+    "text": "Something huge is standing beyond the light...",
     "kind": "opening",
     "requires": [
       "colossal",
@@ -5375,11 +5375,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-colossal-dark-08",
-    "text": "I wish I knew how far away it was.",
+    "text": "... I wish I knew how far away it was.",
     "kind": "opening",
     "requires": [
       "colossal",
@@ -5390,11 +5390,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-01",
-    "text": "Something huge is mixed in with them.",
+    "text": "Something huge is mixed in with them...",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5406,11 +5406,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-02",
-    "text": "One of those shapes feels much bigger.",
+    "text": "One of those shapes feels much bigger...",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5422,11 +5422,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-03",
-    "text": "The group is hiding something enormous.",
+    "text": "... The group is hiding something enormous.",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5438,11 +5438,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-04",
-    "text": "A giant presence among all those shapes.",
+    "text": "A giant presence among all those shapes...",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5474,7 +5474,7 @@
   },
   {
     "id": "context-massive-swarm-06",
-    "text": "I can't place the largest one.",
+    "text": "... I can't place the largest one.",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5486,11 +5486,11 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-massive-swarm-07",
-    "text": "Something massive is with the others.",
+    "text": "Something massive is with the others...",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5506,7 +5506,7 @@
   },
   {
     "id": "context-massive-swarm-08",
-    "text": "The group feels wrong. Something huge is there.",
+    "text": "The group feels wrong. Something huge is there...",
     "kind": "opening",
     "requires": [
       "massive",
@@ -5518,7 +5518,7 @@
       "pair"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-vulnerable-critical-01",
@@ -5538,7 +5538,7 @@
   },
   {
     "id": "context-vulnerable-critical-02",
-    "text": "Get away before it reaches me.",
+    "text": "Get away before it reaches me...",
     "kind": "opening",
     "requires": [
       "vulnerable",
@@ -5550,11 +5550,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-vulnerable-critical-03",
-    "text": "I'm in no shape to face that.",
+    "text": "I'm in no shape to face that...",
     "kind": "opening",
     "requires": [
       "vulnerable",
@@ -5566,11 +5566,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-vulnerable-critical-04",
-    "text": "No room for another mistake.",
+    "text": "... No room for another mistake.",
     "kind": "opening",
     "requires": [
       "vulnerable",
@@ -5582,11 +5582,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-vulnerable-critical-05",
-    "text": "Cover. Now.",
+    "text": "Cover. Now...",
     "kind": "opening",
     "requires": [
       "vulnerable",
@@ -5598,11 +5598,11 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-vulnerable-critical-06",
-    "text": "This is the worst possible moment.",
+    "text": "This is the worst possible moment...",
     "kind": "opening",
     "requires": [
       "vulnerable",
@@ -5614,7 +5614,7 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-vulnerable-critical-07",
@@ -5634,7 +5634,7 @@
   },
   {
     "id": "context-vulnerable-critical-08",
-    "text": "I can't stand my ground here.",
+    "text": "I can't stand my ground here...",
     "kind": "opening",
     "requires": [
       "vulnerable",
@@ -5646,7 +5646,7 @@
       "medium"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-01",
@@ -5667,7 +5667,7 @@
   },
   {
     "id": "context-behind-close-02",
-    "text": "I can feel it at my back.",
+    "text": "... I can feel it at my back.",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5680,11 +5680,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-03",
-    "text": "Too close to ignore. Too close.",
+    "text": "Too close to ignore. Too close...",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5697,11 +5697,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-04",
-    "text": "Turn. Now.",
+    "text": "Turn. Now...",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5714,11 +5714,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-05",
-    "text": "It's almost on my heels.",
+    "text": "... It's almost on my heels.",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5731,7 +5731,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-06",
@@ -5752,7 +5752,7 @@
   },
   {
     "id": "context-behind-close-07",
-    "text": "There's no room left behind me.",
+    "text": "There's no room left behind me...",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5765,11 +5765,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-behind-close-08",
-    "text": "Move before I look back.",
+    "text": "... Move before I look back.",
     "kind": "opening",
     "requires": [
       "behind",
@@ -5782,7 +5782,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-above-night-01",
@@ -5801,7 +5801,7 @@
   },
   {
     "id": "context-above-night-02",
-    "text": "The branches are hiding something.",
+    "text": "The branches are hiding something...",
     "kind": "opening",
     "requires": [
       "above",
@@ -5812,7 +5812,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-above-night-03",
@@ -5831,7 +5831,7 @@
   },
   {
     "id": "context-above-night-04",
-    "text": "There's a form higher up.",
+    "text": "There's a form higher up...",
     "kind": "opening",
     "requires": [
       "above",
@@ -5842,7 +5842,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-above-night-05",
@@ -5876,7 +5876,7 @@
   },
   {
     "id": "context-above-night-07",
-    "text": "The darkness above isn't empty.",
+    "text": "The darkness above isn't empty...",
     "kind": "opening",
     "requires": [
       "above",
@@ -5887,11 +5887,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-above-night-08",
-    "text": "Something is keeping to the heights.",
+    "text": "Something is keeping to the heights...",
     "kind": "opening",
     "requires": [
       "above",
@@ -5902,7 +5902,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-night-01",
@@ -5921,7 +5921,7 @@
   },
   {
     "id": "context-approaching-night-02",
-    "text": "I can feel it moving toward me.",
+    "text": "I can feel it moving toward me...",
     "kind": "opening",
     "requires": [
       "approaching",
@@ -5932,11 +5932,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-night-03",
-    "text": "It's closing in after sundown.",
+    "text": "It's closing in after sundown...",
     "kind": "opening",
     "requires": [
       "approaching",
@@ -5947,11 +5947,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-night-04",
-    "text": "Something is coming from where I can't see.",
+    "text": "... Something is coming from where I can't see.",
     "kind": "opening",
     "requires": [
       "approaching",
@@ -5962,11 +5962,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-night-05",
-    "text": "The night is hiding its approach.",
+    "text": "The night is hiding its approach...",
     "kind": "opening",
     "requires": [
       "approaching",
@@ -5977,7 +5977,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-night-06",
@@ -5996,7 +5996,7 @@
   },
   {
     "id": "context-approaching-night-07",
-    "text": "Something is crossing the darkness toward me.",
+    "text": "... Something is crossing the darkness toward me.",
     "kind": "opening",
     "requires": [
       "approaching",
@@ -6007,11 +6007,11 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-approaching-night-08",
-    "text": "Don't wait for it to reach the light.",
+    "text": "Don't wait for it to reach the light...",
     "kind": "opening",
     "requires": [
       "approaching",
@@ -6022,7 +6022,7 @@
       "day"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-01",
@@ -6043,7 +6043,7 @@
   },
   {
     "id": "context-titanic-close-02",
-    "text": "I'm far too close to that.",
+    "text": "... I'm far too close to that.",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6056,11 +6056,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-03",
-    "text": "The scale of it is overwhelming.",
+    "text": "The scale of it is overwhelming...",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6073,11 +6073,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-04",
-    "text": "Get away from that thing.",
+    "text": "Get away from that thing...",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6090,11 +6090,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-05",
-    "text": "It's too big to be this close.",
+    "text": "... It's too big to be this close.",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6107,11 +6107,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-06",
-    "text": "I can feel its size all around me.",
+    "text": "I can feel its size all around me...",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6124,11 +6124,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-07",
-    "text": "No mistaking how enormous it is now.",
+    "text": "No mistaking how enormous it is now...",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6141,11 +6141,11 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "context-titanic-close-08",
-    "text": "I need distance. A lot of it.",
+    "text": "... I need distance. A lot of it.",
     "kind": "opening",
     "requires": [
       "titanic",
@@ -6158,7 +6158,7 @@
       "critical"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "pair-01",
@@ -6180,7 +6180,7 @@
   },
   {
     "id": "pair-02",
-    "text": "Not alone. Not even close.",
+    "text": "Not alone. Not even close...",
     "kind": "opening",
     "requires": [
       "pair"
@@ -6194,11 +6194,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "pair-03",
-    "text": "I should not focus on just one shape.",
+    "text": "... I should not focus on just one shape.",
     "kind": "opening",
     "requires": [
       "pair"
@@ -6211,11 +6211,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "pair-04",
-    "text": "There's another presence nearby.",
+    "text": "There's another presence nearby...",
     "kind": "opening",
     "requires": [
       "pair"
@@ -6228,11 +6228,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "pair-05",
-    "text": "I keep catching a second shape.",
+    "text": "I keep catching a second shape...",
     "kind": "opening",
     "requires": [
       "pair"
@@ -6246,7 +6246,7 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "pair-06",
@@ -6267,7 +6267,7 @@
   },
   {
     "id": "pair-07",
-    "text": "I can't watch both at once.",
+    "text": "I can't watch both at once...",
     "kind": "opening",
     "requires": [
       "pair"
@@ -6280,11 +6280,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "pair-08",
-    "text": "The quiet is coming from more than one place.",
+    "text": "The quiet is coming from more than one place...",
     "kind": "opening",
     "requires": [
       "pair"
@@ -6298,11 +6298,11 @@
       "swarm"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-01",
-    "text": "Something's close, but I can't get a clear look.",
+    "text": "... Something's close, but I can't get a clear look.",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6317,7 +6317,7 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-02",
@@ -6339,7 +6339,7 @@
   },
   {
     "id": "occluded-03",
-    "text": "I can sense it. The way is blocked.",
+    "text": "I can sense it. The way is blocked...",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6353,11 +6353,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-04",
-    "text": "I can't see past what's in the way.",
+    "text": "... I can't see past what's in the way.",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6371,11 +6371,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-05",
-    "text": "That silence feels deliberate.",
+    "text": "That silence feels deliberate...",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6390,11 +6390,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-06",
-    "text": "Something is hidden from view.",
+    "text": "Something is hidden from view...",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6408,11 +6408,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-07",
-    "text": "Don't mistake cover for safety.",
+    "text": "... Don't mistake cover for safety.",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6426,11 +6426,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "occluded-08",
-    "text": "I can't tell what's behind the obstruction.",
+    "text": "I can't tell what's behind the obstruction...",
     "kind": "opening",
     "requires": [
       "occluded"
@@ -6445,11 +6445,11 @@
       "blind"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "peripheral-01",
-    "text": "Something keeps catching the edge of my eye.",
+    "text": "Something keeps catching the edge of my eye...",
     "kind": "opening",
     "requires": [
       "peripheral"
@@ -6463,7 +6463,7 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "peripheral-02",
@@ -6484,7 +6484,7 @@
   },
   {
     "id": "peripheral-03",
-    "text": "Look again. Slowly.",
+    "text": "Look again. Slowly...",
     "kind": "opening",
     "requires": [
       "peripheral"
@@ -6497,11 +6497,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "peripheral-04",
-    "text": "There's a shape just outside my focus.",
+    "text": "There's a shape just outside my focus...",
     "kind": "opening",
     "requires": [
       "peripheral"
@@ -6514,11 +6514,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "peripheral-05",
-    "text": "I can't quite focus on it.",
+    "text": "... I can't quite focus on it.",
     "kind": "opening",
     "requires": [
       "peripheral"
@@ -6532,11 +6532,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "peripheral-06",
-    "text": "It's there when I stop looking directly.",
+    "text": "It's there when I stop looking directly...",
     "kind": "opening",
     "requires": [
       "peripheral"
@@ -6549,11 +6549,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "peripheral-07",
-    "text": "I keep noticing it without seeing it clearly.",
+    "text": "I keep noticing it without seeing it clearly...",
     "kind": "opening",
     "requires": [
       "peripheral"
@@ -6567,11 +6567,11 @@
       "outside_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "outside-view-01",
-    "text": "I don't like what I can't see.",
+    "text": "... I don't like what I can't see.",
     "kind": "opening",
     "requires": [
       "outside_view"
@@ -6587,11 +6587,11 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "outside-view-02",
-    "text": "Something's beyond where I'm looking.",
+    "text": "Something's beyond where I'm looking...",
     "kind": "opening",
     "requires": [
       "outside_view"
@@ -6607,7 +6607,7 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "outside-view-03",
@@ -6630,7 +6630,7 @@
   },
   {
     "id": "outside-view-04",
-    "text": "The feeling is coming from outside my focus.",
+    "text": "... The feeling is coming from outside my focus.",
     "kind": "opening",
     "requires": [
       "outside_view"
@@ -6645,11 +6645,11 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "outside-view-05",
-    "text": "I can't watch everything at once.",
+    "text": "I can't watch everything at once...",
     "kind": "opening",
     "requires": [
       "outside_view"
@@ -6665,11 +6665,11 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "outside-view-06",
-    "text": "Something is near, just not where I'm looking.",
+    "text": "Something is near, just not where I'm looking...",
     "kind": "opening",
     "requires": [
       "outside_view"
@@ -6684,11 +6684,11 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "outside-view-07",
-    "text": "Don't stare only at the path ahead.",
+    "text": "... Don't stare only at the path ahead.",
     "kind": "opening",
     "requires": [
       "outside_view"
@@ -6704,7 +6704,7 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "in-view-01",
@@ -6730,7 +6730,7 @@
   },
   {
     "id": "in-view-02",
-    "text": "I can see it now. Finally.",
+    "text": "I can see it now. Finally...",
     "kind": "opening",
     "requires": [
       "in_view",
@@ -6748,7 +6748,7 @@
       "dim"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "in-view-03",
@@ -6774,7 +6774,7 @@
   },
   {
     "id": "in-view-04",
-    "text": "I can see enough. Keep your distance.",
+    "text": "I can see enough. Keep your distance...",
     "kind": "opening",
     "requires": [
       "in_view",
@@ -6792,11 +6792,11 @@
       "dim"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "in-view-05",
-    "text": "It's no longer just a shape in the dark.",
+    "text": "It's no longer just a shape in the dark...",
     "kind": "opening",
     "requires": [
       "in_view",
@@ -6815,11 +6815,11 @@
       "dim"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "in-view-06",
-    "text": "Now I understand why I felt uneasy.",
+    "text": "... Now I understand why I felt uneasy.",
     "kind": "opening",
     "requires": [
       "in_view",
@@ -6838,11 +6838,11 @@
       "dim"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "in-view-07",
-    "text": "Don't stare too long. Stay aware.",
+    "text": "Don't stare too long. Stay aware...",
     "kind": "opening",
     "requires": [
       "in_view",
@@ -6860,7 +6860,7 @@
       "dim"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "large-01",
@@ -6878,7 +6878,7 @@
   },
   {
     "id": "large-02",
-    "text": "Give that shape some room.",
+    "text": "... Give that shape some room.",
     "kind": "opening",
     "requires": [
       "large"
@@ -6888,11 +6888,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "large-03",
-    "text": "Something that size shouldn't be this quiet.",
+    "text": "Something that size shouldn't be this quiet...",
     "kind": "opening",
     "requires": [
       "large"
@@ -6903,11 +6903,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "large-04",
-    "text": "That outline has too much weight.",
+    "text": "That outline has too much weight...",
     "kind": "opening",
     "requires": [
       "large"
@@ -6918,11 +6918,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "large-05",
-    "text": "I don't want to test how strong it is.",
+    "text": "... I don't want to test how strong it is.",
     "kind": "opening",
     "requires": [
       "large"
@@ -6932,7 +6932,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "large-06",
@@ -6965,7 +6965,7 @@
   },
   {
     "id": "urgent-target-02",
-    "text": "It knows I'm here. Move.",
+    "text": "... It knows I'm here. Move.",
     "kind": "urgent",
     "requires": [
       "hunting"
@@ -6976,11 +6976,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-target-03",
-    "text": "That thing has turned its attention on me.",
+    "text": "That thing has turned its attention on me...",
     "kind": "urgent",
     "requires": [
       "hunting"
@@ -6991,7 +6991,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-approach-01",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "urgent-approach-02",
-    "text": "That thing is closing the gap.",
+    "text": "... That thing is closing the gap.",
     "kind": "urgent",
     "requires": [
       "approaching",
@@ -7022,11 +7022,11 @@
       "clear_view"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-approach-03",
-    "text": "The rain isn't hiding its approach.",
+    "text": "The rain isn't hiding its approach...",
     "kind": "urgent",
     "requires": [
       "approaching",
@@ -7037,11 +7037,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-approach-04",
-    "text": "I can't see it clearly. It's still getting closer.",
+    "text": "I can't see it clearly. It's still getting closer...",
     "kind": "urgent",
     "requires": [
       "approaching",
@@ -7058,7 +7058,7 @@
       "silhouette"
     ],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-approach-05",
@@ -7076,7 +7076,7 @@
   },
   {
     "id": "urgent-rushing-01",
-    "text": "It's moving too fast!",
+    "text": "... It's moving too fast!",
     "kind": "urgent",
     "requires": [
       "rushing"
@@ -7087,11 +7087,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-rushing-02",
-    "text": "Move. It's closing in fast.",
+    "text": "Move. It's closing in fast...",
     "kind": "urgent",
     "requires": [
       "rushing",
@@ -7102,7 +7102,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rare-absurd-01",
@@ -7121,7 +7121,7 @@
   },
   {
     "id": "rare-absurd-02",
-    "text": "Nope. I'm not dealing with that.",
+    "text": "Nope. I'm not dealing with that...",
     "kind": "rare_reaction",
     "requires": [
       "absurd_scale"
@@ -7131,11 +7131,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rare-absurd-03",
-    "text": "You know what? I'll stay over here.",
+    "text": "You know what? I'll stay over here...",
     "kind": "rare_reaction",
     "requires": [
       "absurd_scale"
@@ -7145,11 +7145,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rare-absurd-04",
-    "text": "That's above my pay grade.",
+    "text": "... That's above my pay grade.",
     "kind": "rare_reaction",
     "requires": [
       "absurd_scale"
@@ -7160,11 +7160,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rare-absurd-05",
-    "text": "I'm going to pretend I didn't see that.",
+    "text": "I'm going to pretend I didn't see that...",
     "kind": "rare_reaction",
     "requires": [
       "absurd_scale"
@@ -7174,7 +7174,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rare-boss-01",
@@ -7193,7 +7193,7 @@
   },
   {
     "id": "rare-boss-02",
-    "text": "That's a problem for a much larger me.",
+    "text": "... That's a problem for a much larger me.",
     "kind": "rare_reaction",
     "requires": [
       "rare_boss"
@@ -7203,7 +7203,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "rare-boss-03",
@@ -7222,7 +7222,7 @@
   },
   {
     "id": "rare-boss-04",
-    "text": "Absolutely not. Not today.",
+    "text": "Absolutely not. Not today...",
     "kind": "rare_reaction",
     "requires": [
       "rare_boss"
@@ -7232,7 +7232,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "combo-rain-forest-01",
@@ -7505,7 +7505,7 @@
   },
   {
     "id": "tall-02",
-    "text": "I have to look up to take it in.",
+    "text": "I have to look up to take it in...",
     "kind": "opening",
     "requires": [
       "tall"
@@ -7515,11 +7515,11 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "tall-03",
-    "text": "Too tall. Too narrow. Something's off.",
+    "text": "Too tall. Too narrow. Something's off...",
     "kind": "opening",
     "requires": [
       "tall"
@@ -7529,7 +7529,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "tall-04",
@@ -7548,7 +7548,7 @@
   },
   {
     "id": "tall-05",
-    "text": "I didn't realise how high it was until now.",
+    "text": "I didn't realise how high it was until now...",
     "kind": "opening",
     "requires": [
       "tall",
@@ -7559,7 +7559,7 @@
     ],
     "forbids": [],
     "weight": 1,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "urgent-fallback-01",
