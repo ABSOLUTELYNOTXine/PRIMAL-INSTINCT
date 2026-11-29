@@ -35,7 +35,8 @@ public final class AwarenessTracker {
             }
 
             VisualClarity.Result visual = VisualClarity.evaluate(player, candidate);
-            if (visual.directFocus() && visual.lineOfSight() && visual.maxProgress() > 0.0D) {
+            memory.directFocus = visual.directFocus() && visual.lineOfSight();
+            if (memory.directFocus && visual.maxProgress() > 0.0D) {
                 double familiarity = 1.0D + Math.min(0.30D, memory.peripheralExposure * 0.5D);
                 double stability = 0.25D + cameraStability * 0.75D;
                 double visibility = 0.55D + visual.visibility() * 0.45D;
@@ -68,10 +69,18 @@ public final class AwarenessTracker {
         Iterator<Map.Entry<UUID, PerceptionMemory>> iterator = memories.entrySet().iterator();
         while (iterator.hasNext()) {
             Map.Entry<UUID, PerceptionMemory> entry = iterator.next();
+            if (entry.getValue().lastSeenTick < tick) {
+                entry.getValue().directFocus = false;
+            }
             if (tick - entry.getValue().lastSeenTick > MEMORY_GRACE_TICKS) {
                 iterator.remove();
             }
         }
+    }
+
+    public boolean isDirectlyFocused(UUID id) {
+        PerceptionMemory memory = memories.get(id);
+        return memory != null && memory.directFocus;
     }
 
     public float getProgress(UUID id) {
@@ -101,5 +110,6 @@ public final class AwarenessTracker {
         private float focusProgress;
         private float peripheralExposure;
         private int lastSeenTick;
+        private boolean directFocus;
     }
 }

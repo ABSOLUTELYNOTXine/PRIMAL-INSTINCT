@@ -53,7 +53,7 @@ public final class ClientInstinctController{
         AWARENESS.tick(player,candidates,ENCOUNTERS,tickCounter);
         {
             List<ThreatGroup> groups=ThreatGrouper.group(candidates);
-            EncounterSignal signal=ENCOUNTERS.update(candidates,groups,MOVEMENT,tickCounter);
+            EncounterSignal signal=ENCOUNTERS.update(candidates,groups,MOVEMENT,AWARENESS,tickCounter);
             if(signal!=null&&InstinctConfig.THOUGHTS_ENABLED.get()){
                 Set<String> context=ThoughtContext.build(level,player,signal.group(),MOVEMENT,signal.focusId());
                 String kind=switch(signal.kind()){

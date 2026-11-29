@@ -30,6 +30,8 @@ A direct fixation requires the center camera ray to intersect the AABB and a cle
 
 Camera angular movement is measured between client ticks. Rapid camera turns reduce focus gain, preventing a fast camera sweep from being treated like a deliberate look. Peripheral exposure never independently marks a candidate recognized.
 
+When all unresolved candidates are directly focused, the ordinary opening signal is deferred. If the player recognizes them, the encounter stays quiet; if focus leaves before recognition, the instinct can react. An unresolved candidate that is outside direct focus still permits an ordinary ambiguous response. Urgent and rare events are not blocked by this rule.
+
 Recognition requires focus progress of at least 0.92 and sufficient visual clarity. Blindness blocks recognition. Low light and Darkness cap maximum recognition progress, allowing uncertainty without false certainty. Focus decays quickly when direct fixation is lost. The awareness cache keeps an 80-tick grace period; encounter recognition is stored separately by `EncounterManager`.
 
 ## Update order

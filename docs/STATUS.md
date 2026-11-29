@@ -18,6 +18,7 @@ Updated: 2026-11-29
 - Peripheral exposure has separate short memory and can assist later focus, but cannot independently mark a threat recognized.
 - Focus decays quickly after attention is lost. Perception cache uses an 80-tick grace window.
 - Awareness now updates before encounter selection on each client tick.
+- Ordinary opening thoughts are deferred while every unresolved candidate is directly focused; peripheral or unseen candidates do not hold back the reaction.
 - This is a camera-based approximation, not true eye tracking or proof of conscious awareness.
 
 ## Thought rewrite

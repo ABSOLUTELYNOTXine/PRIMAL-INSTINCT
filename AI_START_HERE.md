@@ -21,6 +21,7 @@
 - Deep underground entities are normally excluded. The only default underground exception is Alex's Caves Luxtructosaurus (`alexscaves:luxtructosaurus`).
 - Visual perception uses the active rendered camera, configured FOV, nine AABB sample points, block-ray occlusion, apparent angular size, local brightness and status effects.
 - Direct recognition requires sustained camera-center fixation. Camera turning reduces focus gain. Peripheral exposure has separate short memory and does not itself mark an entity recognized.
+- If every unresolved candidate is already directly focused, ordinary opening thoughts are held back while the player has time to recognize what is on screen. An unseen or peripheral unresolved candidate does not suppress the reaction.
 - Camera direction is a proxy for attention, not literal eye tracking or proof of conscious awareness.
 - Awareness updates before encounter decisions every client tick.
 - Ordinary opening thoughts have a 90-second global cooldown. Target acquisition and sustained AABB-based approach can interrupt it with repeat protection.

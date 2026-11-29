@@ -30,6 +30,7 @@ public final class EncounterManager {
             List<ThreatCandidate> candidates,
             List<ThreatGroup> groups,
             ThreatMovementTracker movement,
+            AwarenessTracker awareness,
             int tick
     ) {
         urgency.entrySet().removeIf(entry ->
@@ -99,6 +100,13 @@ public final class EncounterManager {
         }
 
         if (!openingIssued) {
+            boolean allUnknownDirectlyFocused = candidates.stream()
+                    .filter(candidate -> !recognized.contains(candidate.id()))
+                    .allMatch(candidate -> awareness.isDirectlyFocused(candidate.id()));
+            if (allUnknownDirectlyFocused) {
+                return null;
+            }
+
             openingIssued = true;
             previousScales.clear();
             previousScales.putAll(scales);

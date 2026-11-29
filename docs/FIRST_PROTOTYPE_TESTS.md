@@ -8,11 +8,15 @@ Audio remains out of scope. These tests must be performed in the actual client; 
 3. Slowly pan across it. Focus should accumulate more slowly than during a stable hold.
 4. Keep the hostile in the peripheral field without centering it. Peripheral exposure may rise, but recognition must not complete.
 5. Let a peripheral glimpse happen, then center the hostile. The prior glimpse should modestly accelerate recognition.
-6. Put the hostile fully behind the camera. It must not be recognized.
-7. Put only part of its AABB within the camera frustum. Visibility should be partial, not a binary center-point result.
-8. Hide most of the hostile behind a wall, leaving a small part visible. Visibility confidence should be reduced.
-9. Fully block the hostile with opaque blocks. No visual recognition should accumulate.
-10. Repeat with a small hostile at long range and a large hostile at the same range. Apparent size should affect recognition time.
+6. Hold direct focus on every unresolved candidate from the moment it is detected. The ordinary opening thought should wait while recognition accumulates.
+7. Keep looking until recognition completes. The encounter should not emit a redundant opening thought.
+8. Look away before recognition completes. An ambiguous opening reaction should then be allowed.
+9. Keep one additional candidate unseen while directly focusing another. The unseen candidate should not be hidden by the focus deferral rule.
+10. Put the hostile fully behind the camera. It must not be recognized.
+11. Put only part of its AABB within the camera frustum. Visibility should be partial, not a binary center-point result.
+12. Hide most of the hostile behind a wall, leaving a small part visible. Visibility confidence should be reduced.
+13. Fully block the hostile with opaque blocks. No visual recognition should accumulate.
+14. Repeat with a small hostile at long range and a large hostile at the same range. Apparent size should affect recognition time.
 
 ## Light and effects
 - Test daylight, torchlight, low light, deep darkness, Night Vision and Blindness.

@@ -30,6 +30,8 @@ For each candidate:
 7. Store peripheral exposure separately. A peripheral glimpse can make later focused recognition faster, but cannot by itself mark the creature recognized.
 8. Decay focus quickly after the player looks away. Perception memory has an 80-tick grace window; encounter recognition is separate.
 
+Ordinary opening thoughts are held back when all unresolved candidates are currently under direct camera focus. This gives the player a chance to recognize what is already on screen instead of having the HUD narrate it. A candidate that remains unseen or only peripheral does not suppress the instinct response. Urgent and rare events can still interrupt.
+
 ## Movement and urgent events
 Approach is not inferred from shrinking player-to-entity distance. The movement tracker stores the previous entity AABB and player's position, then measures entity hitbox translation toward that previous player position. Multiple aligned samples are required.
 
