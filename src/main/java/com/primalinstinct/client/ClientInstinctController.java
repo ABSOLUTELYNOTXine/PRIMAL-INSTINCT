@@ -90,11 +90,6 @@ public final class ClientInstinctController{
             case "rare" -> t -> "rare_reaction".equals(t.kind);
             case "boss" -> t -> "rare_reaction".equals(t.kind) && t.id.startsWith("rare-boss-");
             case "absurd" -> t -> "rare_reaction".equals(t.kind) && t.id.startsWith("rare-absurd-");
-            case "tall" -> t -> t.requires != null && t.requires.contains("tall");
-            case "large" -> t -> t.requires != null && t.requires.contains("large");
-            case "massive" -> t -> t.requires != null && t.requires.contains("massive");
-            case "colossal" -> t -> t.requires != null && t.requires.contains("colossal");
-            case "titanic" -> t -> t.requires != null && t.requires.contains("titanic");
             case "all" -> t -> "opening".equals(t.kind) || "urgent".equals(t.kind)
                     || "escalation".equals(t.kind) || "rare_reaction".equals(t.kind);
             default -> null;

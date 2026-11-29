@@ -592,6 +592,11 @@ public final class ThoughtDatabase{
                 String historical=LEGACY_DEFAULT_TEXTS.get(t.id);
                 if(historical==null)historical=PREVIOUS_BUNDLED_DEFAULTS.get(t.id);
                 if(historical==null)historical=VOICE_V2_DEFAULTS.get(t.id);
+                boolean alreadyCurrent=bundled!=null&&t.revision>=bundled.revision&&t.text.equals(bundled.text);
+                if(alreadyCurrent){
+                    merged.put(t.id,t);
+                    continue;
+                }
                 boolean unchangedLegacy=(legacy!=null&&sameExceptEllipsisEdges(t.text,legacy))
                         ||(historical!=null&&sameExceptEllipsisEdges(t.text,historical));
                 if(legacy!=null||historical!=null){

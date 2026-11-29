@@ -15,8 +15,7 @@ import java.util.List;
 @Mod.EventBusSubscriber(modid = "primal_instinct", bus = Mod.EventBusSubscriber.Bus.FORGE, value = Dist.CLIENT)
 public final class InstinctCommands {
     private static final List<String> CATEGORIES = List.of(
-            "normal", "urgent", "escalation", "rare", "boss", "absurd",
-            "tall", "large", "massive", "colossal", "titanic", "all"
+            "normal", "urgent", "escalation", "rare", "boss", "absurd", "all"
     );
 
     private InstinctCommands() {
@@ -53,7 +52,7 @@ public final class InstinctCommands {
     private static int forceCategory(CommandSourceStack source, String category) {
         if (!ClientInstinctController.forceThought(category)) {
             source.sendFailure(Component.literal(
-                    "No matching thought. Try normal, urgent, escalation, rare, boss, absurd, tall, large, massive, colossal, titanic or all."
+                    "No matching thought. Try normal, urgent, escalation, rare, boss, absurd or all."
             ));
             return 0;
         }
