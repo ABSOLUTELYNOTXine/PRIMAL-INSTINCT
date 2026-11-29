@@ -9,12 +9,20 @@ Audio remains out of scope.
 4. Trigger a new encounter after the cooldown; a thought should be possible.
 
 ## Urgent events
-1. Let a hostile acquire the player as target. An urgent thought should bypass ordinary cooldown.
-2. Test a hostile that moves toward the player without first targeting them.
-3. Walk toward a stationary mob. No approach thought should appear.
-4. Stand still and let the mob approach. A warning should appear after consistent AABB samples.
-5. Let several hostiles target the player together; they should be merged into one alert.
-6. Let the threat stop, wait for re-arm, then reacquire.
+1. Let a hostile acquire the player as target. An urgent thought should bypass the ordinary 90-second cooldown.
+2. Confirm target acquisition is noticed on the next client tick for an already tracked candidate, not only at the next world scan.
+3. Test a hostile that moves toward the player without first targeting them.
+4. Walk toward a stationary mob. No approach thought should appear.
+5. Stand still and let the mob approach. A warning should appear after multiple aligned AABB samples.
+6. Let several hostiles acquire the player together; they should be merged into one alert.
+7. Confirm a new urgent episode rearms only after 60 inactive ticks. Rapid separate events should be coalesced by the 1-second global throttle rather than discarded.
+8. Move a threat briefly outside the current scan radius and back within 10 seconds; the same encounter must not immediately generate a duplicate opening or rare reaction.
+9. Leave the area empty for more than 10 seconds; the old encounter should eventually expire.
+
+## Grouping
+1. Place several threats within a compact 14-block cluster; they should be grouped together.
+2. Place threats in a long chain where each neighbor is close but the endpoints are more than 14 blocks apart; the entire chain must not become one swarm.
+3. Trigger an urgent event from a farther group member while another member is nearer; the thought should use the initiating entity's behavior and view context.
 
 ## Luxtructosaurus
 1. Install a compatible Alex's Caves version.
@@ -34,7 +42,7 @@ Audio remains out of scope.
 1. Walk toward a stationary mob; do not generate approach.
 2. Stand still and let a mob approach; it should generate approach after multiple aligned samples.
 3. Test side-to-side wandering, knockback, wall collisions, jumping and turning.
-4. Ensure the approach tag clears after the entity stops.
+4. Ensure the approach tag clears after the entity stops and urgency rearms only after the configured inactive period.
 
 ## Visual context and HUD
 - Test direct, peripheral, outside-view and opaque occlusion.
@@ -42,9 +50,9 @@ Audio remains out of scope.
 - Test forest vs actual open space, snow, swamp, desert, rain and thunder.
 - Verify text hold is two seconds longer than the first build.
 - Verify all sticker frames play and the effect fades completely.
+- Compare urgent and escalation tremor at 30, 60 and 144 FPS; confirm no frame-stepped jitter and confirm the config toggle disables it.
 - Never show coordinates, exact entity counts, entity IDs or directional indicators.
 - Play for 20 minutes and report repeated or situationally incorrect thoughts.
-
 
 ## Force-preview command
 - `/p force` previews a random normal thought.

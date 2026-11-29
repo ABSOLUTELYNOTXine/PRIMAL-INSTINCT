@@ -48,12 +48,13 @@ public final class ClientInstinctController{
         int interval=InstinctConfig.SCAN_INTERVAL.get();
         boolean due=lastScanTick==Integer.MIN_VALUE||tickCounter-lastScanTick>=interval;
         if(due){lastScanTick=tickCounter;candidates=ThreatScanner.scan(level,player);}
+        else {candidates=ThreatScanner.refresh(level,player,candidates);}
         MOVEMENT.tick(player,candidates);
-        if(due){
+        {
             List<ThreatGroup> groups=ThreatGrouper.group(candidates);
             EncounterSignal signal=ENCOUNTERS.update(candidates,groups,MOVEMENT,tickCounter);
             if(signal!=null&&InstinctConfig.THOUGHTS_ENABLED.get()){
-                Set<String> context=ThoughtContext.build(level,player,signal.group(),MOVEMENT);
+                Set<String> context=ThoughtContext.build(level,player,signal.group(),MOVEMENT,signal.focusId());
                 String kind=switch(signal.kind()){
                     case ESCALATION->"escalation";case URGENT->"urgent";case RARE_REACTION->"rare_reaction";default->"opening";
                 };

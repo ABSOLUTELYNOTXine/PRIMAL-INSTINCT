@@ -7560,5 +7560,25 @@
     "forbids": [],
     "weight": 1,
     "revision": 2
+  },
+  {
+    "id": "urgent-fallback-01",
+    "text": "Wait... pay attention.",
+    "kind": "urgent",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
+  },
+  {
+    "id": "escalation-fallback-01",
+    "text": "No... something just changed.",
+    "kind": "escalation",
+    "requires": [],
+    "prefers": [],
+    "forbids": [],
+    "weight": 1,
+    "revision": 1
   }
 ]

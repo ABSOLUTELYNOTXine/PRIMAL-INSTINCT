@@ -20,9 +20,11 @@ import java.util.List;
 import java.util.Set;
 public final class ThoughtContext{
     private ThoughtContext(){}
-    public static Set<String> build(Level level,Player player,ThreatGroup group,ThreatMovementTracker movement){
+    public static Set<String> build(Level level,Player player,ThreatGroup group,ThreatMovementTracker movement,java.util.UUID focusId){
         Set<String> tags=new HashSet<>();
-        ThreatCandidate nearest=group.nearestMember(),largest=group.largestMember();
+        ThreatCandidate nearest=group.members().stream().filter(candidate->candidate.id().equals(focusId))
+                .findFirst().orElseGet(group::nearestMember);
+        ThreatCandidate largest=group.largestMember();
         BlockPos p=player.blockPosition();
         if(group.size()==1){tags.add("single");tags.add("isolated");}
         else if(group.size()==2)tags.add("pair");else tags.add("swarm");

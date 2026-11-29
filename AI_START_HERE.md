@@ -23,7 +23,8 @@
 - Visual recognition depends on lighting, view direction, distance, apparent size, blindness, Night Vision and obstruction.
 - Awareness cache is temporary gaze/progress tracking; encounter state is separate.
 - Ordinary opening thoughts have a 90-second global cooldown. Target acquisition and sustained AABB-based approach can interrupt it with repeat protection.
-- Known AABBs are tracked each client tick. Player motion toward a stationary mob must not count as entity approach.
+- Known candidates are refreshed and their AABBs are tracked each client tick; world discovery remains periodic. Player motion toward a stationary mob must not count as entity approach.
+- Encounter memory survives 10 seconds without candidates. Per-entity urgent state rearms after 3 seconds inactive; an independent 1-second global urgent throttle prevents bursts.
 - `/p force` is a client-only preview command. Categories include `normal`, `urgent`, `rare`, `boss`, `absurd` and size contexts; `/p force text <message>` previews custom wording without changing encounter state.
 - Thought JSON is editable. New IDs merge; default migrations update only unchanged old lines and preserve user edits.
 

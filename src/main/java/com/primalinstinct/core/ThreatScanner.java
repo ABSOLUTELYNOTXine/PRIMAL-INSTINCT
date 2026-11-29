@@ -26,6 +26,18 @@ public final class ThreatScanner {
         threats.sort(Comparator.comparingDouble(ThreatCandidate::distance));
         return List.copyOf(threats);
     }
+    public static List<ThreatCandidate> refresh(Level level,Player player,List<ThreatCandidate> tracked){
+        double radius=effectiveRadius(player);
+        List<ThreatCandidate> refreshed=new ArrayList<>();
+        for(ThreatCandidate previous:tracked){
+            LivingEntity entity=previous.entity();
+            if(!isSurfaceEntity(level,entity))continue;
+            ThreatCandidate current=ThreatClassifier.classify(entity,player);
+            if(current!=null&&current.distance()<=radius)refreshed.add(current);
+        }
+        refreshed.sort(Comparator.comparingDouble(ThreatCandidate::distance));
+        return List.copyOf(refreshed);
+    }
     public static double effectiveRadius(Player p){
         double radius=InstinctConfig.BASE_RADIUS.get();
         if(p.isCrouching())radius+=InstinctConfig.SNEAK_RADIUS_BONUS.get();

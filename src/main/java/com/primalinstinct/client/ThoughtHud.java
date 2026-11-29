@@ -98,8 +98,9 @@ public final class ThoughtHud {
             yOffset -= fade * 4.0D;
         }
 
-        double shakeX = tremor(elapsed, 17);
-        double shakeY = tremor(elapsed, 41) * 0.36D;
+        double animationTime = elapsed + Mth.clamp(mc.getFrameTime(), 0.0F, 1.0F);
+        double shakeX = tremor(animationTime, 17);
+        double shakeY = tremor(animationTime, 41) * 0.36D;
         int textWidth = mc.font.width(text);
         double x = (screenWidth - textWidth) / 2.0D + shakeX;
         int y = (int) Math.round(screenHeight * 0.70D + yOffset + shakeY);
@@ -111,37 +112,28 @@ public final class ThoughtHud {
         }
     }
 
-    private static double tremor(int elapsed, int salt) {
-        if (presentation == Presentation.NORMAL || elapsed <= 0 || elapsed > 14) {
+    private static double tremor(double elapsed, int salt) {
+        if (presentation == Presentation.NORMAL
+                || !InstinctConfig.THOUGHT_VIBRATION.get()
+                || elapsed < 0.0D
+                || elapsed > 13.0D) {
             return 0.0D;
         }
 
-        double decay = Math.exp(-elapsed / (presentation == Presentation.ESCALATION ? 6.5D : 4.0D));
-        double secondBeat = presentation == Presentation.ESCALATION
-                ? 0.48D * Math.exp(-Math.pow((elapsed - 5.0D) / 1.6D, 2.0D))
-                : 0.0D;
-        double attack = Mth.clamp(elapsed / 2.0D, 0.0D, 1.0D);
-        double amplitude = presentation == Presentation.ESCALATION ? 2.0D : 1.25D;
-        return smoothNoise(elapsed, salt) * amplitude * (decay + secondBeat) * attack;
-    }
+        // A damped impulse, sampled with partial-tick time so motion stays smooth at any FPS.
+        double phase = elapsed * 5.2D + salt * 0.47D;
+        double pulse = Math.sin(phase) * Math.exp(-elapsed / 3.0D);
+        double amplitude = presentation == Presentation.ESCALATION ? 2.6D : 1.9D;
 
-    private static double smoothNoise(int tick, int salt) {
-        int segment = tick / 2;
-        double blend = (tick % 2) / 2.0D;
-        blend = blend * blend * (3.0D - 2.0D * blend);
-        double first = noiseValue(segment, salt);
-        double second = noiseValue(segment + 1, salt);
-        return first + (second - first) * blend;
-    }
+        if (presentation == Presentation.ESCALATION) {
+            double secondTime = elapsed - 4.0D;
+            if (secondTime >= 0.0D) {
+                double secondPhase = secondTime * 5.2D + salt * 0.47D;
+                pulse += 0.78D * Math.sin(secondPhase) * Math.exp(-secondTime / 2.8D);
+            }
+        }
 
-    private static double noiseValue(int tick, int salt) {
-        long value = tick * 0x9E3779B97F4A7C15L + salt * 0x632BE59BD9B4E019L;
-        value ^= value >>> 30;
-        value *= 0xBF58476D1CE4E5B9L;
-        value ^= value >>> 27;
-        value *= 0x94D049BB133111EBL;
-        value ^= value >>> 31;
-        return ((value >>> 11) / (double) (1L << 53)) * 2.0D - 1.0D;
+        return pulse * amplitude;
     }
 
     private static void renderRare(GuiGraphics graphics, int screenWidth, int screenHeight, int elapsed) {

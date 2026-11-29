@@ -1,4 +1,12 @@
 package com.primalinstinct.core;
-public record EncounterSignal(Kind kind,ThreatGroup group){
-    public enum Kind{OPENING,ESCALATION,URGENT,RARE_REACTION}
+
+import java.util.UUID;
+
+public record EncounterSignal(Kind kind, ThreatGroup group, UUID focusId) {
+    public enum Kind {
+        OPENING,
+        ESCALATION,
+        URGENT,
+        RARE_REACTION
+    }
 }

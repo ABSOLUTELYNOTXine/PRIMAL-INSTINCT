@@ -1,6 +1,6 @@
 # Thought content
 
-The bundled database contains **482 unique English thoughts**. Entries have ID, text, kind, required/preferred/forbidden tags, weight and revision.
+The bundled database contains **484 unique English thoughts**. Entries have ID, text, kind, required/preferred/forbidden tags, weight and revision.
 
 ## Context families
 - structure: single, pair, swarm, crowded, surrounded;
@@ -12,7 +12,7 @@ The bundled database contains **482 unique English thoughts**. Entries have ID, 
 - player state: vulnerable, sprinting, sneaking;
 - rare cases: rare_boss and rare_reaction.
 
-`requires` must all match; `prefers` improves ranking; `forbids` rejects incompatible scenes. Recent IDs are protected from immediate repetition.
+`requires` must all match; `prefers` improves ranking; `forbids` rejects incompatible scenes. Recent IDs are protected from immediate repetition. Urgent and escalation kinds each have a low-priority generic fallback, and event selection never substitutes an opening thought for another kind.
 
 Do not add fog, sound-detection or exact positional claims until code can support them. Do not phrase a creature as moving, approaching, following or keeping pace unless the corresponding context is measured.
 

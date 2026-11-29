@@ -17,9 +17,6 @@ public final class ThoughtSelector {
     public ThoughtDefinition choose(ThoughtDatabase database, Set<String> context, String kind) {
         List<RankedThought> matching = rank(database.all(), context, kind);
         if (matching.isEmpty()) {
-            matching = rank(database.all(), context, "opening");
-        }
-        if (matching.isEmpty()) {
             return null;
         }
 

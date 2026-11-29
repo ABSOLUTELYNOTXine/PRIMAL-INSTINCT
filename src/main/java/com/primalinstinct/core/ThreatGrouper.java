@@ -14,34 +14,32 @@ public final class ThreatGrouper {
     }
 
     public static List<ThreatGroup> group(List<ThreatCandidate> candidates) {
-        boolean[] visited = new boolean[candidates.size()];
+        boolean[] assigned = new boolean[candidates.size()];
         List<ThreatGroup> groups = new ArrayList<>();
 
+        // A cluster has a maximum pairwise spread. Nearby chains must not turn into one giant swarm.
         for (int start = 0; start < candidates.size(); start++) {
-            if (visited[start]) {
+            if (assigned[start]) {
                 continue;
             }
 
             List<ThreatCandidate> members = new ArrayList<>();
-            ArrayDeque<Integer> pending = new ArrayDeque<>();
-            pending.add(start);
-            visited[start] = true;
+            ThreatCandidate seed = candidates.get(start);
+            members.add(seed);
+            assigned[start] = true;
 
-            while (!pending.isEmpty()) {
-                int index = pending.removeFirst();
-                ThreatCandidate current = candidates.get(index);
-                members.add(current);
+            for (int other = start + 1; other < candidates.size(); other++) {
+                if (assigned[other]) {
+                    continue;
+                }
 
-                for (int other = 0; other < candidates.size(); other++) {
-                    if (visited[other]) {
-                        continue;
-                    }
-                    ThreatCandidate candidate = candidates.get(other);
-                    if (boundsDistanceSqr(current.entity().getBoundingBox(), candidate.entity().getBoundingBox())
-                            <= GROUP_DISTANCE_SQR) {
-                        visited[other] = true;
-                        pending.addLast(other);
-                    }
+                ThreatCandidate candidate = candidates.get(other);
+                boolean closeToEveryMember = members.stream().allMatch(member ->
+                        boundsDistanceSqr(member.entity().getBoundingBox(), candidate.entity().getBoundingBox())
+                                <= GROUP_DISTANCE_SQR);
+                if (closeToEveryMember) {
+                    members.add(candidate);
+                    assigned[other] = true;
                 }
             }
 
